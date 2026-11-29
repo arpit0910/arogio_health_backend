@@ -12,7 +12,7 @@ const doctorGroups = [
       'consultation_fee',
       'languages',
     ],
-  ], T
+  ],
   [
   'Location',
   [
