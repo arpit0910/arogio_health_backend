@@ -1,0 +1,374 @@
+{
+  "doc-amit-singhal-fortis": {
+    "profile_url": "https://www.fortishealthcare.com/doctors/dr-amit-kumar-singhal-2762",
+    "experience_years": 16,
+    "consultation_fee": 900,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "Director, Cardiology"
+    },
+    "notes": "Fortis profile: designation \"Director Cardiology | Fortis Jaipur\", \"16 Years Experience\", \"900 Fees\". Education listed: MBBS, MD, DM Cardiology (Gold Medalist Mumbai), FACC (USA), FSCAI (USA), FESC (Europe), FRCP (Glasgow), MCSI, MIMA. No registration number or doctor email published.",
+    "sources": [
+      "https://www.fortishealthcare.com/doctors/dr-amit-kumar-singhal-2762"
+    ]
+  },
+  "doc-anoop-jhurani-fortis": {
+    "profile_url": "https://www.fortishealthcare.com/doctors/dr-anoop-jhurani-4566",
+    "experience_years": 26,
+    "consultation_fee": 1500,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "Fortis profile: \"Senior Director & HOD Orthopaedics | Fortis Jaipur\", \"26 Years Experience\", \"1500 Fees\", Education \"MBBS, MS\". Seed role matches.",
+    "sources": [
+      "https://www.fortishealthcare.com/doctors/dr-anoop-jhurani-4566"
+    ]
+  },
+  "doc-neetu-ramrakhiani-fortis": {
+    "profile_url": "https://www.fortishealthcare.com/doctors/dr-neetu-ramrakhiani-1257",
+    "experience_years": 21,
+    "consultation_fee": 1200,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "Fortis profile: \"Director Neurology | Fortis Jaipur\", \"21 Years Experience\", \"1200 Fees\", Education \"MBBS, MD, DM(Neurology), MNAMS\". Seed role matches.",
+    "sources": [
+      "https://www.fortishealthcare.com/doctors/dr-neetu-ramrakhiani-1257"
+    ]
+  },
+  "doc-sanjeev-sharma-ehcc": {
+    "profile_url": "https://www.eternalhospital.com/doctor/sanjeev-sharma",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": "15982",
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "Chairman - Interventional Cardiology",
+      "qualifications": [
+        "MBBS",
+        "MD (Internal Medicine)",
+        "DM (Cardiology)"
+      ]
+    },
+    "notes": "Eternal profile lists \"Registration Number 15982\" but does not name the issuing council, so medical_council is null (not cross-checked on NMC IMR). Education: DM (Cardiology) AIIMS New Delhi; MD (Internal Medicine) SMS Medical College; MBBS SMS Medical College; FACC, FESC, FSCAI. No experience years or fee stated.",
+    "sources": [
+      "https://www.eternalhospital.com/doctor/sanjeev-sharma",
+      "https://eternalhospital.com/doctors/192/cardiology"
+    ]
+  },
+  "doc-surendra-khosya-ehcc": {
+    "profile_url": "https://www.eternalhospital.com/doctor/surendra-khosya",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": "26915",
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "Associate Director - Neurology",
+      "qualifications": [
+        "MBBS",
+        "MD (Internal Medicine)",
+        "DM (Neurology)"
+      ]
+    },
+    "notes": "Eternal profile: Designation \"Associate Director- Neurology\", \"Registration Number 26915\" (council not named). MBBS SMS Medical College (2002-2008), MD Internal Medicine GMC Kota (2009-2012), DM Neurology IHBAS Delhi (2013-2016). Previously Consultant Neurology at C K Birla Hospital, Jaipur. Experience years not stated, so null.",
+    "sources": [
+      "https://www.eternalhospital.com/doctor/surendra-khosya"
+    ]
+  },
+  "doc-rajeev-bhargava-ehcc": {
+    "profile_url": "https://www.eternalhospital.com/doctor/rajeev-bhargava",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": "10470",
+    "medical_council": null,
+    "email": null,
+    "notes": "Eternal profile: Designation \"Chairman & HOD - Orthopaedics\", \"Registration Number 10470\" (council not named). MBBS, MS (Orthopaedics) RNT Medical College Udaipur; K T Dholakia Joint Replacement Fellowship. Seed role matches.",
+    "sources": [
+      "https://www.eternalhospital.com/doctor/rajeev-bhargava"
+    ]
+  },
+  "doc-devendra-shrimal-narayana": {
+    "profile_url": "https://www.narayanahealth.org/c/jaipur/cardiology-adult/dr-devendra-kumar-shrimal",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "Director - Cardiology",
+      "qualifications": [
+        "MBBS",
+        "MD (General Medicine)",
+        "DM (Cardiology)"
+      ]
+    },
+    "notes": "Narayana profile: \"Director - Cardiology\", qualifications \"MBBS; MD (General Medicine); DM (Cardiology)\", listed at NH-Jaipur Health City. Bio says \"15+ years of experience\" and the structured experience field is empty, so experience_years left null.",
+    "sources": [
+      "https://www.narayanahealth.org/c/jaipur/cardiology-adult/dr-devendra-kumar-shrimal"
+    ]
+  },
+  "doc-usha-agarwal-narayana": {
+    "profile_url": "https://www.narayanahealth.org/c/jaipur/obstetrics-gynaecology/dr-usha-agarwal",
+    "experience_years": 24,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "Narayana profile: \"Senior Consultant\", \"MBBS; MS (Obstetrics & Gynaecology)\", NH-Jaipur Health City; structured experience field \"24\" and bio \"career spanning over 24 years\". Seed role matches.",
+    "sources": [
+      "https://www.narayanahealth.org/c/jaipur/obstetrics-gynaecology/dr-usha-agarwal"
+    ]
+  },
+  "doc-prashant-mahawar-narayana": {
+    "profile_url": "https://www.narayanahealth.org/c/jaipur/cardiology-paediatrics/dr-prashant-mahawar",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "qualifications": [
+        "MBBS",
+        "MD (Paediatrics)",
+        "DrNB (Paediatric Cardiology)",
+        "FNB (Paediatric Cardiology)"
+      ]
+    },
+    "notes": "Narayana profile: \"Senior Consultant\", Paediatric Cardiology, NH-Jaipur Health City. Experience field empty.",
+    "sources": [
+      "https://www.narayanahealth.org/c/jaipur/cardiology-paediatrics/dr-prashant-mahawar"
+    ]
+  },
+  "doc-sanjeeb-roy-ckbirla": {
+    "profile_url": "https://ckbirlahospitals.com/rbh/doctor/dr-sanjeeb-roy",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "qualifications": [
+        "MBBS",
+        "MD (Internal Medicine)",
+        "DM (Interventional Cardiology)"
+      ]
+    },
+    "notes": "CK Birla (RBH) profile: Director, Cardiology. Education lists MD (Internal Medicine), DM (Interventional Cardiology), FACC, FESC, FSCAI, FAPSIC (MBBS kept from seed; not listed on the page). The page gives conflicting experience (\"27+ Years\" header vs \"26+ Years of Experience\"), so experience_years is null.",
+    "sources": [
+      "https://ckbirlahospitals.com/rbh/doctor/dr-sanjeeb-roy"
+    ]
+  },
+  "doc-rahul-sharma-ckbirla": {
+    "profile_url": "https://ckbirlahospitals.com/rbh/doctor/dr-rahul-sharma",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "qualifications": [
+        "MBBS",
+        "DNB (Medicine)",
+        "DNB (Cardiology)"
+      ]
+    },
+    "notes": "CK Birla (RBH) profile: Additional Director, Cardiology. Education: \"DNB (MEDICINE), DNB (CARDIOLOGY) ARMY HOSPITAL R&R, NEW DELHI\", not MD/DM as in seed (MBBS kept from seed). Experience conflicts on the page (\"14+ Years\" vs \"over 13 years\"), so null.",
+    "sources": [
+      "https://ckbirlahospitals.com/rbh/doctor/dr-rahul-sharma"
+    ]
+  },
+  "doc-cp-dadhich-ckbirla": {
+    "profile_url": "https://ckbirlahospitals.com/rbh/doctor/dr-cp-dadhich",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "CK Birla (RBH) profile: Director, Obstetrics and Gynaecology. MBBS (1990) and MS Obst & Gynae (1995) SP Medical College Bikaner; Diploma Advanced Endoscopic Gynae Surgery, CICE France. Experience conflicts on the page (\"31+ Years\" vs \"25+ Years\"), so null; not derived from the MBBS year since no practice start year is stated.",
+    "sources": [
+      "https://ckbirlahospitals.com/rbh/doctor/dr-cp-dadhich"
+    ]
+  },
+  "doc-namrata-gupta-ckbirla": {
+    "profile_url": "https://ckbirlahospitals.com/rbh/doctor/namrata-gupta",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "qualifications": [
+        "MBBS",
+        "MS (Obstetrics & Gynaecology)",
+        "DNB/MNAMS (Obstetrics & Gynaecology)",
+        "FMAS"
+      ]
+    },
+    "notes": "CK Birla (RBH) profile: Senior Consultant, Obstetrics & Gynaecology. Lists Rajasthan Medical Council under Membership but no registration number. Experience conflicts on the page (\"21+ Years\", \"17 Years\", \"decade long\"), so null.",
+    "sources": [
+      "https://ckbirlahospitals.com/rbh/doctor/namrata-gupta"
+    ]
+  },
+  "doc-amit-gupta-manipal": {
+    "profile_url": "https://www.manipalhospitals.com/jaipur/doctors/dr-amit-gupta-interventional-cardiologist/",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "HOD - Structural Heart Interventions, Lead Consultant and Proctor"
+    },
+    "notes": "Manipal Jaipur (Vidhyadhar Nagar) profile: qualifications \"MBBS | MD | DM (Cardiology) | Fellowship in Structural Heart Intervention from John Hunter Hospital, Australia\". Experience only \"over 10 years\" (null); fee \"Price not Available\"; only the general hospital email is shown. \"L-4151\" on the page is a CSI life membership, not a council registration. Seed record has no role field; summary_en (\"Senior Cardiologist\") understates the current designation.",
+    "sources": [
+      "https://www.manipalhospitals.com/jaipur/doctors/dr-amit-gupta-interventional-cardiologist/"
+    ]
+  },
+  "doc-lalitaditya-malik-manipal": {
+    "profile_url": "https://www.manipalhospitals.com/jaipur/doctors/dr-lalitaditya-malik-cardiothoracic-surgeon/",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "HOD - Cardiothoracic Vascular Surgery"
+    },
+    "notes": "Manipal Jaipur profile: \"HOD - Cardiothoracic Vascular Surgery\", \"MBBS | MS | MCh (C.T.V.S)\". Experience only \"over 15 years\" (null); fee not available. Department kept as dept-cardiology since the seed has no CTVS department.",
+    "sources": [
+      "https://www.manipalhospitals.com/jaipur/doctors/dr-lalitaditya-malik-cardiothoracic-surgeon/",
+      "https://www.manipalhospitals.com/jaipur/sitemap/"
+    ]
+  },
+  "doc-br-bagaria-manipal": {
+    "profile_url": "https://www.manipalhospitals.com/jaipur/doctors/dr-br-bagaria-orthopaedics-consultant/",
+    "experience_years": 14,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "Manipal Jaipur profile: \"Consultant - Orthopaedics (Joint Replacement & Arthroscopic Surgery)\", \"MBBS | MS - Orthopaedics\", \"14 Years of experience with 6000 plus surgeries\". Fee not available.",
+    "sources": [
+      "https://www.manipalhospitals.com/jaipur/doctors/dr-br-bagaria-orthopaedics-consultant/"
+    ]
+  },
+  "doc-harish-talreja-manipal": {
+    "profile_url": "https://www.manipalhospitals.com/jaipur/doctors/dr-harish-talreja-orthopedic-doctor/",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "notes": "Manipal Jaipur profile: \"Consultant - Orthopaedics\", \"MBBS | MS(Ortho)\". Experience only \"more than a decade\" (null); fee not available.",
+    "sources": [
+      "https://www.manipalhospitals.com/jaipur/doctors/dr-harish-talreja-orthopedic-doctor/"
+    ]
+  },
+  "doc-subhash-kala-sdmh": {
+    "profile_url": null,
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "status": "unverified"
+    },
+    "notes": "SDMH (sdmh.in) renders its doctor directory client-side, so the profile could not be read; the web search budget ran out before another official source could be found. Practice at SDMH not confirmed.",
+    "sources": []
+  },
+  "doc-nitin-kansal-sdmh": {
+    "profile_url": null,
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "status": "unverified"
+    },
+    "notes": "SDMH (sdmh.in) renders its doctor directory client-side, so the profile could not be read; the web search budget ran out before another official source could be found. Practice at SDMH not confirmed.",
+    "sources": []
+  },
+  "doc-priya-agarwal-sdmh": {
+    "profile_url": null,
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "status": "unverified"
+    },
+    "notes": "SDMH (sdmh.in) renders its doctor directory client-side, so the profile could not be read; the web search budget ran out before another official source could be found. Practice at SDMH not confirmed.",
+    "sources": []
+  },
+  "doc-anoop-varma-sdmh": {
+    "profile_url": null,
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "status": "unverified"
+    },
+    "notes": "SDMH (sdmh.in) renders its doctor directory client-side, so the profile could not be read; the web search budget ran out before another official source could be found. Practice at SDMH not confirmed.",
+    "sources": []
+  },
+  "doc-jp-dhamija-mgmch": {
+    "profile_url": null,
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "status": "unverified"
+    },
+    "notes": "No Dr. J. P. Dhamija appears among the ~345 doctor profiles linked from the official MGMCH find-a-doctor page or on its cardiology speciality page. Practice at Mahatma Gandhi Hospital, Sitapura not confirmed.",
+    "sources": [
+      "https://www.mgmch.org/find-a-doctor",
+      "https://www.mgmch.org/speciality/cardiovascular-treatment-in-jaipur"
+    ]
+  },
+  "doc-devendra-lakhotia-mgmch": {
+    "profile_url": "https://www.mgmch.org/doctor-details/dr-devendra-lakhotia/535",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "qualifications": [
+        "MBBS",
+        "MS (Orthopaedics)",
+        "DNB (Orthopaedics)"
+      ]
+    },
+    "notes": "MGMCH profile: \"Professor & HOD\", \"MBBS, MS(ORTHO), DNB (ORTHO)\"; Professor at Mahatma Gandhi Hospital since 4 May 2026 (previously JNU IMSRC, Jaipur). Experience only \"over 18 years\" (null). States life membership of Rajasthan Medical Council but gives no registration number. Only the general guest-relations email is on the page.",
+    "sources": [
+      "https://www.mgmch.org/doctor-details/dr-devendra-lakhotia/535"
+    ]
+  },
+  "doc-mohit-kumar-mgmch": {
+    "profile_url": "https://www.mgmch.org/doctor-details/dr-mohit-kumar/62",
+    "experience_years": null,
+    "consultation_fee": null,
+    "registration_number": null,
+    "medical_council": null,
+    "email": null,
+    "corrections": {
+      "role": "Professor"
+    },
+    "notes": "MGMCH profile: designation \"Professor\", orthopaedic surgeon. Experience only \"over 26 years\" (null). Qualifications are not listed on the page, so seed values are unchanged. IOA/ROSA numbers on the page are society memberships, not council registrations. Seed record has no role field.",
+    "sources": [
+      "https://www.mgmch.org/doctor-details/dr-mohit-kumar/62",
+      "https://www.mgmch.org/find-a-doctor"
+    ]
+  }
+}

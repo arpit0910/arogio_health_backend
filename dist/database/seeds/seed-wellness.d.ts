@@ -72,7 +72,9 @@ export declare function prepareStructuredSessions(): {
 export declare function seedWellness<TQuery extends PgQueryResultHKT, TSchema extends Record<string, unknown>>(db: PgDatabase<TQuery, TSchema>, options?: {
     includeSessions?: boolean;
     publish?: boolean;
+    refresh?: boolean;
 }): Promise<{
     inserted: number;
+    refreshed: number;
     skipped: number;
 }>;

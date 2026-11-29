@@ -1,0 +1,2714 @@
+{
+  "Easy Seat": {
+    "title_hi": "सुखासन",
+    "overview_en": "Easy Seat is a simple cross-legged sitting posture used for breathing practice, meditation and as a resting place between other poses. It should feel steady and unforced, with the spine tall and the shoulders soft.",
+    "overview_hi": "सुखासन पालथी मारकर बैठने की एक सरल मुद्रा है, जिसका उपयोग श्वास अभ्यास, ध्यान और दूसरे आसनों के बीच आराम के लिए किया जाता है। इसमें शरीर स्थिर और सहज महसूस होना चाहिए, रीढ़ सीधी और कंधे ढीले रहें।",
+    "steps": [
+      {
+        "title_en": "Prepare your seat",
+        "title_hi": "आसन तैयार करें",
+        "instruction_en": "Sit on the mat and place a folded blanket or cushion under your hips so they rest a little higher than your knees.",
+        "instruction_hi": "चटाई पर बैठें और कूल्हों के नीचे मोड़ा हुआ कंबल या गद्दी रखें, ताकि कूल्हे घुटनों से थोड़े ऊँचे रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Cross the shins",
+        "title_hi": "पिंडलियाँ क्रॉस करें",
+        "instruction_en": "Cross your shins loosely in front of you so each foot rests under the opposite knee. Let the knees drop as far as they comfortably go.",
+        "instruction_hi": "पिंडलियों को ढीले ढंग से सामने क्रॉस करें, ताकि हर पैर विपरीत घुटने के नीचे रहे। घुटनों को जितना आराम से नीचे जाएँ, जाने दें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Press lightly through your sitting bones and lift the crown of your head upward. Rest your hands on your knees or thighs.",
+        "instruction_hi": "बैठने की हड्डियों से हल्का दबाव दें और सिर के ऊपरी हिस्से को ऊपर की ओर उठाएँ। हाथों को घुटनों या जाँघों पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Settle the shoulders",
+        "title_hi": "कंधे ढीले छोड़ें",
+        "instruction_en": "Let the shoulders drop away from the ears and soften your jaw and face. Keep your gaze soft or close your eyes.",
+        "instruction_hi": "कंधों को कानों से दूर नीचे आने दें और जबड़ा व चेहरा ढीला रखें। नज़र कोमल रखें या आँखें बंद कर लें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally through your nose, noticing the gentle rise and fall of the belly.",
+        "instruction_hi": "इसी स्थिति में रहें और नाक से सहज साँस लेते रहें, पेट के हल्के उठने-गिरने पर ध्यान दें।",
+        "seconds": 60
+      },
+      {
+        "title_en": "Switch the cross and release",
+        "title_hi": "क्रॉस बदलें और बाहर आएँ",
+        "instruction_en": "Uncross the legs, stretch them out for a moment, then re-cross with the other shin in front if you plan to sit longer.",
+        "instruction_hi": "पैरों को खोलें, कुछ पल के लिए सीधा फैलाएँ, और यदि और देर बैठना हो तो दूसरी पिंडली आगे रखकर फिर से क्रॉस करें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Encourages an upright, relaxed sitting posture, gently opens the hips and gives a comfortable base for breathing practice and meditation. Many people find it helps them feel calm and settled.",
+    "benefits_hi": "यह सीधी और आरामदायक बैठने की आदत को बढ़ावा देता है, कूल्हों को हल्का खोलता है और श्वास अभ्यास व ध्यान के लिए एक सहज आधार देता है। कई लोगों को इससे शांति और स्थिरता का अनुभव होता है।",
+    "cautions_en": "Take care with recent knee, hip or ankle injuries. If your knees ache or your feet go numb, raise the seat higher or sit on a chair instead. Avoid slumping, which can strain the lower back.",
+    "cautions_hi": "घुटने, कूल्हे या टखने में हाल की चोट हो तो सावधानी रखें। अगर घुटनों में दर्द हो या पैर सुन्न होने लगें, तो आसन ऊँचा करें या कुर्सी पर बैठें। झुककर बैठने से बचें, इससे कमर पर दबाव पड़ सकता है।",
+    "modifications_en": "Sit on a higher cushion or block, place rolled blankets under each knee, or sit with your back against a wall. You can also sit on a chair with both feet flat on the floor.",
+    "modifications_hi": "ऊँची गद्दी या ब्लॉक पर बैठें, हर घुटने के नीचे लपेटा हुआ कंबल रखें, या दीवार से पीठ टिकाकर बैठें। आप दोनों पैर ज़मीन पर रखकर कुर्सी पर भी बैठ सकते हैं।",
+    "video": {
+      "id": "zLvJD7iKVhw",
+      "title": "Sukhasana (The Easy Pose) - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Staff Pose": {
+    "title_hi": "दंडासन",
+    "overview_en": "Staff Pose is a seated posture with the legs stretched forward and the torso upright, like a straight staff. It looks simple, but it teaches the active, tall sitting that many other seated poses build on.",
+    "overview_hi": "दंडासन में पैरों को सामने सीधा फैलाकर धड़ को एक सीधे डंडे की तरह सीधा रखा जाता है। यह सरल दिखता है, लेकिन यह सक्रिय और सीधे बैठने का अभ्यास कराता है, जिस पर कई दूसरे बैठकर किए जाने वाले आसन आधारित हैं।",
+    "steps": [
+      {
+        "title_en": "Sit with legs forward",
+        "title_hi": "पैर आगे करके बैठें",
+        "instruction_en": "Sit on the mat with both legs stretched in front of you, feet together or hip-width apart. Sit on a folded blanket if your lower back rounds.",
+        "instruction_hi": "चटाई पर बैठें और दोनों पैर सामने फैलाएँ, पैर साथ या कूल्हों की चौड़ाई पर रखें। अगर कमर गोल हो रही हो तो मोड़े हुए कंबल पर बैठें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the hands",
+        "title_hi": "हाथ रखें",
+        "instruction_en": "Place your palms or fingertips on the floor beside your hips, fingers pointing forward.",
+        "instruction_hi": "हथेलियाँ या उंगलियों के सिरे कूल्हों के पास ज़मीन पर रखें, उंगलियाँ आगे की ओर रहें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Engage the legs",
+        "title_hi": "पैरों को सक्रिय करें",
+        "instruction_en": "Flex your feet so the toes point up and gently firm the thighs. Keep a slight bend in the knees if the backs of your legs feel tight.",
+        "instruction_hi": "पैरों के पंजे ऊपर की ओर मोड़ें और जाँघों को हल्का कसें। अगर पैरों के पीछे खिंचाव ज़्यादा लगे तो घुटनों में हल्का मोड़ रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the chest",
+        "title_hi": "छाती उठाएँ",
+        "instruction_en": "Press lightly into your hands and sitting bones and lift through the chest. Keep the shoulders relaxed and the chin level.",
+        "instruction_hi": "हाथों और बैठने की हड्डियों से हल्का दबाव देकर छाती ऊपर उठाएँ। कंधे ढीले और ठुड्डी सीधी रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing smoothly, and feel the spine stay tall from the base to the crown of the head.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें और महसूस करें कि रीढ़ नीचे से सिर तक सीधी बनी है।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Soften the legs and hands, shake out the legs gently and rest.",
+        "instruction_hi": "पैरों और हाथों को ढीला छोड़ें, पैरों को हल्का हिलाएँ और आराम करें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Builds awareness of upright posture, gently stretches the backs of the legs and strengthens the muscles that support the spine. It is a useful starting point for seated forward bends and twists.",
+    "benefits_hi": "यह सीधे बैठने की जागरूकता बढ़ाता है, पैरों के पिछले हिस्से को हल्का खींचता है और रीढ़ को सहारा देने वाली मांसपेशियों को मज़बूत करता है। यह आगे झुकने और मोड़ वाले आसनों की अच्छी शुरुआत है।",
+    "cautions_en": "Take care with lower back pain, sciatica or wrist injuries. If you cannot sit upright without rounding, raise your hips on a blanket and bend the knees. Avoid locking or forcing the knees straight.",
+    "cautions_hi": "कमर दर्द, साइटिका या कलाई की चोट होने पर सावधानी रखें। अगर बिना झुके सीधे नहीं बैठ पा रहे, तो कंबल पर बैठें और घुटने मोड़ें। घुटनों को ज़बरदस्ती सीधा या लॉक न करें।",
+    "modifications_en": "Sit on a folded blanket or block, bend the knees with a rolled towel beneath them, or sit with your back against a wall for support.",
+    "modifications_hi": "मोड़े हुए कंबल या ब्लॉक पर बैठें, घुटनों के नीचे लपेटा हुआ तौलिया रखकर उन्हें मोड़ें, या सहारे के लिए दीवार से पीठ टिकाकर बैठें।",
+    "video": {
+      "id": "FQxe2DVLlmM",
+      "title": "Yoga Pose Breakdown | Dandasana (aka Staff Pose) | Adventure Yoga with Stephen Ewashkiw",
+      "author": "Adventure Yoga with Stephen Ewashkiw",
+      "match": "exact"
+    }
+  },
+  "Bound Angle": {
+    "title_hi": "बद्ध कोणासन",
+    "overview_en": "Bound Angle, sometimes called Butterfly, is a seated pose with the soles of the feet together and the knees resting out to the sides. It gives a gentle stretch to the inner thighs and hips while you sit tall.",
+    "overview_hi": "बद्ध कोणासन, जिसे तितली आसन भी कहते हैं, में पैरों के तलवे आपस में मिलाकर घुटनों को दोनों ओर टिकाया जाता है। सीधे बैठे रहते हुए यह जाँघों के अंदरूनी हिस्से और कूल्हों में हल्का खिंचाव देता है।",
+    "steps": [
+      {
+        "title_en": "Sit on support",
+        "title_hi": "सहारे पर बैठें",
+        "instruction_en": "Sit on a folded blanket with your legs stretched out in front of you.",
+        "instruction_hi": "मोड़े हुए कंबल पर बैठें और पैर सामने फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bring the soles together",
+        "title_hi": "तलवे मिलाएँ",
+        "instruction_en": "Bend your knees and bring the soles of your feet together, letting the knees open out to the sides. Draw the heels in only as close as feels comfortable.",
+        "instruction_hi": "घुटने मोड़ें और पैरों के तलवे आपस में मिलाएँ, घुटनों को दोनों ओर खुलने दें। एड़ियों को उतना ही पास लाएँ जितना आरामदायक लगे।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Support the knees",
+        "title_hi": "घुटनों को सहारा दें",
+        "instruction_en": "If your knees are high off the floor, place cushions or blocks under each thigh so the hips can relax.",
+        "instruction_hi": "अगर घुटने ज़मीन से काफ़ी ऊपर हैं, तो हर जाँघ के नीचे गद्दी या ब्लॉक रखें ताकि कूल्हे ढीले हो सकें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Hold your ankles or shins and lengthen your spine upward. Keep the shoulders soft and the chest open.",
+        "instruction_hi": "टखनों या पिंडलियों को पकड़ें और रीढ़ को ऊपर की ओर लंबा करें। कंधे ढीले और छाती खुली रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally. Let the knees settle on their own without pressing them down.",
+        "instruction_hi": "यहीं रहें और सहज साँस लेते रहें। घुटनों को दबाए बिना उन्हें अपने आप नीचे बैठने दें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come out",
+        "title_hi": "बाहर आएँ",
+        "instruction_en": "Use your hands to bring the knees together, then stretch the legs out in front of you.",
+        "instruction_hi": "हाथों की मदद से घुटनों को पास लाएँ, फिर पैरों को सामने फैला दें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently stretches the inner thighs, groin and hips and encourages an upright seated posture. It is often found calming and is a common preparation for meditation seats.",
+    "benefits_hi": "यह जाँघों के अंदरूनी हिस्से, जांघ-जोड़ और कूल्हों को हल्का खींचता है और सीधे बैठने को बढ़ावा देता है। यह अक्सर शांत करने वाला लगता है और ध्यान की मुद्राओं की तैयारी में उपयोग होता है।",
+    "cautions_en": "Take care with groin, knee or hip injuries. Never push the knees toward the floor with your hands. If the lower back rounds or aches, sit higher and move the feet farther from your body.",
+    "cautions_hi": "जांघ-जोड़, घुटने या कूल्हे की चोट होने पर सावधानी रखें। घुटनों को हाथों से कभी नीचे न दबाएँ। अगर कमर गोल हो या दर्द करे, तो ऊँचा बैठें और पैरों को शरीर से थोड़ा दूर रखें।",
+    "modifications_en": "Sit on a higher cushion, support the outer thighs with blocks or pillows, move the feet farther forward, or sit against a wall for back support.",
+    "modifications_hi": "ऊँची गद्दी पर बैठें, जाँघों के बाहरी हिस्से के नीचे ब्लॉक या तकिए रखें, पैरों को और आगे रखें, या पीठ के सहारे के लिए दीवार से टिककर बैठें।",
+    "video": {
+      "id": "ti3tbscESUY",
+      "title": "Bound Angle Pose - Yoga Journal Poses",
+      "author": "Yoga Journal",
+      "match": "exact"
+    }
+  },
+  "Seated Forward Bend": {
+    "title_hi": "पश्चिमोत्तानासन",
+    "overview_en": "Seated Forward Bend is a calming fold over straight or softly bent legs. The aim is to hinge from the hips with a long spine rather than to reach the feet, so the stretch is felt along the back of the body.",
+    "overview_hi": "पश्चिमोत्तानासन में सीधे या हल्के मुड़े पैरों के ऊपर आगे झुका जाता है। इसका उद्देश्य पैरों तक पहुँचना नहीं, बल्कि रीढ़ को लंबा रखते हुए कूल्हों से झुकना है, ताकि शरीर के पिछले हिस्से में खिंचाव महसूस हो।",
+    "steps": [
+      {
+        "title_en": "Begin in Staff Pose",
+        "title_hi": "दंडासन से शुरू करें",
+        "instruction_en": "Sit with your legs stretched forward, sitting on a folded blanket if your back rounds. Keep the knees soft.",
+        "instruction_hi": "पैरों को सामने फैलाकर बैठें, अगर पीठ गोल हो तो मोड़े हुए कंबल पर बैठें। घुटने हल्के ढीले रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen upward",
+        "title_hi": "ऊपर की ओर लंबा करें",
+        "instruction_en": "Raise your arms overhead or rest your hands on your thighs and lift through the chest.",
+        "instruction_hi": "हाथों को सिर के ऊपर उठाएँ या जाँघों पर रखें और छाती को ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hinge from the hips",
+        "title_hi": "कूल्हों से झुकें",
+        "instruction_en": "Tilt your pelvis forward and lean the torso over the legs, keeping the spine long. Stop as soon as you feel a moderate stretch.",
+        "instruction_hi": "श्रोणि को आगे झुकाएँ और रीढ़ को लंबा रखते हुए धड़ को पैरों के ऊपर लाएँ। मध्यम खिंचाव महसूस होते ही रुक जाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Rest the hands",
+        "title_hi": "हाथ टिकाएँ",
+        "instruction_en": "Let your hands rest on your shins, ankles or a strap looped around the feet. Do not pull yourself deeper.",
+        "instruction_hi": "हाथों को पिंडलियों, टखनों या पैरों के चारों ओर लगी पट्टी पर टिकाएँ। खुद को खींचकर और नीचे न ले जाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe slowly. With each out-breath, let the shoulders, neck and face soften.",
+        "instruction_hi": "यहीं रहें और धीरे-धीरे साँस लें। हर साँस छोड़ते हुए कंधे, गर्दन और चेहरा ढीला होने दें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Roll up slowly",
+        "title_hi": "धीरे से ऊपर आएँ",
+        "instruction_en": "Bend the knees a little more, place your hands beside you and slowly lift the torso back to upright.",
+        "instruction_hi": "घुटनों को थोड़ा और मोड़ें, हाथ बगल में रखें और धीरे-धीरे धड़ को सीधा करें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings, calves and back of the body and can feel quieting for the mind. It also encourages mobility in the hips.",
+    "benefits_hi": "यह जाँघों के पिछले हिस्से, पिंडलियों और पीठ में खिंचाव देता है और मन को शांत महसूस करा सकता है। यह कूल्हों की गतिशीलता को भी बढ़ावा देता है।",
+    "cautions_en": "Avoid or keep very gentle with a slipped disc, acute lower back pain, sciatica or a hamstring injury. Pregnant practitioners should keep the legs apart and avoid compressing the belly. Never bounce or force the fold.",
+    "cautions_hi": "स्लिप डिस्क, तेज़ कमर दर्द, साइटिका या हैमस्ट्रिंग की चोट होने पर इसे न करें या बहुत हल्के से करें। गर्भवती महिलाएँ पैरों को अलग रखें और पेट पर दबाव से बचें। कभी झटका न दें और ज़बरदस्ती न झुकें।",
+    "modifications_en": "Sit on a higher blanket, bend the knees generously, use a strap around the feet, or rest your forehead or chest on a bolster or pillows placed on the legs.",
+    "modifications_hi": "ऊँचे कंबल पर बैठें, घुटनों को अच्छे से मोड़ें, पैरों के चारों ओर पट्टी लगाएँ, या पैरों पर रखे बोल्स्टर या तकियों पर माथा या छाती टिकाएँ।",
+    "video": {
+      "id": "KEHlujKHjjw",
+      "title": "How to do the SITTING FORWARD BEND or Paschimottanasana : Technique & Benefits",
+      "author": "Sivananda Yoga Centre, Gurgaon",
+      "match": "exact"
+    }
+  },
+  "Head-to-Knee Pose": {
+    "title_hi": "जानु शीर्षासन",
+    "overview_en": "Head-to-Knee Pose is a one-legged seated forward bend: one leg stays long while the other foot rests against the inner thigh. It offers a focused stretch along the back of the straight leg and a quiet, inward feel.",
+    "overview_hi": "जानु शीर्षासन एक पैर से किया जाने वाला आगे झुकने का आसन है: एक पैर सीधा रहता है और दूसरा पैर अंदरूनी जाँघ से सटा रहता है। यह सीधे पैर के पिछले हिस्से में केंद्रित खिंचाव देता है और भीतर की ओर शांति का अनुभव कराता है।",
+    "steps": [
+      {
+        "title_en": "Set up the legs",
+        "title_hi": "पैरों को व्यवस्थित करें",
+        "instruction_en": "Sit on a blanket with both legs forward. Bend your right knee and place the right sole against the inner left thigh, letting the right knee rest out to the side.",
+        "instruction_hi": "कंबल पर दोनों पैर आगे करके बैठें। दायाँ घुटना मोड़ें और दाएँ तलवे को बाईं अंदरूनी जाँघ से लगाएँ, दाएँ घुटने को बगल में टिकने दें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Turn toward the long leg",
+        "title_hi": "सीधे पैर की ओर मुड़ें",
+        "instruction_en": "Turn your chest so it faces the straight left leg. Keep the left knee soft and toes pointing up.",
+        "instruction_hi": "छाती को सीधे बाएँ पैर की ओर घुमाएँ। बायाँ घुटना हल्का ढीला और पंजे ऊपर की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Fold forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Lengthen your spine, then hinge from the hips over the straight leg. Rest your hands on the shin, ankle or a strap.",
+        "instruction_hi": "रीढ़ को लंबा करें, फिर कूल्हों से सीधे पैर के ऊपर झुकें। हाथों को पिंडली, टखने या पट्टी पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay with an easy stretch, breathing naturally and letting the neck relax.",
+        "instruction_hi": "आरामदायक खिंचाव में रहें, सहज साँस लें और गर्दन को ढीला रहने दें।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Rise and switch sides",
+        "title_hi": "ऊपर आएँ और तरफ़ बदलें",
+        "instruction_en": "Slowly come up, straighten the bent leg, then repeat with the left knee bent and the right leg long for the same time.",
+        "instruction_hi": "धीरे से ऊपर आएँ, मुड़ा पैर सीधा करें, फिर बायाँ घुटना मोड़कर और दायाँ पैर सीधा रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to sitting with both legs forward and gently shake them out.",
+        "instruction_hi": "दोनों पैर आगे करके बैठ जाएँ और उन्हें हल्का हिलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings, calves, hips and back one side at a time, and many people find the folded shape restful. It can help you notice differences between your left and right sides.",
+    "benefits_hi": "यह एक-एक तरफ़ जाँघों के पिछले हिस्से, पिंडलियों, कूल्हों और पीठ को खींचता है, और कई लोगों को यह झुकी मुद्रा आरामदायक लगती है। यह बाएँ और दाएँ हिस्से के अंतर को समझने में भी मदद करता है।",
+    "cautions_en": "Take care with knee injuries on the bent-leg side, lower back problems, sciatica or hamstring strain. If the bent knee hurts, support it with a cushion. Do not force the head toward the knee.",
+    "cautions_hi": "मुड़े पैर वाले घुटने की चोट, कमर की समस्या, साइटिका या हैमस्ट्रिंग खिंचाव होने पर सावधानी रखें। अगर मुड़ा घुटना दर्द करे तो उसके नीचे गद्दी रखें। सिर को ज़बरदस्ती घुटने तक न ले जाएँ।",
+    "modifications_en": "Sit higher on a folded blanket, bend the straight leg slightly, loop a strap around the foot, or place a cushion under the bent knee.",
+    "modifications_hi": "मोड़े हुए कंबल पर ऊँचा बैठें, सीधे पैर को हल्का मोड़ें, पैर के चारों ओर पट्टी लगाएँ, या मुड़े घुटने के नीचे गद्दी रखें।",
+    "video": {
+      "id": "m_wHNBpSD-0",
+      "title": "How To: Head to Knee Pose (Janu Sirsasana) | Tips & Modifications",
+      "author": "Black Yogi Nico Marie",
+      "match": "exact"
+    }
+  },
+  "Revolved Head-to-Knee Pose": {
+    "title_hi": "परिवृत्त जानु शीर्षासन",
+    "overview_en": "Revolved Head-to-Knee Pose is a seated side bend over one straight leg, with the chest turned to face forward or slightly up. It creates a long, gentle stretch along the side of the body from hip to fingertips.",
+    "overview_hi": "परिवृत्त जानु शीर्षासन में एक सीधे पैर की ओर बगल से झुका जाता है और छाती सामने या थोड़ी ऊपर की ओर रहती है। यह कूल्हे से उंगलियों तक शरीर के बगल वाले हिस्से में लंबा और कोमल खिंचाव देता है।",
+    "steps": [
+      {
+        "title_en": "Open the legs",
+        "title_hi": "पैर खोलें",
+        "instruction_en": "Sit on a blanket and open your legs to a comfortable straddle. Bend your right knee and bring the right foot toward the inner left thigh.",
+        "instruction_hi": "कंबल पर बैठें और पैरों को आराम से चौड़ा खोलें। दायाँ घुटना मोड़ें और दाएँ पैर को बाईं अंदरूनी जाँघ की ओर लाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lean toward the long leg",
+        "title_hi": "सीधे पैर की ओर झुकें",
+        "instruction_en": "Place your left forearm or hand on the inside of the left leg, or on a block, and lean the torso sideways toward that leg.",
+        "instruction_hi": "बाएँ अग्रबाहु या हाथ को बाएँ पैर के अंदर की ओर या ब्लॉक पर रखें और धड़ को उस पैर की ओर बगल में झुकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Reach the top arm",
+        "title_hi": "ऊपर वाला हाथ फैलाएँ",
+        "instruction_en": "Raise your right arm up and over toward the left foot, keeping your chest facing forward rather than down.",
+        "instruction_hi": "दायाँ हाथ उठाकर ऊपर से बाएँ पैर की ओर ले जाएँ, छाती को नीचे नहीं बल्कि सामने की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay with a comfortable side stretch, breathing into the ribs on the upper side.",
+        "instruction_hi": "आरामदायक बगल के खिंचाव में रहें और ऊपर वाली पसलियों में साँस भरते रहें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come up and switch",
+        "title_hi": "ऊपर आएँ और तरफ़ बदलें",
+        "instruction_en": "Lift the torso back to centre, change the legs and repeat on the other side for the same time.",
+        "instruction_hi": "धड़ को बीच में वापस लाएँ, पैर बदलें और दूसरी तरफ़ उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Bring both legs together in front of you and sit quietly for a few breaths.",
+        "instruction_hi": "दोनों पैर सामने साथ ले आएँ और कुछ साँसों तक शांत बैठें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the side body, shoulders, hamstrings and inner thighs, and offers a feeling of space through the ribs. It adds lateral movement to a seated practice.",
+    "benefits_hi": "यह शरीर के बगल वाले हिस्से, कंधों, जाँघों के पिछले और अंदरूनी हिस्से को खींचता है और पसलियों में खुलापन महसूस कराता है। यह बैठकर किए जाने वाले अभ्यास में बगल की गति जोड़ता है।",
+    "cautions_en": "Take care with shoulder, neck, knee or lower back injuries. Keep the neck relaxed and look forward if looking up strains it. Avoid collapsing the chest toward the floor.",
+    "cautions_hi": "कंधे, गर्दन, घुटने या कमर की चोट होने पर सावधानी रखें। गर्दन ढीली रखें और अगर ऊपर देखने से खिंचाव हो तो सामने देखें। छाती को ज़मीन की ओर गिरने न दें।",
+    "modifications_en": "Rest the lower hand on a block, keep the top hand on your head instead of reaching, bend the straight leg, or sit on a higher blanket.",
+    "modifications_hi": "नीचे वाले हाथ को ब्लॉक पर रखें, ऊपर वाले हाथ को फैलाने की बजाय सिर पर रखें, सीधे पैर को मोड़ें, या ऊँचे कंबल पर बैठें।",
+    "video": {
+      "id": "wVJ9tspKrwY",
+      "title": "How to do Revolved Head to Knee Pose | Restorative Pose | Parivrtta Janu Sirsasana wtih Chan",
+      "author": "YogawithYL",
+      "match": "exact"
+    }
+  },
+  "Seated Straddle": {
+    "title_hi": "उपविष्ट कोणासन (सीधे बैठकर)",
+    "overview_en": "Seated Straddle is an upright seated pose with the legs opened wide. You stay tall rather than folding, which gives a steady stretch to the inner thighs and invites good posture.",
+    "overview_hi": "इस आसन में पैरों को चौड़ा खोलकर सीधा बैठा जाता है। आगे झुकने के बजाय सीधे रहने से जाँघों के अंदरूनी हिस्से में स्थिर खिंचाव मिलता है और अच्छी मुद्रा बनती है।",
+    "steps": [
+      {
+        "title_en": "Sit on support",
+        "title_hi": "सहारे पर बैठें",
+        "instruction_en": "Sit on a folded blanket with your legs stretched forward.",
+        "instruction_hi": "मोड़े हुए कंबल पर बैठें और पैर सामने फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Open the legs",
+        "title_hi": "पैर खोलें",
+        "instruction_en": "Slide your legs apart to a comfortable angle. Keep the knees and toes pointing up toward the ceiling.",
+        "instruction_hi": "पैरों को आराम से एक कोण तक दोनों ओर खोलें। घुटने और पंजे छत की ओर रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the hands",
+        "title_hi": "हाथ रखें",
+        "instruction_en": "Place your hands on the floor behind your hips or in front of you to help you sit upright.",
+        "instruction_hi": "सीधे बैठने में मदद के लिए हाथ कूल्हों के पीछे या सामने ज़मीन पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Root down through the sitting bones and lift the chest. Keep the shoulders relaxed and the feet gently flexed.",
+        "instruction_hi": "बैठने की हड्डियों को ज़मीन पर टिकाएँ और छाती ऊपर उठाएँ। कंधे ढीले रखें और पंजे हल्के ऊपर मोड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay upright and breathe naturally, feeling the inner legs lengthen.",
+        "instruction_hi": "सीधे रहें और सहज साँस लेते हुए पैरों के अंदरूनी हिस्से को लंबा होता महसूस करें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Close the legs",
+        "title_hi": "पैर बंद करें",
+        "instruction_en": "Bend the knees, use your hands to bring the legs back together and stretch them forward.",
+        "instruction_hi": "घुटने मोड़ें, हाथों की मदद से पैरों को पास लाएँ और सामने फैला दें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the inner thighs and hamstrings and supports upright sitting. It is a gentle preparation for wide-legged forward bends.",
+    "benefits_hi": "यह जाँघों के अंदरूनी और पिछले हिस्से को खींचता है और सीधे बैठने में मदद करता है। यह चौड़े पैरों वाले आगे झुकने के आसनों की हल्की तैयारी है।",
+    "cautions_en": "Take care with groin or hamstring strains, knee problems or lower back pain. Open the legs only as wide as you can while keeping the kneecaps facing up.",
+    "cautions_hi": "जांघ-जोड़ या हैमस्ट्रिंग में खिंचाव, घुटने की समस्या या कमर दर्द होने पर सावधानी रखें। पैरों को उतना ही खोलें जितना घुटनों को ऊपर की ओर रखते हुए संभव हो।",
+    "modifications_en": "Sit on a higher cushion, bend the knees with rolled blankets under them, narrow the angle of the legs, or sit with your back against a wall.",
+    "modifications_hi": "ऊँची गद्दी पर बैठें, घुटनों के नीचे लपेटा कंबल रखकर उन्हें मोड़ें, पैरों का कोण कम करें, या दीवार से पीठ टिकाकर बैठें।",
+    "video": {
+      "id": "mDWiZ5QwSC0",
+      "title": "How To: Wide Legged Seated Forward Fold Pose (Upavishta Konasana) Modifications & Tips",
+      "author": "Black Yogi Nico Marie",
+      "match": "exact"
+    }
+  },
+  "Wide-Angle Seated Forward Bend": {
+    "title_hi": "उपविष्ट कोणासन",
+    "overview_en": "Wide-Angle Seated Forward Bend is a forward fold from a wide-legged seat. You lean forward from the hips only as far as the body allows, keeping the spine long and the legs active.",
+    "overview_hi": "उपविष्ट कोणासन में पैरों को चौड़ा खोलकर बैठने के बाद आगे झुका जाता है। रीढ़ को लंबा और पैरों को सक्रिय रखते हुए केवल उतना ही आगे झुकें जितना शरीर अनुमति दे।",
+    "steps": [
+      {
+        "title_en": "Take a wide seat",
+        "title_hi": "चौड़ा बैठें",
+        "instruction_en": "Sit on a folded blanket and open your legs to a modest, comfortable width with knees and toes facing up.",
+        "instruction_hi": "मोड़े हुए कंबल पर बैठें और पैरों को मध्यम, आरामदायक चौड़ाई तक खोलें, घुटने और पंजे ऊपर रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Place your hands on the floor in front of you and lengthen the spine upward.",
+        "instruction_hi": "हाथों को सामने ज़मीन पर रखें और रीढ़ को ऊपर की ओर लंबा करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Walk the hands forward",
+        "title_hi": "हाथ आगे बढ़ाएँ",
+        "instruction_en": "Hinge from the hips and walk your hands forward a little. Keep the chest open and stop where you can still breathe easily.",
+        "instruction_hi": "कूल्हों से झुकें और हाथों को थोड़ा आगे बढ़ाएँ। छाती खुली रखें और जहाँ आसानी से साँस ले सकें, वहीं रुकें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Support the torso",
+        "title_hi": "धड़ को सहारा दें",
+        "instruction_en": "Rest your forearms on a block, bolster or chair seat if the floor feels far away.",
+        "instruction_hi": "अगर ज़मीन दूर लगे, तो अग्रबाहुओं को ब्लॉक, बोल्स्टर या कुर्सी की सीट पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here with natural breathing, letting the inner thighs and back soften.",
+        "instruction_hi": "सहज साँस के साथ यहीं रहें, जाँघों के अंदरूनी हिस्से और पीठ को ढीला होने दें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come up and close",
+        "title_hi": "ऊपर आएँ और पैर बंद करें",
+        "instruction_en": "Walk the hands back toward you to sit up, then bend the knees and bring the legs together.",
+        "instruction_hi": "हाथों को वापस अपनी ओर लाकर सीधे बैठें, फिर घुटने मोड़कर पैरों को साथ लाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the inner thighs, hamstrings and back, and gives the hips room to open. The supported version can feel restful and grounding.",
+    "benefits_hi": "यह जाँघों के अंदरूनी और पिछले हिस्से और पीठ को खींचता है और कूल्हों को खुलने की जगह देता है। सहारे वाला रूप आरामदायक और स्थिर करने वाला लग सकता है।",
+    "cautions_en": "Avoid or keep very gentle with lower back injury, a slipped disc, sciatica or groin and hamstring strains. Do not round the back sharply or pull yourself deeper with the arms.",
+    "cautions_hi": "कमर की चोट, स्लिप डिस्क, साइटिका या जांघ-जोड़ और हैमस्ट्रिंग के खिंचाव में इसे न करें या बहुत हल्के से करें। पीठ को तेज़ी से गोल न करें और हाथों से खुद को खींचकर आगे न ले जाएँ।",
+    "modifications_en": "Sit higher, bend the knees, keep the legs closer together, or rest your forearms or forehead on a bolster, stacked pillows or a chair seat.",
+    "modifications_hi": "ऊँचा बैठें, घुटने मोड़ें, पैरों को थोड़ा पास रखें, या अग्रबाहु या माथा बोल्स्टर, तकियों के ढेर या कुर्सी की सीट पर टिकाएँ।",
+    "video": {
+      "id": "xma7RRCL94k",
+      "title": "Upavistha Konasana. Wide-Angled Seated Forward Bend. Iyengar Yoga Tutorial",
+      "author": "Yoga with Lin and Leo",
+      "match": "exact"
+    }
+  },
+  "Seated Sage Twist": {
+    "title_hi": "भरद्वाजासन",
+    "overview_en": "Seated Sage Twist, or Bharadvaja’s Twist, is a gentle seated twist with both lower legs folded to one side. The torso turns away from the feet, giving a mild rotation that many beginners find approachable.",
+    "overview_hi": "भरद्वाजासन एक हल्का बैठकर किया जाने वाला मोड़ है, जिसमें दोनों निचले पैर एक ओर मोड़े रहते हैं। धड़ पैरों से विपरीत दिशा में घूमता है, जिससे हल्का घुमाव मिलता है और यह शुरुआती लोगों के लिए आसान रहता है।",
+    "steps": [
+      {
+        "title_en": "Fold the legs to one side",
+        "title_hi": "पैर एक ओर मोड़ें",
+        "instruction_en": "Sit on a folded blanket, bend both knees and swing your feet to the left so they rest beside your left hip.",
+        "instruction_hi": "मोड़े हुए कंबल पर बैठें, दोनों घुटने मोड़ें और पैरों को बाईं ओर घुमाकर बाएँ कूल्हे के पास रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Press both sitting bones down as evenly as you can and lift through the crown of the head.",
+        "instruction_hi": "दोनों बैठने की हड्डियों को जितना हो सके बराबर नीचे दबाएँ और सिर के ऊपरी भाग से ऊपर उठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn the chest",
+        "title_hi": "छाती घुमाएँ",
+        "instruction_en": "Turn your chest to the right, away from your feet. Place your left hand on your right knee and your right hand on the floor behind you.",
+        "instruction_hi": "छाती को दाईं ओर, पैरों से दूर घुमाएँ। बायाँ हाथ दाएँ घुटने पर और दायाँ हाथ पीछे ज़मीन पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Grow taller as you breathe in and soften into the turn as you breathe out. Keep the neck relaxed.",
+        "instruction_hi": "साँस लेते हुए थोड़ा लंबा हों और साँस छोड़ते हुए मोड़ में ढीले हों। गर्दन ढीली रखें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Return and switch",
+        "title_hi": "वापस आएँ और तरफ़ बदलें",
+        "instruction_en": "Turn back to centre, swing the feet to the right side and twist to the left for the same time.",
+        "instruction_hi": "बीच में वापस आएँ, पैरों को दाईं ओर ले जाएँ और उतनी ही देर बाईं ओर मुड़ें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Come back to centre and stretch your legs out in front of you.",
+        "instruction_hi": "बीच में आएँ और पैरों को सामने फैला दें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently mobilises the spine, stretches the shoulders and chest, and offers a mild, accessible twist. It can feel refreshing after long periods of sitting.",
+    "benefits_hi": "यह रीढ़ को हल्का गतिशील करता है, कंधों और छाती को खींचता है और एक आसान, हल्का मोड़ देता है। लंबे समय तक बैठने के बाद यह ताज़गी भरा लग सकता है।",
+    "cautions_en": "Take care with spinal disc problems, recent back surgery, knee or hip pain, or during pregnancy (twist gently from the upper back only). Never use the arms to crank the twist deeper.",
+    "cautions_hi": "रीढ़ की डिस्क की समस्या, हाल की पीठ की सर्जरी, घुटने या कूल्हे के दर्द, या गर्भावस्था में सावधानी रखें (केवल ऊपरी पीठ से हल्का मुड़ें)। हाथों के ज़ोर से मोड़ को कभी ज़्यादा न खींचें।",
+    "modifications_en": "Sit higher on a blanket under the hip that tilts down, or practise the twist sitting sideways on a chair holding the backrest.",
+    "modifications_hi": "जो कूल्हा नीचे झुकता है उसके नीचे कंबल रखकर ऊँचा बैठें, या कुर्सी पर बगल से बैठकर पीठ के सहारे को पकड़ते हुए मोड़ का अभ्यास करें।",
+    "video": {
+      "id": "fC38wmAgG3U",
+      "title": "Bharadvajasana I Bharadvaja’s Twist by Allison Eaton",
+      "author": "Yandara Yoga Institute",
+      "match": "exact"
+    }
+  },
+  "Half Lord of the Fishes": {
+    "title_hi": "अर्ध मत्स्येन्द्रासन",
+    "overview_en": "Half Lord of the Fishes is a classic seated twist in which one foot crosses over the opposite leg and the torso turns toward the raised knee. The twist should come from length in the spine, not from levering with the arm.",
+    "overview_hi": "अर्ध मत्स्येन्द्रासन एक पारंपरिक बैठकर किया जाने वाला मोड़ है, जिसमें एक पैर दूसरे पैर के ऊपर से क्रॉस होता है और धड़ उठे घुटने की ओर घूमता है। मोड़ रीढ़ की लंबाई से आना चाहिए, हाथ के ज़ोर से नहीं।",
+    "steps": [
+      {
+        "title_en": "Set up the legs",
+        "title_hi": "पैरों को व्यवस्थित करें",
+        "instruction_en": "Sit on a blanket with legs forward. Bend your right knee and place the right foot on the floor outside the left knee. Keep the left leg straight or fold it so the left heel rests near the right hip.",
+        "instruction_hi": "कंबल पर पैर आगे करके बैठें। दायाँ घुटना मोड़ें और दायाँ पैर बाएँ घुटने के बाहर ज़मीन पर रखें। बायाँ पैर सीधा रखें या मोड़कर बाईं एड़ी दाएँ कूल्हे के पास रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen",
+        "title_hi": "लंबा करें",
+        "instruction_en": "Place your right hand on the floor behind you and lift through the spine.",
+        "instruction_hi": "दायाँ हाथ पीछे ज़मीन पर रखें और रीढ़ को ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn toward the knee",
+        "title_hi": "घुटने की ओर मुड़ें",
+        "instruction_en": "Hug the right knee with your left arm and gently turn your chest to the right. Let the head follow last.",
+        "instruction_hi": "बाएँ हाथ से दाएँ घुटने को पकड़ें और छाती को धीरे से दाईं ओर घुमाएँ। सिर सबसे आख़िर में मुड़े।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay tall and breathe naturally. Keep both sitting bones grounded and the shoulders soft.",
+        "instruction_hi": "सीधे रहें और सहज साँस लें। दोनों बैठने की हड्डियाँ ज़मीन पर और कंधे ढीले रखें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Unwind and switch",
+        "title_hi": "वापस आएँ और तरफ़ बदलें",
+        "instruction_en": "Turn back to centre, change the legs and twist to the left for the same time.",
+        "instruction_hi": "बीच में वापस आएँ, पैर बदलें और उतनी ही देर बाईं ओर मुड़ें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to centre and stretch both legs forward.",
+        "instruction_hi": "बीच में आएँ और दोनों पैर सामने फैलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Encourages rotation through the spine, stretches the outer hips, shoulders and chest, and can leave the back feeling refreshed. It also helps build awareness of tall sitting.",
+    "benefits_hi": "यह रीढ़ में घुमाव को बढ़ावा देता है, कूल्हों के बाहरी हिस्से, कंधों और छाती को खींचता है और पीठ में ताज़गी महसूस करा सकता है। यह सीधे बैठने की जागरूकता भी बढ़ाता है।",
+    "cautions_en": "Take care with disc problems, recent spinal or abdominal surgery, sacroiliac pain, or pregnancy. Do not force the twist with the elbow. Ease off if you feel pinching in the lower back.",
+    "cautions_hi": "डिस्क की समस्या, हाल की रीढ़ या पेट की सर्जरी, सैक्रोइलियक दर्द या गर्भावस्था में सावधानी रखें। कोहनी के ज़ोर से मोड़ न करें। कमर में चुभन महसूस हो तो ढीला छोड़ें।",
+    "modifications_en": "Keep the bottom leg straight, sit on a higher blanket, hug the knee with both arms instead of hooking the elbow, or practise a twist seated on a chair.",
+    "modifications_hi": "नीचे वाला पैर सीधा रखें, ऊँचे कंबल पर बैठें, कोहनी फँसाने की बजाय दोनों हाथों से घुटना पकड़ें, या कुर्सी पर बैठकर मोड़ का अभ्यास करें।",
+    "video": {
+      "id": "qJo_T0Ks354",
+      "title": "Half Lord of the Fishes Pose Yoga Tutorial by Yoga Design Lab",
+      "author": "Yoga Design Lab",
+      "match": "exact"
+    }
+  },
+  "Marichi Seated Twist": {
+    "title_hi": "मरीच्यासन III",
+    "overview_en": "Marichi Seated Twist is a seated twist with one leg long and the other foot planted near the sitting bone. The chest turns toward the bent knee, creating a steady rotation through the upper and middle back.",
+    "overview_hi": "मरीच्यासन III में एक पैर सीधा रहता है और दूसरा पैर बैठने की हड्डी के पास ज़मीन पर टिका होता है। छाती मुड़े घुटने की ओर घूमती है, जिससे ऊपरी और मध्य पीठ में स्थिर घुमाव बनता है।",
+    "steps": [
+      {
+        "title_en": "Plant one foot",
+        "title_hi": "एक पैर टिकाएँ",
+        "instruction_en": "Sit on a blanket with legs forward. Bend your right knee and place the right foot flat on the floor close to the right sitting bone.",
+        "instruction_hi": "कंबल पर पैर आगे करके बैठें। दायाँ घुटना मोड़ें और दायाँ पैर दाईं बैठने की हड्डी के पास ज़मीन पर सपाट रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Place your right hand behind you and lift through the chest. Keep the left leg active with the toes pointing up.",
+        "instruction_hi": "दायाँ हाथ पीछे रखें और छाती ऊपर उठाएँ। बायाँ पैर सक्रिय रखें, पंजे ऊपर की ओर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn toward the knee",
+        "title_hi": "घुटने की ओर मुड़ें",
+        "instruction_en": "Wrap your left arm around the right knee and turn your chest gently to the right.",
+        "instruction_hi": "बायाँ हाथ दाएँ घुटने के चारों ओर लपेटें और छाती को धीरे से दाईं ओर घुमाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally. Use each in-breath to sit a little taller.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें। हर साँस लेते हुए थोड़ा और सीधा बैठें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Unwind and switch",
+        "title_hi": "वापस आएँ और तरफ़ बदलें",
+        "instruction_en": "Return to centre, straighten the right leg and repeat with the left knee bent, turning to the left.",
+        "instruction_hi": "बीच में आएँ, दायाँ पैर सीधा करें और बायाँ घुटना मोड़कर बाईं ओर मुड़ते हुए दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Straighten both legs and sit quietly for a few breaths.",
+        "instruction_hi": "दोनों पैर सीधे करें और कुछ साँसों तक शांत बैठें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Mobilises the spine, stretches the outer hip and shoulders, and supports good sitting posture. Many people find twists like this refreshing for the back.",
+    "benefits_hi": "यह रीढ़ को गतिशील करता है, कूल्हे के बाहरी हिस्से और कंधों को खींचता है और सही बैठने की मुद्रा में मदद करता है। कई लोगों को ऐसे मोड़ पीठ के लिए ताज़गी भरे लगते हैं।",
+    "cautions_en": "Take care with disc injuries, recent back or abdominal surgery, sacroiliac pain, or pregnancy. Avoid forcing the twist with the arm, and stop if you feel sharp pain in the back or knee.",
+    "cautions_hi": "डिस्क की चोट, हाल की पीठ या पेट की सर्जरी, सैक्रोइलियक दर्द या गर्भावस्था में सावधानी रखें। हाथ के ज़ोर से मोड़ न करें और पीठ या घुटने में तेज़ दर्द हो तो रुक जाएँ।",
+    "modifications_en": "Sit higher on a blanket, bend the long leg slightly, place the back hand on a block, or hug the knee with both hands instead of wrapping.",
+    "modifications_hi": "कंबल पर ऊँचा बैठें, सीधे पैर को हल्का मोड़ें, पीछे वाले हाथ को ब्लॉक पर रखें, या लपेटने की बजाय दोनों हाथों से घुटना पकड़ें।",
+    "video": {
+      "id": "J27xfBuz4bE",
+      "title": "Yoga Poses: Marichyasana 3, Marichi’s Twist",
+      "author": "Yoga with Jane",
+      "match": "exact"
+    }
+  },
+  "Marichi Forward Bend Prep": {
+    "title_hi": "मरीच्यासन I (तैयारी)",
+    "overview_en": "Marichi Forward Bend Prep is a gentle version of Marichyasana I: one foot is planted near the hip and the other leg stays long while you lean forward a little. It combines a mild hamstring stretch with steady, tall sitting.",
+    "overview_hi": "यह मरीच्यासन I का हल्का रूप है: एक पैर कूल्हे के पास टिका रहता है और दूसरा पैर सीधा रहता है, और आप थोड़ा आगे झुकते हैं। इसमें हैमस्ट्रिंग का हल्का खिंचाव और स्थिर, सीधा बैठना दोनों शामिल हैं।",
+    "steps": [
+      {
+        "title_en": "Plant one foot",
+        "title_hi": "एक पैर टिकाएँ",
+        "instruction_en": "Sit on a blanket with legs forward. Bend your right knee and place the right foot near the right sitting bone, leaving a little space between the foot and the left thigh.",
+        "instruction_hi": "कंबल पर पैर आगे करके बैठें। दायाँ घुटना मोड़ें और दायाँ पैर दाईं बैठने की हड्डी के पास रखें, पैर और बाईं जाँघ के बीच थोड़ी जगह छोड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Face the long leg",
+        "title_hi": "सीधे पैर की ओर देखें",
+        "instruction_en": "Turn your chest to face the straight left leg and lift through the spine.",
+        "instruction_hi": "छाती को सीधे बाएँ पैर की ओर करें और रीढ़ को ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lean forward slightly",
+        "title_hi": "थोड़ा आगे झुकें",
+        "instruction_en": "Hinge from the hips and lean forward a little over the long leg. Rest your hands on the left shin or the floor.",
+        "instruction_hi": "कूल्हों से झुकें और सीधे पैर के ऊपर थोड़ा आगे झुकें। हाथों को बाईं पिंडली या ज़मीन पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing smoothly, keeping the back long rather than rounded.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें, पीठ को गोल करने के बजाय लंबा रखें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rise and switch sides",
+        "title_hi": "ऊपर आएँ और तरफ़ बदलें",
+        "instruction_en": "Come up slowly, change legs and repeat on the other side for the same time.",
+        "instruction_hi": "धीरे से ऊपर आएँ, पैर बदलें और दूसरी तरफ़ उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Straighten both legs and relax.",
+        "instruction_hi": "दोनों पैर सीधे करें और आराम करें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings and the hip of the bent leg, and helps prepare the body for deeper seated forward bends.",
+    "benefits_hi": "यह हैमस्ट्रिंग और मुड़े पैर वाले कूल्हे को खींचता है और शरीर को गहरे बैठकर आगे झुकने वाले आसनों के लिए तैयार करता है।",
+    "cautions_en": "Take care with lower back pain, disc problems, hamstring strain or knee pain in the bent leg. Keep the fold small and avoid pulling yourself forward.",
+    "cautions_hi": "कमर दर्द, डिस्क की समस्या, हैमस्ट्रिंग खिंचाव या मुड़े पैर के घुटने में दर्द होने पर सावधानी रखें। झुकाव कम रखें और खुद को खींचकर आगे न ले जाएँ।",
+    "modifications_en": "Sit higher on a blanket, bend the long leg slightly, use a strap around the extended foot, or stay upright without folding.",
+    "modifications_hi": "कंबल पर ऊँचा बैठें, सीधे पैर को हल्का मोड़ें, फैले हुए पैर के चारों ओर पट्टी लगाएँ, या बिना झुके सीधे बैठे रहें।",
+    "video": {
+      "id": "n2Upo_RvYHU",
+      "title": "Deep Forward Bends - Marichyasana I. Sages Pose. Iyengar Yoga.",
+      "author": "Yoga with Lin and Leo",
+      "match": "exact"
+    }
+  },
+  "Seated Cow Face Legs": {
+    "title_hi": "गोमुखासन (पैरों की स्थिति)",
+    "overview_en": "Seated Cow Face Legs stacks one thigh over the other with the feet beside the hips, giving a deep but quiet stretch to the outer hips. Sitting on support makes the shape far more comfortable.",
+    "overview_hi": "इस आसन में एक जाँघ को दूसरी के ऊपर रखा जाता है और पैर कूल्हों के पास रहते हैं, जिससे कूल्हों के बाहरी हिस्से में गहरा लेकिन शांत खिंचाव मिलता है। सहारे पर बैठने से यह स्थिति काफ़ी आरामदायक हो जाती है।",
+    "steps": [
+      {
+        "title_en": "Sit on support",
+        "title_hi": "सहारे पर बैठें",
+        "instruction_en": "Sit on a folded blanket or cushion with both knees bent.",
+        "instruction_hi": "दोनों घुटने मोड़कर मोड़े हुए कंबल या गद्दी पर बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Cross the thighs",
+        "title_hi": "जाँघें क्रॉस करें",
+        "instruction_en": "Cross your right thigh over the left, stacking the knees as closely as is comfortable. Leave space between the knees if needed.",
+        "instruction_hi": "दाईं जाँघ को बाईं के ऊपर क्रॉस करें और घुटनों को जितना आराम से हो सके ऊपर-नीचे रखें। ज़रूरत हो तो घुटनों के बीच जगह छोड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the feet",
+        "title_hi": "पैर रखें",
+        "instruction_en": "Bring the feet out beside the hips, or keep the bottom leg straight if that feels better.",
+        "instruction_hi": "पैरों को कूल्हों के बगल में लाएँ, या अगर बेहतर लगे तो नीचे वाला पैर सीधा रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Rest your hands on your feet or knees and lengthen the spine. Keep both sitting bones grounded.",
+        "instruction_hi": "हाथों को पैरों या घुटनों पर रखें और रीढ़ को लंबा करें। दोनों बैठने की हड्डियाँ ज़मीन पर टिकी रहें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, and let the outer hips soften.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें और कूल्हों के बाहरी हिस्से को ढीला होने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Uncross the legs, then repeat with the left thigh on top for the same time.",
+        "instruction_hi": "पैर खोलें, फिर बाईं जाँघ ऊपर रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Uncross the legs and stretch them forward.",
+        "instruction_hi": "पैर खोलें और उन्हें सामने फैला दें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the outer hips, glutes and thighs and gives a steady, grounded seat. It can help you notice and gently address tightness in the hips.",
+    "benefits_hi": "यह कूल्हों के बाहरी हिस्से, नितंबों और जाँघों को खींचता है और एक स्थिर आसन देता है। यह कूल्हों की जकड़न को पहचानने और हल्के से कम करने में मदद कर सकता है।",
+    "cautions_en": "Avoid with knee injuries or pain in the knees when crossing, and take care with hip replacements or sacroiliac issues. If you feel twisting pressure in the knee, back out.",
+    "cautions_hi": "घुटनों की चोट या क्रॉस करते समय घुटनों में दर्द हो तो इसे न करें, और हिप रिप्लेसमेंट या सैक्रोइलियक समस्या में सावधानी रखें। घुटने में मरोड़ जैसा दबाव लगे तो बाहर आ जाएँ।",
+    "modifications_en": "Sit on a higher block, keep the bottom leg straight, leave space between the knees, or practise a simple cross-legged seat instead.",
+    "modifications_hi": "ऊँचे ब्लॉक पर बैठें, नीचे वाला पैर सीधा रखें, घुटनों के बीच जगह रखें, या इसकी बजाय सरल पालथी में बैठें।",
+    "video": {
+      "id": "9kvCbdNuAbI",
+      "title": "Asana Lab: Cow-face Pose (Gomukhasana)",
+      "author": "Yogea Yoga",
+      "match": "exact"
+    }
+  },
+  "Cow Face Arms With Strap": {
+    "title_hi": "पट्टी के साथ गोमुखासन (हाथों की स्थिति)",
+    "overview_en": "Cow Face Arms With Strap is a shoulder stretch where one arm reaches down the back from above and the other reaches up from below, with a strap linking the hands. The strap lets you open the shoulders without straining.",
+    "overview_hi": "इस आसन में एक हाथ ऊपर से पीठ पर नीचे जाता है और दूसरा नीचे से ऊपर, और दोनों हाथों को एक पट्टी जोड़ती है। पट्टी की मदद से कंधे बिना ज़ोर लगाए खुलते हैं।",
+    "steps": [
+      {
+        "title_en": "Sit tall with a strap",
+        "title_hi": "पट्टी लेकर सीधे बैठें",
+        "instruction_en": "Sit in any comfortable position or on a chair and hold a strap in your right hand.",
+        "instruction_hi": "किसी भी आरामदायक स्थिति में या कुर्सी पर बैठें और दाएँ हाथ में पट्टी पकड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Raise the top arm",
+        "title_hi": "ऊपर वाला हाथ उठाएँ",
+        "instruction_en": "Lift your right arm overhead, bend the elbow and let the strap hang down your back.",
+        "instruction_hi": "दायाँ हाथ सिर के ऊपर उठाएँ, कोहनी मोड़ें और पट्टी को पीठ पर नीचे लटकने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach the lower arm",
+        "title_hi": "नीचे वाला हाथ बढ़ाएँ",
+        "instruction_en": "Bring your left arm behind your back, bend the elbow and take hold of the strap. Keep the hands well apart.",
+        "instruction_hi": "बायाँ हाथ पीठ के पीछे लाएँ, कोहनी मोड़ें और पट्टी पकड़ें। दोनों हाथों के बीच अच्छी दूरी रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align and hold",
+        "title_hi": "स्थिति ठीक करें और रुकें",
+        "instruction_en": "Keep the top elbow pointing up, the head upright and the ribs from flaring forward. Breathe naturally.",
+        "instruction_hi": "ऊपर वाली कोहनी ऊपर की ओर, सिर सीधा और पसलियाँ आगे निकलने न दें। सहज साँस लें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Release the strap slowly, shake out the arms and repeat with the left arm on top for the same time.",
+        "instruction_hi": "पट्टी धीरे से छोड़ें, हाथों को हल्का हिलाएँ और बायाँ हाथ ऊपर रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Lower both arms and roll the shoulders gently a few times.",
+        "instruction_hi": "दोनों हाथ नीचे करें और कंधों को कुछ बार धीरे से घुमाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the shoulders, chest, triceps and upper arms and encourages an open chest. It can be a pleasant break for people who sit at a desk for long periods.",
+    "benefits_hi": "यह कंधों, छाती, बाँह के पिछले हिस्से और ऊपरी बाँहों को खींचता है और छाती को खुला रखने में मदद करता है। लंबे समय तक डेस्क पर बैठने वालों के लिए यह अच्छा विराम हो सकता है।",
+    "cautions_en": "Take care with shoulder injuries, rotator cuff problems, frozen shoulder or neck pain. Keep the stretch mild and do not pull hard on the strap.",
+    "cautions_hi": "कंधे की चोट, रोटेटर कफ़ की समस्या, फ्रोज़न शोल्डर या गर्दन दर्द में सावधानी रखें। खिंचाव हल्का रखें और पट्टी को ज़ोर से न खींचें।",
+    "modifications_en": "Use a longer strap or towel, keep the top hand resting on the back of the head, or practise just one arm at a time.",
+    "modifications_hi": "लंबी पट्टी या तौलिया उपयोग करें, ऊपर वाले हाथ को सिर के पीछे टिकाकर रखें, या एक बार में केवल एक हाथ का अभ्यास करें।",
+    "video": {
+      "id": "C2hSKVpazyA",
+      "title": "Cow Face Arms pose with strap.mov",
+      "author": "Sweat Green",
+      "match": "exact"
+    }
+  },
+  "Fire Log Pose": {
+    "title_hi": "अग्निस्तंभासन",
+    "overview_en": "Fire Log Pose stacks one shin on top of the other like logs on a fire, giving a strong stretch to the outer hips. Done loosely and with support, it can be a quiet, grounding hip opener.",
+    "overview_hi": "अग्निस्तंभासन में एक पिंडली को दूसरी के ऊपर लकड़ियों की तरह रखा जाता है, जिससे कूल्हों के बाहरी हिस्से में गहरा खिंचाव मिलता है। ढीले ढंग से और सहारे के साथ करने पर यह शांत और स्थिर करने वाला आसन हो सकता है।",
+    "steps": [
+      {
+        "title_en": "Sit on a cushion",
+        "title_hi": "गद्दी पर बैठें",
+        "instruction_en": "Sit on a cushion or folded blanket with your knees bent and feet on the floor.",
+        "instruction_hi": "घुटने मोड़कर और पैर ज़मीन पर रखकर गद्दी या मोड़े हुए कंबल पर बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the lower shin",
+        "title_hi": "नीचे वाली पिंडली रखें",
+        "instruction_en": "Lower your left leg so the shin lies on the floor roughly parallel to the front of the mat.",
+        "instruction_hi": "बाएँ पैर को नीचे लाएँ ताकि पिंडली चटाई के सामने वाले किनारे के लगभग समानांतर ज़मीन पर रहे।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Stack the top shin",
+        "title_hi": "ऊपर वाली पिंडली रखें",
+        "instruction_en": "Place your right shin on top of the left, ankle near the left knee. Flex both feet and support the top knee with a cushion if it floats.",
+        "instruction_hi": "दाईं पिंडली को बाईं के ऊपर रखें, टखना बाएँ घुटने के पास। दोनों पंजे मोड़ें और अगर ऊपर वाला घुटना हवा में रहे तो उसके नीचे गद्दी रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Lengthen the spine and rest the hands beside you or on your shins. Lean forward only slightly if you wish.",
+        "instruction_hi": "रीढ़ को लंबा करें और हाथों को बगल में या पिंडलियों पर रखें। चाहें तो बस थोड़ा आगे झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally. Keep the shape loose rather than pressing the knees down.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें। घुटनों को दबाने के बजाय स्थिति को ढीला रखें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Unstack the legs and repeat with the left shin on top for the same time.",
+        "instruction_hi": "पैर हटाएँ और बाईं पिंडली ऊपर रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Stretch both legs forward and gently rock them side to side.",
+        "instruction_hi": "दोनों पैर सामने फैलाएँ और उन्हें धीरे से दाएँ-बाएँ हिलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the outer hips, glutes and groin, and is often used to prepare the hips for cross-legged meditation seats.",
+    "benefits_hi": "यह कूल्हों के बाहरी हिस्से, नितंबों और जांघ-जोड़ को खींचता है और अक्सर पालथी वाली ध्यान मुद्राओं के लिए कूल्हों को तैयार करने में उपयोग होता है।",
+    "cautions_en": "Avoid with knee injuries or if you feel pain in the knee joint; the stretch should be in the hip, not the knee. Take care with hip replacements and lower back pain.",
+    "cautions_hi": "घुटने की चोट हो या घुटने के जोड़ में दर्द लगे तो इसे न करें; खिंचाव कूल्हे में होना चाहिए, घुटने में नहीं। हिप रिप्लेसमेंट और कमर दर्द में सावधानी रखें।",
+    "modifications_en": "Sit higher, place a block or cushion under the top knee, keep the top foot on the floor in front of the bottom shin, or use a simple cross-legged seat.",
+    "modifications_hi": "ऊँचा बैठें, ऊपर वाले घुटने के नीचे ब्लॉक या गद्दी रखें, ऊपर वाले पैर को नीचे वाली पिंडली के सामने ज़मीन पर रखें, या सरल पालथी में बैठें।",
+    "video": {
+      "id": "JOHyjsP6pjw",
+      "title": "How To: Fire Log Pose, Agnistambhasana for Better Hip Mobility",
+      "author": "Move with Marcia",
+      "match": "exact"
+    }
+  },
+  "Hero Pose With Block": {
+    "title_hi": "ब्लॉक के साथ वीरासन",
+    "overview_en": "Hero Pose With Block is a kneeling seat in which the hips rest on a block placed between the feet. The block raises the seat so the knees and ankles can settle comfortably while the spine stays tall.",
+    "overview_hi": "इस आसन में घुटनों के बल बैठकर कूल्हों को दोनों पैरों के बीच रखे ब्लॉक पर टिकाया जाता है। ब्लॉक से आसन ऊँचा हो जाता है, जिससे घुटने और टखने आराम से बैठ पाते हैं और रीढ़ सीधी रहती है।",
+    "steps": [
+      {
+        "title_en": "Kneel with padding",
+        "title_hi": "गद्दी पर घुटने टेकें",
+        "instruction_en": "Kneel on a folded blanket with your knees close together and your feet a little wider than your hips.",
+        "instruction_hi": "मोड़े हुए कंबल पर घुटने टेकें, घुटने पास-पास और पैर कूल्हों से थोड़े चौड़े रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the block",
+        "title_hi": "ब्लॉक रखें",
+        "instruction_en": "Set a block on its highest or middle height between your feet.",
+        "instruction_hi": "ब्लॉक को सबसे ऊँची या बीच वाली ऊँचाई पर पैरों के बीच रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Sit back",
+        "title_hi": "पीछे बैठें",
+        "instruction_en": "Slowly lower your hips onto the block. Point the tops of the feet straight back with the toes untucked.",
+        "instruction_hi": "धीरे-धीरे कूल्हों को ब्लॉक पर टिकाएँ। पैरों का ऊपरी भाग सीधा पीछे की ओर और उंगलियाँ सपाट रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Rest your hands on your thighs, lift through the chest and let the shoulders relax.",
+        "instruction_hi": "हाथों को जाँघों पर रखें, छाती ऊपर उठाएँ और कंधे ढीले छोड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally. If the knees complain, raise the block higher.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें। अगर घुटनों में असुविधा हो तो ब्लॉक और ऊँचा करें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come out",
+        "title_hi": "बाहर आएँ",
+        "instruction_en": "Lean forward onto your hands, lift the hips, then step one leg at a time out in front of you.",
+        "instruction_hi": "हाथों पर आगे झुकें, कूल्हे उठाएँ, फिर एक-एक पैर सामने निकालें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the fronts of the thighs, knees and ankles and gives a stable, upright seat for breathing practice. It can be a comfortable alternative to cross-legged sitting.",
+    "benefits_hi": "यह जाँघों के सामने वाले हिस्से, घुटनों और टखनों को खींचता है और श्वास अभ्यास के लिए स्थिर, सीधा आसन देता है। यह पालथी में बैठने का आरामदायक विकल्प हो सकता है।",
+    "cautions_en": "Avoid with knee injuries, recent knee surgery or pain at the knees or ankles. Never let the hips drop to the floor if it strains the knees. Choose a chair if kneeling is uncomfortable.",
+    "cautions_hi": "घुटने की चोट, हाल की घुटने की सर्जरी या घुटनों और टखनों में दर्द होने पर इसे न करें। अगर घुटनों पर ज़ोर पड़े तो कूल्हों को ज़मीन तक न ले जाएँ। घुटने टेकना असहज हो तो कुर्सी चुनें।",
+    "modifications_en": "Stack two blocks or a bolster, place a rolled towel under the ankles, put a thin folded cloth behind the knees, or sit on a chair instead.",
+    "modifications_hi": "दो ब्लॉक या बोल्स्टर रखें, टखनों के नीचे लपेटा हुआ तौलिया रखें, घुटनों के पीछे पतला मोड़ा कपड़ा रखें, या कुर्सी पर बैठें।",
+    "video": {
+      "id": "qviPWXF63vw",
+      "title": "How To: Hero Pose Tips & Modifications",
+      "author": "Black Yogi Nico Marie",
+      "match": "exact"
+    }
+  },
+  "Thunderbolt Pose": {
+    "title_hi": "वज्रासन",
+    "overview_en": "Thunderbolt Pose is a kneeling seat with the hips resting on the heels. Traditionally practised after meals and for breathing practice, it offers a firm, upright base and a steady feel.",
+    "overview_hi": "वज्रासन घुटनों के बल बैठने का आसन है, जिसमें कूल्हे एड़ियों पर टिके रहते हैं। परंपरागत रूप से इसे भोजन के बाद और श्वास अभ्यास के लिए किया जाता है, और यह एक मज़बूत, सीधा आधार देता है।",
+    "steps": [
+      {
+        "title_en": "Kneel on padding",
+        "title_hi": "गद्दी पर घुटने टेकें",
+        "instruction_en": "Kneel on a folded blanket with knees together and the tops of the feet flat on the mat.",
+        "instruction_hi": "मोड़े हुए कंबल पर घुटने साथ रखकर टेकें और पैरों का ऊपरी भाग चटाई पर सपाट रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Sit back on the heels",
+        "title_hi": "एड़ियों पर बैठें",
+        "instruction_en": "Lower your hips slowly onto your heels. Let the big toes touch and the heels open slightly.",
+        "instruction_hi": "धीरे-धीरे कूल्हों को एड़ियों पर टिकाएँ। अंगूठे आपस में छुएँ और एड़ियाँ थोड़ी खुली रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Place your hands on your thighs, lift the chest and keep the head balanced over the shoulders.",
+        "instruction_hi": "हाथों को जाँघों पर रखें, छाती उठाएँ और सिर को कंधों के ऊपर संतुलित रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally through the nose. Keep the face and shoulders soft.",
+        "instruction_hi": "नाक से सहज साँस लेते हुए यहीं रहें। चेहरा और कंधे ढीले रखें।",
+        "seconds": 60
+      },
+      {
+        "title_en": "Come out",
+        "title_hi": "बाहर आएँ",
+        "instruction_en": "Lean forward onto your hands, lift the hips and stretch the legs out behind or in front of you. Gently move the ankles.",
+        "instruction_hi": "हाथों पर आगे झुकें, कूल्हे उठाएँ और पैरों को पीछे या सामने फैलाएँ। टखनों को हल्का घुमाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gives a stable, upright seat for breathing and meditation, stretches the fronts of the thighs and ankles, and is traditionally done after meals as a calm resting posture.",
+    "benefits_hi": "यह श्वास और ध्यान के लिए स्थिर, सीधा आसन देता है, जाँघों के सामने वाले हिस्से और टखनों को खींचता है, और परंपरागत रूप से भोजन के बाद शांत विश्राम मुद्रा के रूप में किया जाता है।",
+    "cautions_en": "Avoid with knee injuries, recent knee or ankle surgery, or pain in the knees or ankles. If the feet go numb or the knees ache, come out and use a higher seat.",
+    "cautions_hi": "घुटने की चोट, हाल की घुटने या टखने की सर्जरी, या घुटनों और टखनों में दर्द होने पर इसे न करें। पैर सुन्न हों या घुटने दर्द करें तो बाहर आएँ और ऊँचा आसन लें।",
+    "modifications_en": "Place a folded blanket or block between the heels and hips, a rolled towel under the ankles, or sit on a chair with your feet flat.",
+    "modifications_hi": "एड़ियों और कूल्हों के बीच मोड़ा कंबल या ब्लॉक रखें, टखनों के नीचे लपेटा तौलिया रखें, या पैर सपाट रखकर कुर्सी पर बैठें।",
+    "video": {
+      "id": "e-IdkJqSSS8",
+      "title": "How to do Thunderbolt Pose - Vajrasana Tutorial, Variations, Modifications, Tips & Tricks",
+      "author": "Di Hickman",
+      "match": "exact"
+    }
+  },
+  "Seated Side Bend": {
+    "title_hi": "पार्श्व सुखासन",
+    "overview_en": "Seated Side Bend is a gentle lateral stretch from a cross-legged seat. One hand rests on the floor while the other arm reaches up and over, opening the side of the body from the hip to the fingertips.",
+    "overview_hi": "पार्श्व सुखासन पालथी में बैठकर बगल की ओर किया जाने वाला हल्का खिंचाव है। एक हाथ ज़मीन पर रहता है और दूसरा हाथ ऊपर से उस ओर जाता है, जिससे कूल्हे से उंगलियों तक शरीर का बगल वाला हिस्सा खुलता है।",
+    "steps": [
+      {
+        "title_en": "Sit cross-legged",
+        "title_hi": "पालथी में बैठें",
+        "instruction_en": "Sit in a loose cross-legged seat on a cushion, spine tall.",
+        "instruction_hi": "गद्दी पर ढीली पालथी में बैठें, रीढ़ सीधी रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place one hand down",
+        "title_hi": "एक हाथ नीचे रखें",
+        "instruction_en": "Place your right hand or forearm on the floor or a block beside your right hip.",
+        "instruction_hi": "दाएँ हाथ या अग्रबाहु को दाएँ कूल्हे के पास ज़मीन या ब्लॉक पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach up and over",
+        "title_hi": "ऊपर और बगल में फैलाएँ",
+        "instruction_en": "Raise your left arm and reach it up and over to the right, keeping both sitting bones grounded.",
+        "instruction_hi": "बायाँ हाथ उठाएँ और ऊपर से दाईं ओर फैलाएँ, दोनों बैठने की हड्डियाँ ज़मीन पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the chest facing forward and breathe into the stretched left side.",
+        "instruction_hi": "छाती सामने की ओर रखें और खिंचे हुए बाएँ हिस्से में साँस भरें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Come back to centre and repeat to the left for the same time.",
+        "instruction_hi": "बीच में वापस आएँ और उतनी ही देर बाईं ओर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to centre, rest the hands on the knees and take a few easy breaths.",
+        "instruction_hi": "बीच में आएँ, हाथ घुटनों पर रखें और कुछ आसान साँसें लें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the side body, ribs and shoulders and can make breathing feel more spacious. It is an easy way to add side-to-side movement to seated practice.",
+    "benefits_hi": "यह शरीर के बगल वाले हिस्से, पसलियों और कंधों को खींचता है और साँस लेने में खुलापन महसूस करा सकता है। बैठकर किए अभ्यास में बगल की गति जोड़ने का यह आसान तरीका है।",
+    "cautions_en": "Take care with shoulder injuries, neck pain or recent abdominal surgery. Keep the bend small and avoid collapsing forward.",
+    "cautions_hi": "कंधे की चोट, गर्दन दर्द या हाल की पेट की सर्जरी में सावधानी रखें। झुकाव कम रखें और आगे की ओर न गिरें।",
+    "modifications_en": "Keep the top hand on your hip or head, rest the lower hand on a block, or do the side bend sitting on a chair.",
+    "modifications_hi": "ऊपर वाला हाथ कमर या सिर पर रखें, नीचे वाला हाथ ब्लॉक पर टिकाएँ, या कुर्सी पर बैठकर बगल में झुकें।",
+    "video": {
+      "id": "3Y8pA3msvy8",
+      "title": "How To: Seated Side Bend Pose, Parsva Sukhasana, for a Hip and Back Stretch",
+      "author": "Move with Marcia",
+      "match": "exact"
+    }
+  },
+  "Seated Eagle Arms": {
+    "title_hi": "बैठकर गरुड़ासन (हाथों की स्थिति)",
+    "overview_en": "Seated Eagle Arms wraps one arm around the other in front of the chest while you sit. It creates a gentle stretch across the upper back and between the shoulder blades.",
+    "overview_hi": "इस आसन में बैठे-बैठे छाती के सामने एक हाथ को दूसरे के चारों ओर लपेटा जाता है। इससे ऊपरी पीठ और कंधों की हड्डियों के बीच हल्का खिंचाव बनता है।",
+    "steps": [
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Sit comfortably on the floor or a chair with the spine tall and shoulders relaxed.",
+        "instruction_hi": "ज़मीन या कुर्सी पर आराम से बैठें, रीढ़ सीधी और कंधे ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Cross the arms",
+        "title_hi": "हाथ क्रॉस करें",
+        "instruction_en": "Reach both arms forward and cross the right arm under the left at the elbows.",
+        "instruction_hi": "दोनों हाथ आगे बढ़ाएँ और कोहनियों के पास दाएँ हाथ को बाएँ के नीचे क्रॉस करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Wrap or hold",
+        "title_hi": "लपेटें या पकड़ें",
+        "instruction_en": "Bend the elbows and bring the palms toward each other, or simply hold the opposite shoulders if the palms do not meet.",
+        "instruction_hi": "कोहनियाँ मोड़ें और हथेलियों को एक-दूसरे की ओर लाएँ, या अगर हथेलियाँ न मिलें तो विपरीत कंधों को पकड़ लें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the elbows",
+        "title_hi": "कोहनियाँ उठाएँ",
+        "instruction_en": "Lift the elbows to a little below shoulder height and move the hands slightly away from the face.",
+        "instruction_hi": "कोहनियों को कंधे की ऊँचाई से थोड़ा नीचे तक उठाएँ और हाथों को चेहरे से थोड़ा दूर ले जाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe into the upper back. Keep the shoulders away from the ears.",
+        "instruction_hi": "यहीं रहें और ऊपरी पीठ में साँस भरें। कंधों को कानों से दूर रखें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Unwind the arms, shake them out and repeat with the left arm underneath for the same time.",
+        "instruction_hi": "हाथ खोलें, हल्का हिलाएँ और बाएँ हाथ को नीचे रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 40
+      }
+    ],
+    "benefits_en": "Stretches the upper back, shoulders and the area between the shoulder blades, and can ease the feeling of stiffness from long hours at a desk.",
+    "benefits_hi": "यह ऊपरी पीठ, कंधों और कंधे की हड्डियों के बीच के हिस्से को खींचता है और लंबे समय तक डेस्क पर बैठने से होने वाली जकड़न का एहसास कम कर सकता है।",
+    "cautions_en": "Take care with shoulder, elbow or wrist injuries and frozen shoulder. If wrapping causes pain, simply hug the shoulders instead.",
+    "cautions_hi": "कंधे, कोहनी या कलाई की चोट और फ्रोज़न शोल्डर में सावधानी रखें। अगर लपेटने से दर्द हो तो बस कंधों को पकड़ लें।",
+    "modifications_en": "Hold opposite shoulders in a self-hug, keep the elbows lower, or press the backs of the hands together instead of the palms.",
+    "modifications_hi": "खुद को गले लगाने की तरह विपरीत कंधे पकड़ें, कोहनियाँ नीचे रखें, या हथेलियों की बजाय हाथों के पिछले हिस्से मिलाएँ।",
+    "video": {
+      "id": "y0lyTGk7s_o",
+      "title": "Garundasana (eagle pose) arms",
+      "author": "Theresa Moodie Yoga teacher and acupuncturist",
+      "match": "exact"
+    }
+  },
+  "Seated Lotus Prep": {
+    "title_hi": "पद्मासन की तैयारी",
+    "overview_en": "Seated Lotus Prep is a gentle way to work toward lotus-style sitting by resting one shin in front of the other rather than lifting the feet onto the thighs. It quietly opens the hips while protecting the knees.",
+    "overview_hi": "यह पद्मासन की ओर बढ़ने का एक कोमल तरीका है, जिसमें पैरों को जाँघों पर रखने के बजाय एक पिंडली को दूसरी के सामने रखा जाता है। यह घुटनों की रक्षा करते हुए कूल्हों को धीरे-धीरे खोलता है।",
+    "steps": [
+      {
+        "title_en": "Sit on a cushion",
+        "title_hi": "गद्दी पर बैठें",
+        "instruction_en": "Sit on a cushion or folded blanket so your hips are higher than your knees.",
+        "instruction_hi": "गद्दी या मोड़े हुए कंबल पर बैठें ताकि कूल्हे घुटनों से ऊँचे रहें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the first shin",
+        "title_hi": "पहली पिंडली रखें",
+        "instruction_en": "Bend your left knee and rest the left shin on the floor close to your body.",
+        "instruction_hi": "बायाँ घुटना मोड़ें और बाईं पिंडली को शरीर के पास ज़मीन पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the second shin",
+        "title_hi": "दूसरी पिंडली रखें",
+        "instruction_en": "Bend your right knee and place the right shin on the floor in front of the left, both feet resting on the floor.",
+        "instruction_hi": "दायाँ घुटना मोड़ें और दाईं पिंडली को बाईं के सामने ज़मीन पर रखें, दोनों पैर ज़मीन पर टिके रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Support the knees",
+        "title_hi": "घुटनों को सहारा दें",
+        "instruction_en": "If either knee floats, slide a cushion under it so the hips can relax.",
+        "instruction_hi": "अगर कोई घुटना हवा में हो तो उसके नीचे गद्दी रखें ताकि कूल्हे ढीले हो सकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Sit tall with hands on the knees and breathe naturally.",
+        "instruction_hi": "हाथ घुटनों पर रखकर सीधे बैठें और सहज साँस लें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Change which shin is in front and stay for the same time.",
+        "instruction_hi": "आगे वाली पिंडली बदलें और उतनी ही देर रुकें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Stretch both legs forward and gently move the knees.",
+        "instruction_hi": "दोनों पैर सामने फैलाएँ और घुटनों को हल्का हिलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently opens the hips and outer thighs and builds comfort in cross-legged sitting, which can make longer breathing or meditation practice easier.",
+    "benefits_hi": "यह कूल्हों और जाँघों के बाहरी हिस्से को हल्का खोलता है और पालथी में बैठने को आरामदायक बनाता है, जिससे लंबा श्वास या ध्यान अभ्यास आसान हो सकता है।",
+    "cautions_en": "Take care with knee injuries, meniscus problems or ankle pain. The stretch belongs in the hips; if you feel it in the knees, sit higher or choose a simpler seat. Never force the feet onto the thighs.",
+    "cautions_hi": "घुटने की चोट, मेनिस्कस की समस्या या टखने के दर्द में सावधानी रखें। खिंचाव कूल्हों में होना चाहिए; अगर घुटनों में लगे, तो ऊँचा बैठें या सरल आसन चुनें। पैरों को कभी ज़बरदस्ती जाँघों पर न रखें।",
+    "modifications_en": "Sit on a higher cushion, support both knees with blocks or blankets, or sit against a wall. A chair seat is also fine.",
+    "modifications_hi": "ऊँची गद्दी पर बैठें, दोनों घुटनों के नीचे ब्लॉक या कंबल रखें, या दीवार से टिककर बैठें। कुर्सी पर बैठना भी ठीक है।",
+    "video": {
+      "id": "YNwrUHWcoYk",
+      "title": "Learn to Practice Half Lotus Pose -- Ardha Padmasana",
+      "author": "Mindy Arbuckle",
+      "match": "group"
+    }
+  },
+  "Seated Butterfly Forward Fold": {
+    "title_hi": "बद्ध कोणासन में आगे झुकना",
+    "overview_en": "Seated Butterfly Forward Fold adds a gentle forward lean to Bound Angle. With the soles together and the feet a comfortable distance away, you tip forward from the hips for a soft stretch in the hips and back.",
+    "overview_hi": "इस आसन में बद्ध कोणासन के साथ हल्का आगे झुकना जोड़ा जाता है। तलवे मिलाकर और पैरों को आरामदायक दूरी पर रखकर, कूल्हों से आगे झुका जाता है, जिससे कूल्हों और पीठ में हल्का खिंचाव मिलता है।",
+    "steps": [
+      {
+        "title_en": "Take Bound Angle",
+        "title_hi": "बद्ध कोणासन में बैठें",
+        "instruction_en": "Sit on a folded blanket, bring the soles of your feet together and let the knees open out. Keep the feet a little away from your body.",
+        "instruction_hi": "मोड़े हुए कंबल पर बैठें, तलवे मिलाएँ और घुटनों को खुलने दें। पैरों को शरीर से थोड़ा दूर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen",
+        "title_hi": "लंबा करें",
+        "instruction_en": "Hold your ankles or shins and lift through the spine.",
+        "instruction_hi": "टखनों या पिंडलियों को पकड़ें और रीढ़ को ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Tip forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Hinge from the hips and lean forward a little, keeping the elbows relaxed rather than pressing the knees.",
+        "instruction_hi": "कूल्हों से झुकें और थोड़ा आगे झुकें, कोहनियों से घुटनों को दबाने के बजाय उन्हें ढीला रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Rest the head",
+        "title_hi": "सिर टिकाएँ",
+        "instruction_en": "If you like, rest your forehead on a block or cushion placed in front of your feet.",
+        "instruction_hi": "चाहें तो पैरों के सामने रखे ब्लॉक या गद्दी पर माथा टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally and letting the back and hips soften.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें और पीठ व कूल्हों को ढीला होने दें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Roll up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Slowly roll up to sitting, bring the knees together and stretch the legs out.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठें, घुटनों को पास लाएँ और पैर फैलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the inner thighs, groin, hips and lower back, and the supported fold can feel restful and calming.",
+    "benefits_hi": "यह जाँघों के अंदरूनी हिस्से, जांघ-जोड़, कूल्हों और कमर को खींचता है, और सहारे वाला झुकाव आरामदायक व शांत करने वाला लग सकता है।",
+    "cautions_en": "Take care with groin, knee or lower back injuries and disc problems. Do not push the knees down or round the back forcefully. Pregnant practitioners should keep the fold very small.",
+    "cautions_hi": "जांघ-जोड़, घुटने या कमर की चोट और डिस्क की समस्या में सावधानी रखें। घुटनों को नीचे न दबाएँ और पीठ को ज़ोर से गोल न करें। गर्भवती महिलाएँ बहुत कम झुकें।",
+    "modifications_en": "Support the thighs with blocks, move the feet farther away, rest the head on a bolster or stacked pillows, or stay upright.",
+    "modifications_hi": "जाँघों के नीचे ब्लॉक रखें, पैरों को और दूर ले जाएँ, सिर को बोल्स्टर या तकियों पर टिकाएँ, या सीधे बैठे रहें।",
+    "video": {
+      "id": "oTnRg6k6Sr8",
+      "title": "Baddha Konasana (Bound Angle Pose) Tutorial | Encyclopedia of Yoga with Kino MacGregor",
+      "author": "Omstars",
+      "match": "exact"
+    }
+  },
+  "Seated Half Splits": {
+    "title_hi": "बैठकर अर्ध हनुमानासन",
+    "overview_en": "Seated Half Splits is a gentle hamstring stretch done sitting: one leg reaches forward with the heel on the floor while the other knee stays bent. Your hands behind you keep the torso upright, so the stretch stays easy to control.",
+    "overview_hi": "यह बैठकर किया जाने वाला हल्का हैमस्ट्रिंग खिंचाव है: एक पैर एड़ी ज़मीन पर रखकर आगे फैला रहता है और दूसरा घुटना मुड़ा रहता है। पीछे रखे हाथ धड़ को सीधा रखते हैं, जिससे खिंचाव को नियंत्रित करना आसान रहता है।",
+    "steps": [
+      {
+        "title_en": "Sit and bend one knee",
+        "title_hi": "बैठें और एक घुटना मोड़ें",
+        "instruction_en": "Sit on the mat with your left knee bent and the left foot on the floor.",
+        "instruction_hi": "चटाई पर बैठें, बायाँ घुटना मोड़ें और बायाँ पैर ज़मीन पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Extend the other leg",
+        "title_hi": "दूसरा पैर फैलाएँ",
+        "instruction_en": "Stretch your right leg forward with the heel on the floor and toes pointing up. Keep a slight bend in the right knee.",
+        "instruction_hi": "दाएँ पैर को आगे फैलाएँ, एड़ी ज़मीन पर और पंजे ऊपर। दाएँ घुटने में हल्का मोड़ रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Support with the hands",
+        "title_hi": "हाथों से सहारा दें",
+        "instruction_en": "Place your hands on the floor behind you and lift your chest so the torso stays upright.",
+        "instruction_hi": "हाथों को पीछे ज़मीन पर रखें और छाती उठाएँ ताकि धड़ सीधा रहे।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Feel a mild stretch along the back of the right leg and breathe naturally. Lean forward slightly only if it stays comfortable.",
+        "instruction_hi": "दाएँ पैर के पिछले हिस्से में हल्का खिंचाव महसूस करें और सहज साँस लें। आरामदायक लगे तभी थोड़ा आगे झुकें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Bend the right knee, straighten the left leg and repeat for the same time.",
+        "instruction_hi": "दायाँ घुटना मोड़ें, बायाँ पैर सीधा करें और उतनी ही देर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Bend both knees, rest the feet on the floor and relax.",
+        "instruction_hi": "दोनों घुटने मोड़ें, पैर ज़मीन पर रखें और आराम करें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently stretches the hamstrings and calves while keeping the back supported, making it a friendly option for tight legs.",
+    "benefits_hi": "यह पीठ को सहारा देते हुए हैमस्ट्रिंग और पिंडलियों को हल्का खींचता है, इसलिए जकड़े पैरों के लिए यह एक आसान विकल्प है।",
+    "cautions_en": "Take care with hamstring strain, sciatica, knee hyperextension or wrist pain. Avoid locking the knee or pulling yourself forward.",
+    "cautions_hi": "हैमस्ट्रिंग खिंचाव, साइटिका, घुटने के ज़्यादा सीधा होने की प्रवृत्ति या कलाई दर्द में सावधानी रखें। घुटने को लॉक न करें और खुद को खींचकर आगे न ले जाएँ।",
+    "modifications_en": "Sit on a folded blanket, bend the extended knee more, place a rolled towel under the knee, or rest your back against a wall.",
+    "modifications_hi": "मोड़े हुए कंबल पर बैठें, फैले घुटने को और मोड़ें, घुटने के नीचे लपेटा तौलिया रखें, या दीवार से पीठ टिकाएँ।",
+    "video": {
+      "id": "eNeR-6UravY",
+      "title": "Half Splits Yoga Tutorial | Alignment & Origin of Ardha Hanumanasana",
+      "author": "Spiritually Fit Yoga (Amelia Andaleon)",
+      "match": "group"
+    }
+  },
+  "Seated Knee-to-Chest": {
+    "title_hi": "बैठकर घुटना छाती की ओर",
+    "overview_en": "Seated Knee-to-Chest is a simple seated stretch: one foot stays on the floor while you loosely hold the other shin and sit tall. It gives a mild stretch to the hip and lower back without pressure on the spine.",
+    "overview_hi": "यह बैठकर किया जाने वाला सरल खिंचाव है: एक पैर ज़मीन पर रहता है और आप दूसरी पिंडली को ढीले से पकड़कर सीधे बैठते हैं। इससे रीढ़ पर दबाव डाले बिना कूल्हे और कमर में हल्का खिंचाव मिलता है।",
+    "steps": [
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Sit on the mat or a chair with both feet on the floor and the spine upright.",
+        "instruction_hi": "चटाई या कुर्सी पर दोनों पैर ज़मीन पर रखकर सीधे बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold one shin",
+        "title_hi": "एक पिंडली पकड़ें",
+        "instruction_en": "Lift your right knee toward your chest and loosely hold the shin or the back of the thigh with both hands.",
+        "instruction_hi": "दाएँ घुटने को छाती की ओर उठाएँ और दोनों हाथों से पिंडली या जाँघ के पिछले हिस्से को ढीले से पकड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Stay upright",
+        "title_hi": "सीधे रहें",
+        "instruction_en": "Keep the chest lifted and the shoulders relaxed. Let the knee rest where it is without squeezing it inward.",
+        "instruction_hi": "छाती उठी और कंधे ढीले रखें। घुटने को अंदर दबाए बिना जहाँ है वहीं रहने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Breathe naturally and feel a mild stretch in the right hip and lower back.",
+        "instruction_hi": "सहज साँस लें और दाएँ कूल्हे और कमर में हल्का खिंचाव महसूस करें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Lower the right foot and repeat with the left knee for the same time.",
+        "instruction_hi": "दायाँ पैर नीचे रखें और बाएँ घुटने के साथ उतनी ही देर दोहराएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Place both feet down and sit quietly for a breath or two.",
+        "instruction_hi": "दोनों पैर नीचे रखें और एक-दो साँस तक शांत बैठें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently stretches the hip and glutes, encourages an upright posture and offers an easy movement for stiff hips.",
+    "benefits_hi": "यह कूल्हे और नितंबों को हल्का खींचता है, सीधे बैठने को बढ़ावा देता है और जकड़े कूल्हों के लिए आसान गति देता है।",
+    "cautions_en": "Take care after hip replacement surgery (follow your surgeon’s movement limits), with knee pain or with acute lower back pain. Do not pull the knee hard toward you.",
+    "cautions_hi": "हिप रिप्लेसमेंट सर्जरी के बाद (सर्जन द्वारा बताई गति सीमा का पालन करें), घुटने के दर्द या तेज़ कमर दर्द में सावधानी रखें। घुटने को ज़ोर से अपनी ओर न खींचें।",
+    "modifications_en": "Use a strap around the shin, keep the knee lower, or practise seated on a chair with your back supported.",
+    "modifications_hi": "पिंडली के चारों ओर पट्टी लगाएँ, घुटना कम ऊँचा रखें, या पीठ को सहारा देकर कुर्सी पर बैठकर अभ्यास करें।",
+    "video": {
+      "id": "HZ2sHlVL4H0",
+      "title": "How to do Seated Knee to Chest Stretch?",
+      "author": "GetFitso",
+      "match": "exact"
+    }
+  },
+  "Sage Seat": {
+    "title_hi": "सिद्धासन",
+    "overview_en": "Sage Seat, or Siddhasana, is a classic meditation seat in which one heel rests in front of the other close to the body. It is slightly more structured than a simple cross-legged seat and feels steady and grounded.",
+    "overview_hi": "सिद्धासन एक पारंपरिक ध्यान मुद्रा है, जिसमें एक एड़ी दूसरी के सामने शरीर के पास रहती है। यह सरल पालथी से थोड़ा अधिक व्यवस्थित है और स्थिर व जमा हुआ महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Sit on a cushion",
+        "title_hi": "गद्दी पर बैठें",
+        "instruction_en": "Sit on a cushion or folded blanket so the hips are above the knees.",
+        "instruction_hi": "गद्दी या मोड़े कंबल पर बैठें ताकि कूल्हे घुटनों से ऊपर रहें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the first heel",
+        "title_hi": "पहली एड़ी रखें",
+        "instruction_en": "Bend your left knee and draw the left heel in close to the centre of your body.",
+        "instruction_hi": "बायाँ घुटना मोड़ें और बाईं एड़ी को शरीर के बीच के पास लाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the second heel",
+        "title_hi": "दूसरी एड़ी रखें",
+        "instruction_en": "Bend your right knee and place the right heel loosely in front of the left, keeping the ankles comfortable.",
+        "instruction_hi": "दायाँ घुटना मोड़ें और दाईं एड़ी को बाईं के सामने ढीले से रखें, टखनों को आरामदायक रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Settle the posture",
+        "title_hi": "मुद्रा ठीक करें",
+        "instruction_en": "Let the knees rest toward the floor, place the hands on the knees and lengthen the spine.",
+        "instruction_hi": "घुटनों को ज़मीन की ओर टिकने दें, हाथ घुटनों पर रखें और रीढ़ लंबी करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here with natural breathing, keeping the face and shoulders relaxed.",
+        "instruction_hi": "सहज साँस के साथ यहीं रहें, चेहरा और कंधे ढीले रखें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Change which heel is in front and sit for the same time.",
+        "instruction_hi": "आगे वाली एड़ी बदलें और उतनी ही देर बैठें।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "आराम करें",
+        "instruction_en": "Stretch the legs out and gently move the ankles and knees.",
+        "instruction_hi": "पैरों को फैलाएँ और टखनों व घुटनों को हल्का हिलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Provides a stable, upright seat for breathing practice and meditation, and gently opens the hips, knees and ankles.",
+    "benefits_hi": "यह श्वास अभ्यास और ध्यान के लिए स्थिर, सीधा आसन देता है और कूल्हों, घुटनों व टखनों को हल्का खोलता है।",
+    "cautions_en": "Take care with knee, ankle or hip injuries and sciatica. If the knees hover high or ache, sit higher or choose Easy Seat. Avoid pressing the heels hard into the body.",
+    "cautions_hi": "घुटने, टखने या कूल्हे की चोट और साइटिका में सावधानी रखें। अगर घुटने ऊपर उठे रहें या दर्द करें, तो ऊँचा बैठें या सुखासन चुनें। एड़ियों को शरीर में ज़ोर से न दबाएँ।",
+    "modifications_en": "Sit on a higher cushion, support the knees with rolled blankets, place a folded cloth under the ankles, or sit on a chair.",
+    "modifications_hi": "ऊँची गद्दी पर बैठें, घुटनों के नीचे लपेटे कंबल रखें, टखनों के नीचे मोड़ा कपड़ा रखें, या कुर्सी पर बैठें।",
+    "video": {
+      "id": "M9iW0zIYlGc",
+      "title": "Yoga Pose Breakdown | Siddhasana aka Accomplished Pose | Adventure Yoga with Stephen Ewashkiw",
+      "author": "Adventure Yoga with Stephen Ewashkiw",
+      "match": "exact"
+    }
+  },
+  "Tabletop Pose": {
+    "title_hi": "भरमनासन",
+    "overview_en": "Tabletop Pose is a neutral hands-and-knees position with the back flat like a table. It is a stable starting point for many kneeling poses and helps you find a balanced, supported spine.",
+    "overview_hi": "भरमनासन हाथों और घुटनों के बल की एक सामान्य स्थिति है, जिसमें पीठ मेज़ की तरह सपाट रहती है। यह कई घुटनों के बल किए जाने वाले आसनों की स्थिर शुरुआत है और रीढ़ को संतुलित रखना सिखाता है।",
+    "steps": [
+      {
+        "title_en": "Come to hands and knees",
+        "title_hi": "हाथों और घुटनों पर आएँ",
+        "instruction_en": "Kneel on the mat and place your hands on the floor in front of you. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "चटाई पर घुटने टेकें और हाथ सामने ज़मीन पर रखें। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Stack the joints",
+        "title_hi": "जोड़ों को सीध में रखें",
+        "instruction_en": "Place your wrists under your shoulders and your knees under your hips. Spread the fingers wide.",
+        "instruction_hi": "कलाइयों को कंधों के नीचे और घुटनों को कूल्हों के नीचे रखें। उंगलियाँ चौड़ी फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Flatten the back",
+        "title_hi": "पीठ सपाट करें",
+        "instruction_en": "Lengthen from the tailbone to the crown of the head so the back is level. Gaze at the floor just ahead of your hands.",
+        "instruction_hi": "टेलबोन से सिर तक शरीर लंबा करें ताकि पीठ सपाट रहे। हाथों के ठीक आगे ज़मीन पर देखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Engage gently",
+        "title_hi": "हल्का सक्रिय करें",
+        "instruction_en": "Press the floor away with your hands and draw the belly lightly in so the lower back does not sag.",
+        "instruction_hi": "हाथों से ज़मीन को दूर धकेलें और पेट को हल्का अंदर खींचें ताकि कमर नीचे न झुके।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, and keep the neck in line with the spine.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें और गर्दन को रीढ़ की सीध में रखें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Sit back toward your heels or into Child’s Pose to rest the wrists.",
+        "instruction_hi": "कलाइयों को आराम देने के लिए एड़ियों की ओर पीछे बैठें या बालासन में आएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Builds gentle strength in the arms, shoulders and core, teaches neutral spine alignment, and prepares the body for flowing movements such as Cat and Cow.",
+    "benefits_hi": "यह बाँहों, कंधों और पेट की मांसपेशियों को हल्की मज़बूती देता है, रीढ़ की सही स्थिति सिखाता है और मार्जरी-बिटिला जैसे प्रवाही अभ्यासों के लिए शरीर को तैयार करता है।",
+    "cautions_en": "Take care with wrist pain, carpal tunnel syndrome or knee injuries. Extra knee padding or resting on fists or forearms can reduce pressure.",
+    "cautions_hi": "कलाई दर्द, कार्पल टनल सिंड्रोम या घुटने की चोट में सावधानी रखें। घुटनों के नीचे अधिक गद्दी या मुट्ठियों या अग्रबाहुओं पर टिकने से दबाव कम हो सकता है।",
+    "modifications_en": "Rest on your forearms or fists, double the padding under the knees, or practise a standing version with your hands on a table or chair seat.",
+    "modifications_hi": "अग्रबाहुओं या मुट्ठियों पर टिकें, घुटनों के नीचे दोहरी गद्दी रखें, या हाथ मेज़ या कुर्सी की सीट पर रखकर खड़े होकर अभ्यास करें।",
+    "video": {
+      "id": "h48mcZt44xs",
+      "title": "How to do a Tabletop Pose - Bharmanasana - Online Yoga School",
+      "author": "Lifted Lotus Online Yoga School",
+      "match": "exact"
+    }
+  },
+  "Cat Pose": {
+    "title_hi": "मार्जरी आसन",
+    "overview_en": "Cat Pose rounds the back upward from Tabletop, like a cat stretching. It creates a gentle stretch across the upper and middle back and is usually paired with Cow Pose in a slow, breathing rhythm.",
+    "overview_hi": "मार्जरी आसन में भरमनासन से पीठ को ऊपर की ओर गोल किया जाता है, जैसे बिल्ली अंगड़ाई लेती है। यह ऊपरी और मध्य पीठ में हल्का खिंचाव देता है और आमतौर पर बिटिलासन के साथ धीमी साँस की लय में किया जाता है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with wrists under shoulders and knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, कलाइयाँ कंधों के नीचे और घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Round the back",
+        "title_hi": "पीठ गोल करें",
+        "instruction_en": "As you breathe out, press the floor away and gently round your middle back toward the ceiling.",
+        "instruction_hi": "साँस छोड़ते हुए ज़मीन को दूर धकेलें और मध्य पीठ को धीरे से छत की ओर गोल करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Let the head follow",
+        "title_hi": "सिर को साथ आने दें",
+        "instruction_en": "Tuck the tailbone slightly and let the head drop toward the floor without straining the neck.",
+        "instruction_hi": "टेलबोन को थोड़ा अंदर करें और गर्दन पर ज़ोर डाले बिना सिर को ज़मीन की ओर झुकने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling space open between the shoulder blades.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और कंधे की हड्डियों के बीच खुलापन महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Repeat with movement",
+        "title_hi": "गति के साथ दोहराएँ",
+        "instruction_en": "Return to a flat back as you breathe in and round again as you breathe out, five or six times, at an easy pace.",
+        "instruction_hi": "साँस लेते हुए पीठ सपाट करें और साँस छोड़ते हुए फिर गोल करें, पाँच-छह बार आराम से।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to Tabletop, then sit back into Child’s Pose.",
+        "instruction_hi": "भरमनासन में लौटें, फिर बालासन में पीछे बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the upper and middle back and the back of the neck, encourages spinal mobility and links movement with breath.",
+    "benefits_hi": "यह ऊपरी और मध्य पीठ और गर्दन के पिछले हिस्से को हल्का खींचता है, रीढ़ की गतिशीलता बढ़ाता है और गति को साँस से जोड़ता है।",
+    "cautions_en": "Take care with neck injuries, wrist pain or knee problems. Keep the movement small with disc problems or acute back pain, and stop if it causes pain.",
+    "cautions_hi": "गर्दन की चोट, कलाई दर्द या घुटने की समस्या में सावधानी रखें। डिस्क की समस्या या तेज़ पीठ दर्द में गति छोटी रखें, और दर्द हो तो रुक जाएँ।",
+    "modifications_en": "Rest on forearms instead of hands, add padding under the knees, or practise seated on a chair with hands on the knees.",
+    "modifications_hi": "हाथों की बजाय अग्रबाहुओं पर टिकें, घुटनों के नीचे गद्दी रखें, या हाथ घुटनों पर रखकर कुर्सी पर बैठकर अभ्यास करें।",
+    "video": {
+      "id": "3NT8JCQhQl4",
+      "title": "Cat (Marjaryasana) & Cow (Bitilasana) Pose",
+      "author": "Sweat Green",
+      "match": "exact"
+    }
+  },
+  "Cow Pose": {
+    "title_hi": "बिटिलासन",
+    "overview_en": "Cow Pose gently lifts the chest and tailbone from Tabletop, letting the belly soften toward the floor. It is a mild backbend usually paired with Cat Pose, moving in time with the breath.",
+    "overview_hi": "बिटिलासन में भरमनासन से छाती और टेलबोन को हल्का ऊपर उठाया जाता है और पेट ज़मीन की ओर ढीला रहता है। यह एक हल्का पीछे झुकने वाला आसन है, जिसे आमतौर पर साँस के साथ मार्जरी आसन के साथ किया जाता है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with wrists under shoulders and knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, कलाइयाँ कंधों के नीचे और घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the chest",
+        "title_hi": "छाती उठाएँ",
+        "instruction_en": "As you breathe in, draw the chest slightly forward and up, letting the belly move gently toward the floor.",
+        "instruction_hi": "साँस लेते हुए छाती को थोड़ा आगे और ऊपर लाएँ और पेट को धीरे से ज़मीन की ओर जाने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Keep the neck long",
+        "title_hi": "गर्दन लंबी रखें",
+        "instruction_en": "Look slightly forward rather than up and keep the shoulders away from the ears. Keep a comfortable curve in the lower back.",
+        "instruction_hi": "ऊपर नहीं, थोड़ा आगे देखें और कंधों को कानों से दूर रखें। कमर में आरामदायक मोड़ रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling the front of the body lengthen.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और शरीर के सामने वाले हिस्से को लंबा होता महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Flow with Cat",
+        "title_hi": "मार्जरी के साथ प्रवाह करें",
+        "instruction_en": "Move between Cow as you breathe in and Cat as you breathe out, five or six times, slowly.",
+        "instruction_hi": "साँस लेते हुए बिटिलासन और साँस छोड़ते हुए मार्जरी आसन में जाएँ, धीरे-धीरे पाँच-छह बार।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to a neutral back and sit back into Child’s Pose.",
+        "instruction_hi": "पीठ सामान्य करें और बालासन में पीछे बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the front of the body and encourages mobility in the spine. Paired with Cat, it is a soothing way to warm up the back.",
+    "benefits_hi": "यह शरीर के सामने वाले हिस्से को हल्का खींचता है और रीढ़ की गतिशीलता बढ़ाता है। मार्जरी के साथ करने पर यह पीठ को गर्म करने का सुकूनभरा तरीका है।",
+    "cautions_en": "Take care with neck injuries, lower back pain or wrist and knee problems. Avoid dropping the head back or over-arching the lower back.",
+    "cautions_hi": "गर्दन की चोट, कमर दर्द या कलाई और घुटने की समस्या में सावधानी रखें। सिर को पीछे न गिराएँ और कमर को ज़्यादा न मोड़ें।",
+    "modifications_en": "Rest on forearms, add knee padding, or practise seated on a chair, lifting the chest with the hands on the knees.",
+    "modifications_hi": "अग्रबाहुओं पर टिकें, घुटनों के नीचे गद्दी रखें, या कुर्सी पर बैठकर हाथ घुटनों पर रखकर छाती उठाएँ।",
+    "video": {
+      "id": "3NT8JCQhQl4",
+      "title": "Cat (Marjaryasana) & Cow (Bitilasana) Pose",
+      "author": "Sweat Green",
+      "match": "exact"
+    }
+  },
+  "Child’s Pose": {
+    "title_hi": "बालासन",
+    "overview_en": "Child’s Pose is a restful kneeling fold with the hips moving toward the heels and the forehead resting down. It is a place to pause, slow the breath and let the back and shoulders soften.",
+    "overview_hi": "बालासन घुटनों के बल आराम देने वाला आगे झुकने का आसन है, जिसमें कूल्हे एड़ियों की ओर जाते हैं और माथा नीचे टिकता है। यह रुकने, साँस धीमी करने और पीठ व कंधों को ढीला करने की जगह है।",
+    "steps": [
+      {
+        "title_en": "Kneel",
+        "title_hi": "घुटने टेकें",
+        "instruction_en": "Kneel on the mat with the big toes touching and the knees about hip-width apart. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "चटाई पर घुटने टेकें, अंगूठे आपस में छूते हुए और घुटने कूल्हों की चौड़ाई पर। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit back",
+        "title_hi": "पीछे बैठें",
+        "instruction_en": "Let your hips move back toward your heels as far as is comfortable.",
+        "instruction_hi": "कूल्हों को जितना आराम से हो सके एड़ियों की ओर पीछे जाने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Fold forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Lower your chest over your thighs and rest your forehead on the mat, a cushion or stacked hands.",
+        "instruction_hi": "छाती को जाँघों के ऊपर नीचे लाएँ और माथा चटाई, गद्दी या एक के ऊपर एक रखे हाथों पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the arms",
+        "title_hi": "हाथ रखें",
+        "instruction_en": "Rest your arms alongside your body or stretch them forward, whichever feels easier.",
+        "instruction_hi": "हाथों को शरीर के बगल में रखें या आगे फैलाएँ, जो भी आसान लगे।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing slowly and feeling the back of the body widen with each breath.",
+        "instruction_hi": "धीरे-धीरे साँस लेते हुए यहीं रहें और हर साँस के साथ पीठ को फैलता महसूस करें।",
+        "seconds": 60
+      },
+      {
+        "title_en": "Come up slowly",
+        "title_hi": "धीरे से ऊपर आएँ",
+        "instruction_en": "Walk your hands back toward your knees and slowly roll up to a kneeling seat.",
+        "instruction_hi": "हाथों को घुटनों की ओर वापस लाएँ और धीरे-धीरे उठकर घुटनों के बल बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the back, hips, thighs and ankles and is widely used as a calming resting posture between more active poses.",
+    "benefits_hi": "यह पीठ, कूल्हों, जाँघों और टखनों को हल्का खींचता है और अधिक सक्रिय आसनों के बीच शांत विश्राम मुद्रा के रूप में व्यापक रूप से उपयोग होता है।",
+    "cautions_en": "Take care with knee injuries, ankle pain or late pregnancy (widen the knees to make room for the belly). If breathing feels restricted, lift the chest onto a cushion.",
+    "cautions_hi": "घुटने की चोट, टखने के दर्द या गर्भावस्था के अंतिम चरण में सावधानी रखें (पेट के लिए जगह बनाने हेतु घुटने चौड़े करें)। अगर साँस रुकी-सी लगे, तो छाती को गद्दी पर टिकाएँ।",
+    "modifications_en": "Place a cushion between the hips and heels, rest the chest on a bolster, put a rolled towel under the ankles, or widen the knees.",
+    "modifications_hi": "कूल्हों और एड़ियों के बीच गद्दी रखें, छाती को बोल्स्टर पर टिकाएँ, टखनों के नीचे लपेटा तौलिया रखें, या घुटने चौड़े करें।",
+    "video": {
+      "id": "zStvLHeRnVQ",
+      "title": "Learn the Child's Pose - Balasana | Yoga",
+      "author": "SIKANA English",
+      "match": "exact"
+    }
+  },
+  "Wide-Knee Child’s Pose": {
+    "title_hi": "चौड़े घुटनों वाला बालासन",
+    "overview_en": "Wide-Knee Child’s Pose is a variation of Child’s Pose with the knees opened wider than the hips, making room for the torso to rest between the thighs. With a cushion under the chest it feels especially restful.",
+    "overview_hi": "यह बालासन का एक रूप है, जिसमें घुटने कूल्हों से ज़्यादा चौड़े खोले जाते हैं ताकि धड़ जाँघों के बीच टिक सके। छाती के नीचे गद्दी रखने से यह विशेष रूप से आरामदायक लगता है।",
+    "steps": [
+      {
+        "title_en": "Kneel wide",
+        "title_hi": "चौड़े घुटने टेकें",
+        "instruction_en": "Kneel with the big toes touching and the knees slightly wider than the mat. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "अंगूठे आपस में छूते हुए घुटने चटाई से थोड़े चौड़े रखकर टेकें। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place a support",
+        "title_hi": "सहारा रखें",
+        "instruction_en": "Place a cushion or bolster lengthwise between your knees.",
+        "instruction_hi": "घुटनों के बीच लंबाई में गद्दी या बोल्स्टर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Fold forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Sit the hips back toward the heels and lower the chest onto the support, turning the head to one side or resting the forehead.",
+        "instruction_hi": "कूल्हों को एड़ियों की ओर पीछे ले जाएँ और छाती को सहारे पर टिकाएँ, सिर एक ओर घुमाएँ या माथा टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Let the arms rest forward or alongside you and breathe naturally into the back body.",
+        "instruction_hi": "हाथों को आगे या बगल में टिकने दें और पीठ में सहज साँस भरें।",
+        "seconds": 60
+      },
+      {
+        "title_en": "Turn the head",
+        "title_hi": "सिर घुमाएँ",
+        "instruction_en": "Halfway through, gently turn the head to the other side if it is resting sideways.",
+        "instruction_hi": "बीच में, अगर सिर बगल में टिका है, तो उसे धीरे से दूसरी ओर घुमाएँ।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Walk the hands back and slowly rise to kneeling.",
+        "instruction_hi": "हाथों को पीछे लाएँ और धीरे-धीरे घुटनों के बल ऊपर आएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently opens the inner thighs and hips, stretches the back and shoulders, and offers a deeply restful shape when supported.",
+    "benefits_hi": "यह जाँघों के अंदरूनी हिस्से और कूल्हों को हल्का खोलता है, पीठ और कंधों को खींचता है और सहारे के साथ यह गहरा विश्राम देता है।",
+    "cautions_en": "Take care with knee or groin injuries and ankle pain. During pregnancy this wide version is usually more comfortable, but avoid pressure on the belly.",
+    "cautions_hi": "घुटने या जांघ-जोड़ की चोट और टखने के दर्द में सावधानी रखें। गर्भावस्था में यह चौड़ा रूप आमतौर पर अधिक आरामदायक होता है, पर पेट पर दबाव से बचें।",
+    "modifications_en": "Use a taller stack of cushions, place a blanket between hips and heels, or roll a towel under the ankles.",
+    "modifications_hi": "गद्दियों का ऊँचा ढेर उपयोग करें, कूल्हों और एड़ियों के बीच कंबल रखें, या टखनों के नीचे लपेटा तौलिया रखें।",
+    "video": {
+      "id": "TdNBpPqyZnU",
+      "title": "Yin Yoga Wide Knee Child's Pose",
+      "author": "Kripalu",
+      "match": "exact"
+    }
+  },
+  "Child’s Pose With Side Reach": {
+    "title_hi": "बगल में फैलाव के साथ बालासन",
+    "overview_en": "Child’s Pose With Side Reach starts in a supported Child’s Pose and walks both hands to one side. The result is a soft, long stretch along the opposite side of the body, from the hip to the armpit.",
+    "overview_hi": "इस आसन में सहारे वाले बालासन से दोनों हाथों को एक ओर ले जाया जाता है। इससे शरीर के विपरीत हिस्से में, कूल्हे से बगल तक, कोमल और लंबा खिंचाव मिलता है।",
+    "steps": [
+      {
+        "title_en": "Begin in Child’s Pose",
+        "title_hi": "बालासन से शुरू करें",
+        "instruction_en": "Kneel, sit the hips back and fold forward with the arms stretched in front. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "घुटने टेकें, कूल्हे पीछे ले जाएँ और हाथ आगे फैलाकर आगे झुकें। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Walk the hands right",
+        "title_hi": "हाथ दाईं ओर ले जाएँ",
+        "instruction_en": "Walk both hands a short way to the right, keeping the hips sitting back toward the heels.",
+        "instruction_hi": "दोनों हाथों को थोड़ा दाईं ओर ले जाएँ, कूल्हों को एड़ियों की ओर पीछे बनाए रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Rest the forehead down and breathe into the left side of the ribs.",
+        "instruction_hi": "माथा नीचे टिकाएँ और बाईं पसलियों में साँस भरें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Return to centre",
+        "title_hi": "बीच में लौटें",
+        "instruction_en": "Walk the hands back to the middle and pause for a breath.",
+        "instruction_hi": "हाथों को वापस बीच में लाएँ और एक साँस के लिए रुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Walk the hands left",
+        "title_hi": "हाथ बाईं ओर ले जाएँ",
+        "instruction_en": "Walk both hands to the left and breathe into the right side for the same time.",
+        "instruction_hi": "दोनों हाथों को बाईं ओर ले जाएँ और उतनी ही देर दाएँ हिस्से में साँस भरें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Return the hands to centre, walk them back toward the knees and slowly rise.",
+        "instruction_hi": "हाथों को बीच में लाएँ, घुटनों की ओर वापस लाएँ और धीरे से ऊपर आएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the side body, the large muscles of the back and the shoulders while keeping the restful quality of Child’s Pose.",
+    "benefits_hi": "यह बालासन के आरामदायक गुण को बनाए रखते हुए शरीर के बगल वाले हिस्से, पीठ की बड़ी मांसपेशियों और कंधों को खींचता है।",
+    "cautions_en": "Take care with shoulder injuries, knee pain or ankle problems. Keep the reach small if the shoulders feel pinched.",
+    "cautions_hi": "कंधे की चोट, घुटने के दर्द या टखने की समस्या में सावधानी रखें। अगर कंधों में चुभन हो तो फैलाव कम रखें।",
+    "modifications_en": "Place a cushion between hips and heels, rest the forehead on a block, or reach to the side while seated on a chair with the arms on a table.",
+    "modifications_hi": "कूल्हों और एड़ियों के बीच गद्दी रखें, माथा ब्लॉक पर टिकाएँ, या कुर्सी पर बैठकर हाथ मेज़ पर रखते हुए बगल में फैलाएँ।",
+    "video": {
+      "id": "YTAwpiX2Dsg",
+      "title": "Child’s pose with side reach",
+      "author": "Power Plant Gym",
+      "match": "exact"
+    }
+  },
+  "Thread the Needle": {
+    "title_hi": "पार्श्व बालासन",
+    "overview_en": "Thread the Needle is a gentle kneeling twist in which one arm slides under the other and the shoulder rests down. It releases the upper back and the back of the shoulder with very little effort.",
+    "overview_hi": "पार्श्व बालासन घुटनों के बल किया जाने वाला हल्का मोड़ है, जिसमें एक हाथ दूसरे के नीचे से सरकता है और कंधा नीचे टिकता है। यह बहुत कम प्रयास में ऊपरी पीठ और कंधे के पिछले हिस्से को ढीला करता है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with wrists under shoulders and knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, कलाइयाँ कंधों के नीचे और घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Slide the arm under",
+        "title_hi": "हाथ नीचे से सरकाएँ",
+        "instruction_en": "Lift your right hand and slide the right arm, palm up, under your left arm along the floor.",
+        "instruction_hi": "दायाँ हाथ उठाएँ और हथेली ऊपर रखते हुए दाएँ हाथ को बाएँ हाथ के नीचे से ज़मीन पर सरकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Rest the shoulder",
+        "title_hi": "कंधा टिकाएँ",
+        "instruction_en": "Lower the right shoulder and the side of your head onto the mat or a cushion. Keep the hips over the knees.",
+        "instruction_hi": "दाएँ कंधे और सिर के बगल वाले हिस्से को चटाई या गद्दी पर टिकाएँ। कूल्हे घुटनों के ऊपर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the left hand on the floor and breathe naturally. Make sure there is no weight pressing into the neck.",
+        "instruction_hi": "बायाँ हाथ ज़मीन पर रखें और सहज साँस लें। ध्यान रखें कि गर्दन पर कोई भार न पड़े।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Press into the left hand to unwind back to Tabletop, then repeat with the left arm sliding under for the same time.",
+        "instruction_hi": "बाएँ हाथ से दबाव देकर भरमनासन में लौटें, फिर बाएँ हाथ को नीचे सरकाकर उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to Tabletop and sit back into Child’s Pose.",
+        "instruction_hi": "भरमनासन में लौटें और बालासन में पीछे बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the back of the shoulders and upper back and offers a mild twist for the spine. It can feel soothing after desk work.",
+    "benefits_hi": "यह कंधों के पिछले हिस्से और ऊपरी पीठ को खींचता है और रीढ़ को हल्का मोड़ देता है। डेस्क पर काम के बाद यह सुकून देने वाला लग सकता है।",
+    "cautions_en": "Take care with neck injuries, shoulder injuries or knee pain. Never put body weight onto the head or neck. Skip if the twist causes discomfort.",
+    "cautions_hi": "गर्दन, कंधे की चोट या घुटने के दर्द में सावधानी रखें। सिर या गर्दन पर शरीर का भार कभी न डालें। मोड़ से असुविधा हो तो इसे छोड़ दें।",
+    "modifications_en": "Rest the head on a cushion or block, keep the threading arm only partly through, or practise a seated twist on a chair instead.",
+    "modifications_hi": "सिर को गद्दी या ब्लॉक पर टिकाएँ, सरकाने वाला हाथ केवल थोड़ा अंदर ले जाएँ, या इसकी बजाय कुर्सी पर बैठकर मोड़ करें।",
+    "video": {
+      "id": "q4ac5VuMrwc",
+      "title": "Simple Yoga Twist in 60 Seconds - Parsva Balasana (Thread the Needle Pose) Flow",
+      "author": "Yoga with Genene",
+      "match": "exact"
+    }
+  },
+  "Extended Puppy": {
+    "title_hi": "उत्तान शिशोसन",
+    "overview_en": "Extended Puppy sits halfway between Child’s Pose and Downward Dog: the hips stay over the knees while the hands walk forward and the chest moves toward the floor. It gives a strong, pleasant stretch through the shoulders and upper back.",
+    "overview_hi": "उत्तान शिशोसन बालासन और अधोमुख श्वानासन के बीच की स्थिति है: कूल्हे घुटनों के ऊपर रहते हैं और हाथ आगे बढ़ते हैं, छाती ज़मीन की ओर जाती है। यह कंधों और ऊपरी पीठ में अच्छा, सुखद खिंचाव देता है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Walk the hands forward",
+        "title_hi": "हाथ आगे बढ़ाएँ",
+        "instruction_en": "Walk your hands forward a few steps while keeping the hips stacked over the knees.",
+        "instruction_hi": "कूल्हों को घुटनों के ऊपर रखते हुए हाथों को कुछ कदम आगे बढ़ाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lower the chest",
+        "title_hi": "छाती नीचे लाएँ",
+        "instruction_en": "Let the chest move toward the floor and rest the forehead on the mat or a cushion.",
+        "instruction_hi": "छाती को ज़मीन की ओर जाने दें और माथा चटाई या गद्दी पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lengthen",
+        "title_hi": "लंबा करें",
+        "instruction_en": "Press lightly into the palms and keep the elbows lifted off the floor. Let the upper back soften.",
+        "instruction_hi": "हथेलियों से हल्का दबाव दें और कोहनियाँ ज़मीन से ऊपर रखें। ऊपरी पीठ को ढीला होने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, keeping the lower back from sagging too much.",
+        "instruction_hi": "सहज साँस लेते हुए यहीं रहें, कमर को बहुत ज़्यादा नीचे न झुकने दें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come out",
+        "title_hi": "बाहर आएँ",
+        "instruction_en": "Walk the hands back to Tabletop, then rest in Child’s Pose.",
+        "instruction_hi": "हाथों को वापस भरमनासन में लाएँ, फिर बालासन में आराम करें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the shoulders, upper back and arms and gently opens the chest. It can be a useful alternative to Downward Dog for people with tight hamstrings.",
+    "benefits_hi": "यह कंधों, ऊपरी पीठ और बाँहों को खींचता है और छाती को हल्का खोलता है। जकड़े हैमस्ट्रिंग वाले लोगों के लिए यह अधोमुख श्वानासन का उपयोगी विकल्प हो सकता है।",
+    "cautions_en": "Take care with shoulder injuries, knee pain or neck problems. Avoid with recent shoulder surgery. If the lower back pinches, bring the hands closer.",
+    "cautions_hi": "कंधे की चोट, घुटने के दर्द या गर्दन की समस्या में सावधानी रखें। हाल ही में कंधे की सर्जरी हुई हो तो इसे न करें। कमर में चुभन लगे तो हाथ पास लाएँ।",
+    "modifications_en": "Rest the forehead or chest on a bolster, place the hands on blocks, or practise standing with the hands on a wall or table.",
+    "modifications_hi": "माथा या छाती बोल्स्टर पर टिकाएँ, हाथ ब्लॉक पर रखें, या दीवार या मेज़ पर हाथ रखकर खड़े होकर अभ्यास करें।",
+    "video": {
+      "id": "giJYJF56tMw",
+      "title": "How To Do Extended Puppy Pose (Uttana Shishosana)",
+      "author": "YanvaYoga (Iana Varshavska)",
+      "match": "exact"
+    }
+  },
+  "Bird Dog": {
+    "title_hi": "दंडायमान भरमनासन",
+    "overview_en": "Bird Dog is a balancing variation of Tabletop in which one arm reaches forward while the opposite leg extends back. It builds steady core and back strength and asks for calm, controlled balance.",
+    "overview_hi": "दंडायमान भरमनासन भरमनासन का संतुलन वाला रूप है, जिसमें एक हाथ आगे और विपरीत पैर पीछे फैलता है। यह पेट और पीठ की स्थिर मज़बूती बनाता है और शांत, नियंत्रित संतुलन माँगता है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with wrists under shoulders and knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, कलाइयाँ कंधों के नीचे और घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Slide the leg back",
+        "title_hi": "पैर पीछे सरकाएँ",
+        "instruction_en": "Slide your left toes back along the mat until the left leg is straight.",
+        "instruction_hi": "बाएँ पैर की उंगलियों को चटाई पर पीछे सरकाएँ जब तक बायाँ पैर सीधा न हो जाए।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach the arm",
+        "title_hi": "हाथ फैलाएँ",
+        "instruction_en": "Reach your right hand forward along the floor. Lift the arm and leg to hip and shoulder height only if you feel steady.",
+        "instruction_hi": "दाएँ हाथ को ज़मीन पर आगे फैलाएँ। स्थिर महसूस करें तभी हाथ और पैर को कूल्हे और कंधे की ऊँचाई तक उठाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the hips level and the belly gently engaged. Breathe naturally and look at the floor.",
+        "instruction_hi": "कूल्हों को बराबर और पेट को हल्का सक्रिय रखें। सहज साँस लें और ज़मीन की ओर देखें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Lower back to Tabletop, then reach the left arm and right leg for the same time.",
+        "instruction_hi": "भरमनासन में लौटें, फिर बायाँ हाथ और दायाँ पैर उतनी ही देर फैलाएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to Tabletop and sit back into Child’s Pose.",
+        "instruction_hi": "भरमनासन में लौटें और बालासन में पीछे बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Builds strength in the core, back, glutes and shoulders, and improves coordination and balance.",
+    "benefits_hi": "यह पेट, पीठ, नितंबों और कंधों की मज़बूती बढ़ाता है और तालमेल व संतुलन में सुधार करता है।",
+    "cautions_en": "Take care with wrist pain, knee pain, shoulder injuries or acute back pain. Keep the movement small and avoid arching the lower back.",
+    "cautions_hi": "कलाई दर्द, घुटने के दर्द, कंधे की चोट या तेज़ पीठ दर्द में सावधानी रखें। गति छोटी रखें और कमर को न मोड़ें।",
+    "modifications_en": "Keep the toes and fingertips on the floor, move only the leg or only the arm, or rest on forearms.",
+    "modifications_hi": "पैर की उंगलियाँ और हाथ की उंगलियाँ ज़मीन पर रखें, केवल पैर या केवल हाथ हिलाएँ, या अग्रबाहुओं पर टिकें।",
+    "video": {
+      "id": "c-ovdRs7gN4",
+      "title": "Birddog Pose for Beginners | Gentle Core & Balance Yoga Pose",
+      "author": "Yoga by Katy",
+      "match": "exact"
+    }
+  },
+  "Tabletop Leg Extension": {
+    "title_hi": "भरमनासन में पैर फैलाना",
+    "overview_en": "Tabletop Leg Extension slides one leg straight back from hands and knees while the toes stay on the mat. It is a simple, stable way to work the back of the leg and the core without needing to balance.",
+    "overview_hi": "इस अभ्यास में हाथों और घुटनों की स्थिति से एक पैर को सीधा पीछे सरकाया जाता है और पैर की उंगलियाँ चटाई पर रहती हैं। यह संतुलन की ज़रूरत के बिना पैर के पिछले हिस्से और पेट की मांसपेशियों पर काम करने का सरल, स्थिर तरीका है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees with wrists under shoulders and knees under hips. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ, कलाइयाँ कंधों के नीचे और घुटने कूल्हों के नीचे। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Slide one leg back",
+        "title_hi": "एक पैर पीछे सरकाएँ",
+        "instruction_en": "Slide your right foot back along the mat until the leg is long, keeping the toes on the floor.",
+        "instruction_hi": "दाएँ पैर को चटाई पर पीछे सरकाएँ जब तक पैर लंबा न हो जाए, उंगलियाँ ज़मीन पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Keep the hips level",
+        "title_hi": "कूल्हे बराबर रखें",
+        "instruction_en": "Point the right hip toward the floor and press back gently through the heel.",
+        "instruction_hi": "दाएँ कूल्हे को ज़मीन की ओर रखें और एड़ी से हल्का पीछे दबाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, with the belly lightly engaged and the neck long.",
+        "instruction_hi": "पेट को हल्का सक्रिय और गर्दन लंबी रखते हुए सहज साँस के साथ यहीं रहें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Bring the right knee back under the hip and repeat with the left leg for the same time.",
+        "instruction_hi": "दाएँ घुटने को वापस कूल्हे के नीचे लाएँ और बाएँ पैर के साथ उतनी ही देर दोहराएँ।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Return to Tabletop and sit back toward your heels.",
+        "instruction_hi": "भरमनासन में लौटें और एड़ियों की ओर पीछे बैठें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently strengthens the glutes, legs and core and stretches the calf, making it a safe first step toward Bird Dog.",
+    "benefits_hi": "यह नितंबों, पैरों और पेट की मांसपेशियों को हल्की मज़बूती देता है और पिंडली को खींचता है, जिससे यह दंडायमान भरमनासन की ओर सुरक्षित पहला कदम है।",
+    "cautions_en": "Take care with wrist or knee pain and lower back problems. Avoid letting the lower back sag as the leg extends.",
+    "cautions_hi": "कलाई या घुटने के दर्द और कमर की समस्या में सावधानी रखें। पैर फैलाते समय कमर को नीचे न झुकने दें।",
+    "modifications_en": "Rest on forearms, add extra knee padding, or practise standing with hands on a counter while stepping one leg back.",
+    "modifications_hi": "अग्रबाहुओं पर टिकें, घुटनों के नीचे अतिरिक्त गद्दी रखें, या काउंटर पर हाथ रखकर खड़े होकर एक पैर पीछे ले जाएँ।",
+    "video": {
+      "id": "Od6McInujr0",
+      "title": "How to do: Balancing Table Pose in Yoga | Beginner Yoga | Dandayamna Bharmanasana",
+      "author": "Yoga Total Fitness",
+      "match": "group"
+    }
+  },
+  "Gate Pose": {
+    "title_hi": "परिघासन",
+    "overview_en": "Gate Pose is a kneeling side bend with one leg stretched out to the side. The torso leans over the extended leg, opening the side of the body like a gate swinging open.",
+    "overview_hi": "परिघासन घुटनों के बल किया जाने वाला बगल का झुकाव है, जिसमें एक पैर बगल में फैला रहता है। धड़ फैले हुए पैर की ओर झुकता है और शरीर का बगल वाला हिस्सा फाटक की तरह खुलता है।",
+    "steps": [
+      {
+        "title_en": "Kneel tall",
+        "title_hi": "सीधे घुटनों पर खड़े हों",
+        "instruction_en": "Kneel upright with your hips over your knees. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "कूल्हों को घुटनों के ऊपर रखते हुए सीधे घुटनों के बल खड़े हों। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Extend one leg",
+        "title_hi": "एक पैर फैलाएँ",
+        "instruction_en": "Stretch your right leg out to the right side with the foot flat or the toes pointing forward.",
+        "instruction_hi": "दाएँ पैर को दाईं ओर फैलाएँ, पैर सपाट या उंगलियाँ आगे की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lean to the side",
+        "title_hi": "बगल में झुकें",
+        "instruction_en": "Rest your right hand on your right thigh or shin and tip a little toward the extended leg.",
+        "instruction_hi": "दायाँ हाथ दाईं जाँघ या पिंडली पर रखें और फैले पैर की ओर थोड़ा झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach the top arm",
+        "title_hi": "ऊपर वाला हाथ फैलाएँ",
+        "instruction_en": "Raise your left arm up and over toward the right, keeping the chest facing forward.",
+        "instruction_hi": "बायाँ हाथ उठाकर ऊपर से दाईं ओर फैलाएँ, छाती सामने की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe into the stretched left side.",
+        "instruction_hi": "यहीं रहें और खिंचे हुए बाएँ हिस्से में साँस भरें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Come back up to kneeling, bring the right knee in and repeat with the left leg extended for the same time.",
+        "instruction_hi": "घुटनों के बल सीधे लौटें, दायाँ घुटना अंदर लाएँ और बायाँ पैर फैलाकर उतनी ही देर दोहराएँ।",
+        "seconds": 40
+      }
+    ],
+    "benefits_en": "Stretches the side body, inner thighs and hamstrings and can make the ribs and breath feel more spacious.",
+    "benefits_hi": "यह शरीर के बगल वाले हिस्से, जाँघों के अंदरूनी हिस्से और हैमस्ट्रिंग को खींचता है और पसलियों व साँस में खुलापन महसूस करा सकता है।",
+    "cautions_en": "Take care with knee injuries on the kneeling leg, hip problems or shoulder pain. Avoid collapsing forward or pressing hard into the extended knee.",
+    "cautions_hi": "घुटनों वाले पैर की चोट, कूल्हे की समस्या या कंधे के दर्द में सावधानी रखें। आगे न गिरें और फैले घुटने पर ज़ोर से दबाव न डालें।",
+    "modifications_en": "Add extra padding under the kneeling knee, keep the top hand on the hip, or practise the side bend seated on a chair.",
+    "modifications_hi": "घुटनों वाले घुटने के नीचे अतिरिक्त गद्दी रखें, ऊपर वाला हाथ कमर पर रखें, या कुर्सी पर बैठकर बगल में झुकें।",
+    "video": {
+      "id": "_xKgCrr_n9g",
+      "title": "Gate Pose (Parighasana) - Foundations of Yoga",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Low Lunge": {
+    "title_hi": "अंजनेयासन",
+    "overview_en": "Low Lunge is a kneeling lunge with the front foot planted and the back knee resting on the floor. It gives a broad stretch to the front of the back hip while the front leg provides a steady base.",
+    "overview_hi": "अंजनेयासन घुटनों के बल किया जाने वाला लंज है, जिसमें आगे का पैर ज़मीन पर टिका रहता है और पीछे का घुटना ज़मीन पर रहता है। यह पीछे वाले कूल्हे के सामने वाले हिस्से में खिंचाव देता है और आगे का पैर स्थिर आधार देता है।",
+    "steps": [
+      {
+        "title_en": "Step forward",
+        "title_hi": "पैर आगे रखें",
+        "instruction_en": "From kneeling or Tabletop, step your right foot forward between your hands. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "घुटनों के बल या भरमनासन से दाएँ पैर को हाथों के बीच आगे रखें। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align the front leg",
+        "title_hi": "आगे वाले पैर को ठीक करें",
+        "instruction_en": "Place the right ankle under or slightly ahead of the right knee so the shin is near upright.",
+        "instruction_hi": "दाएँ टखने को दाएँ घुटने के नीचे या थोड़ा आगे रखें ताकि पिंडली लगभग सीधी खड़ी रहे।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Use blocks",
+        "title_hi": "ब्लॉक का उपयोग करें",
+        "instruction_en": "Rest your hands on blocks on either side of the front foot.",
+        "instruction_hi": "हाथों को आगे वाले पैर के दोनों ओर रखे ब्लॉक पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Shift the hips forward",
+        "title_hi": "कूल्हे आगे करें",
+        "instruction_en": "Ease the hips slightly forward until you feel a mild stretch at the front of the left hip. Keep the chest lifted.",
+        "instruction_hi": "कूल्हों को थोड़ा आगे करें जब तक बाएँ कूल्हे के सामने हल्का खिंचाव न लगे। छाती उठी रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally. You may bring the hands to the front thigh if steady.",
+        "instruction_hi": "यहीं रहें और सहज साँस लें। स्थिर हों तो हाथ आगे वाली जाँघ पर रख सकते हैं।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Step back to Tabletop, then repeat with the left foot forward for the same time.",
+        "instruction_hi": "वापस भरमनासन में आएँ, फिर बाएँ पैर को आगे रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 50
+      }
+    ],
+    "benefits_en": "Stretches the hip flexors and front thigh of the back leg and strengthens the front leg. It can feel good after long periods of sitting.",
+    "benefits_hi": "यह पीछे वाले पैर के कूल्हे के आगे के हिस्से और जाँघ को खींचता है और आगे वाले पैर को मज़बूत करता है। लंबे समय तक बैठने के बाद यह अच्छा लग सकता है।",
+    "cautions_en": "Take care with knee pain or injury, especially in the back knee, and with hip or lower back problems. Keep the front knee from moving past the toes.",
+    "cautions_hi": "घुटने के दर्द या चोट, ख़ासकर पीछे वाले घुटने में, और कूल्हे या कमर की समस्या में सावधानी रखें। आगे वाले घुटने को पंजों से आगे न जाने दें।",
+    "modifications_en": "Double the padding under the back knee, use taller blocks, keep the hips farther back, or hold a chair for balance.",
+    "modifications_hi": "पीछे वाले घुटने के नीचे दोहरी गद्दी रखें, ऊँचे ब्लॉक उपयोग करें, कूल्हों को थोड़ा पीछे रखें, या संतुलन के लिए कुर्सी पकड़ें।",
+    "video": {
+      "id": "4O_wAn8FgiI",
+      "title": "How to do Anjaneyasana, Low Lunge Tutorial for Beginners - Plus Tips & Tricks",
+      "author": "Di Hickman",
+      "match": "exact"
+    }
+  },
+  "Half Split": {
+    "title_hi": "अर्ध हनुमानासन",
+    "overview_en": "Half Split moves back from Low Lunge so the hips stack over the back knee and the front leg lengthens. It gives a focused stretch to the back of the front leg.",
+    "overview_hi": "अर्ध हनुमानासन में अंजनेयासन से पीछे आया जाता है, ताकि कूल्हे पीछे वाले घुटने के ऊपर रहें और आगे वाला पैर लंबा हो। यह आगे वाले पैर के पिछले हिस्से में केंद्रित खिंचाव देता है।",
+    "steps": [
+      {
+        "title_en": "Begin in Low Lunge",
+        "title_hi": "अंजनेयासन से शुरू करें",
+        "instruction_en": "Come into a low lunge with the right foot forward and blocks by the front foot. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "दाएँ पैर को आगे रखकर और आगे वाले पैर के पास ब्लॉक रखकर अंजनेयासन में आएँ। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Shift back",
+        "title_hi": "पीछे खिसकें",
+        "instruction_en": "Send your hips back until they are over the left knee.",
+        "instruction_hi": "कूल्हों को पीछे ले जाएँ जब तक वे बाएँ घुटने के ऊपर न आ जाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lengthen the front leg",
+        "title_hi": "आगे वाला पैर लंबा करें",
+        "instruction_en": "Slide the right heel forward and lengthen the leg, keeping the knee soft. Flex the foot gently.",
+        "instruction_hi": "दाईं एड़ी को आगे सरकाएँ और पैर को लंबा करें, घुटना हल्का ढीला रखें। पंजे को हल्का मोड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Keep a long spine",
+        "title_hi": "रीढ़ लंबी रखें",
+        "instruction_en": "Keep the hands on the blocks and the back long. Fold forward only a little if it feels easy.",
+        "instruction_hi": "हाथ ब्लॉक पर और पीठ लंबी रखें। आसान लगे तो बस थोड़ा आगे झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, with a mild stretch along the back of the right leg.",
+        "instruction_hi": "दाएँ पैर के पिछले हिस्से में हल्के खिंचाव के साथ सहज साँस लेते हुए यहीं रहें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Return to Low Lunge, step back to Tabletop and repeat with the left leg forward for the same time.",
+        "instruction_hi": "अंजनेयासन में लौटें, भरमनासन में आएँ और बाएँ पैर को आगे रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 50
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings and calves, and it is a gentle preparation for deeper forward bends and splits.",
+    "benefits_hi": "यह हैमस्ट्रिंग और पिंडलियों को खींचता है और गहरे आगे झुकने और स्प्लिट्स की हल्की तैयारी है।",
+    "cautions_en": "Take care with hamstring strain, knee hyperextension, sciatica or back knee pain. Avoid locking the front knee or rounding the back sharply.",
+    "cautions_hi": "हैमस्ट्रिंग खिंचाव, घुटने के ज़्यादा सीधा होने, साइटिका या पीछे वाले घुटने के दर्द में सावधानी रखें। आगे वाले घुटने को लॉक न करें और पीठ को तेज़ी से गोल न करें।",
+    "modifications_en": "Use taller blocks, bend the front knee more, add knee padding, or practise the seated version.",
+    "modifications_hi": "ऊँचे ब्लॉक उपयोग करें, आगे वाले घुटने को और मोड़ें, घुटनों के नीचे गद्दी रखें, या बैठकर किया जाने वाला रूप अभ्यास करें।",
+    "video": {
+      "id": "F9V9g87IVXc",
+      "title": "How to do Half Split (Ardha Hanumanasana)",
+      "author": "Shadow•n•Soul",
+      "match": "exact"
+    }
+  },
+  "Revolved Low Lunge": {
+    "title_hi": "परिवृत्त अंजनेयासन",
+    "overview_en": "Revolved Low Lunge adds a twist to Low Lunge: one hand stays on a block while the chest turns toward the front leg. It combines a hip stretch with gentle spinal rotation.",
+    "overview_hi": "परिवृत्त अंजनेयासन में अंजनेयासन के साथ मोड़ जोड़ा जाता है: एक हाथ ब्लॉक पर रहता है और छाती आगे वाले पैर की ओर घूमती है। इसमें कूल्हे का खिंचाव और रीढ़ का हल्का घुमाव दोनों मिलते हैं।",
+    "steps": [
+      {
+        "title_en": "Set up Low Lunge",
+        "title_hi": "अंजनेयासन में आएँ",
+        "instruction_en": "Step the right foot forward into a low lunge with the back knee padded. Place a high block inside the right foot.",
+        "instruction_hi": "पीछे वाले घुटने के नीचे गद्दी रखकर दाएँ पैर को आगे रखते हुए अंजनेयासन में आएँ। दाएँ पैर के अंदर ऊँचा ब्लॉक रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Plant the hand",
+        "title_hi": "हाथ टिकाएँ",
+        "instruction_en": "Place your left hand on the block and keep the right hand on your hip.",
+        "instruction_hi": "बायाँ हाथ ब्लॉक पर रखें और दायाँ हाथ कमर पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn the chest",
+        "title_hi": "छाती घुमाएँ",
+        "instruction_en": "Lengthen the spine and turn your chest a little toward the right leg. Reach the right arm up if steady.",
+        "instruction_hi": "रीढ़ को लंबा करें और छाती को थोड़ा दाएँ पैर की ओर घुमाएँ। स्थिर हों तो दायाँ हाथ ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally. Keep the front knee over the ankle.",
+        "instruction_hi": "यहीं रहें और सहज साँस लें। आगे वाला घुटना टखने के ऊपर रखें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Unwind and switch",
+        "title_hi": "वापस आएँ और तरफ़ बदलें",
+        "instruction_en": "Turn back to centre, step back to Tabletop and repeat with the left foot forward for the same time.",
+        "instruction_hi": "बीच में लौटें, भरमनासन में आएँ और बाएँ पैर को आगे रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Rest in Child’s Pose for a few breaths.",
+        "instruction_hi": "कुछ साँसों के लिए बालासन में आराम करें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the hip flexors, mobilises the upper and middle spine and builds balance and focus.",
+    "benefits_hi": "यह कूल्हे के आगे के हिस्से को खींचता है, ऊपरी और मध्य रीढ़ को गतिशील करता है और संतुलन व एकाग्रता बढ़ाता है।",
+    "cautions_en": "Take care with knee pain, disc problems, sacroiliac pain or pregnancy (twist only from the upper back). Avoid if balance is very unsteady.",
+    "cautions_hi": "घुटने के दर्द, डिस्क की समस्या, सैक्रोइलियक दर्द या गर्भावस्था में सावधानी रखें (केवल ऊपरी पीठ से मुड़ें)। संतुलन बहुत अस्थिर हो तो इसे न करें।",
+    "modifications_en": "Keep the top hand on the hip, use a taller block, add extra knee padding, or practise a seated twist on a chair.",
+    "modifications_hi": "ऊपर वाला हाथ कमर पर रखें, ऊँचा ब्लॉक उपयोग करें, घुटने के नीचे अतिरिक्त गद्दी रखें, या कुर्सी पर बैठकर मोड़ करें।",
+    "video": {
+      "id": "ZKlR-j372BY",
+      "title": "Revolved Low Lunge/Parivritta Anjaneyasana",
+      "author": "Purple Room Yoga",
+      "match": "exact"
+    }
+  },
+  "Lizard Pose Prep": {
+    "title_hi": "उत्थान पृष्ठासन (तैयारी)",
+    "overview_en": "Lizard Pose Prep is a supported version of Lizard: from Low Lunge, the front foot steps wider and both hands rest on blocks inside it. It opens the hips deeply while the blocks keep the shape manageable.",
+    "overview_hi": "यह छिपकली आसन का सहारे वाला रूप है: अंजनेयासन से आगे वाले पैर को थोड़ा बाहर रखा जाता है और दोनों हाथ उसके अंदर ब्लॉक पर टिकते हैं। यह कूल्हों को गहराई से खोलता है और ब्लॉक इस स्थिति को आसान बनाते हैं।",
+    "steps": [
+      {
+        "title_en": "Begin in Low Lunge",
+        "title_hi": "अंजनेयासन से शुरू करें",
+        "instruction_en": "Come into a low lunge with the right foot forward. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "दाएँ पैर को आगे रखकर अंजनेयासन में आएँ। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Step the foot wider",
+        "title_hi": "पैर बाहर रखें",
+        "instruction_en": "Move the right foot a little toward the right edge of the mat, toes angled slightly out.",
+        "instruction_hi": "दाएँ पैर को चटाई के दाएँ किनारे की ओर थोड़ा ले जाएँ, उंगलियाँ हल्की बाहर की ओर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the hands on blocks",
+        "title_hi": "हाथ ब्लॉक पर रखें",
+        "instruction_en": "Rest both hands on high blocks inside the right foot.",
+        "instruction_hi": "दोनों हाथ दाएँ पैर के अंदर ऊँचे ब्लॉक पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Settle the hips",
+        "title_hi": "कूल्हे स्थिर करें",
+        "instruction_en": "Let the hips sink slightly forward and down while keeping the chest long.",
+        "instruction_hi": "छाती को लंबा रखते हुए कूल्हों को थोड़ा आगे और नीचे जाने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here with natural breathing, keeping the front knee pointing over the toes.",
+        "instruction_hi": "आगे वाले घुटने को पंजों की दिशा में रखते हुए सहज साँस के साथ यहीं रहें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Step back to Tabletop, then repeat with the left foot forward for the same time.",
+        "instruction_hi": "भरमनासन में लौटें, फिर बाएँ पैर को आगे रखकर उतनी ही देर दोहराएँ।",
+        "seconds": 50
+      }
+    ],
+    "benefits_en": "Opens the hips, groin and hip flexors and stretches the inner thigh of the front leg. It is often used to prepare for deeper hip openers.",
+    "benefits_hi": "यह कूल्हों, जांघ-जोड़ और कूल्हे के आगे के हिस्से को खोलता है और आगे वाले पैर की अंदरूनी जाँघ को खींचता है। इसे अक्सर गहरे कूल्हे खोलने वाले आसनों की तैयारी में उपयोग किया जाता है।",
+    "cautions_en": "Take care with knee, groin or hip injuries and lower back pain. Keep the front knee aligned with the toes and back off if you feel pinching in the hip.",
+    "cautions_hi": "घुटने, जांघ-जोड़ या कूल्हे की चोट और कमर दर्द में सावधानी रखें। आगे वाले घुटने को पंजों की सीध में रखें और कूल्हे में चुभन लगे तो पीछे हटें।",
+    "modifications_en": "Use the tallest block height, keep the back knee well padded, rest the hands on a chair seat, or stay in a regular Low Lunge.",
+    "modifications_hi": "ब्लॉक की सबसे ऊँची ऊँचाई उपयोग करें, पीछे वाले घुटने के नीचे अच्छी गद्दी रखें, हाथ कुर्सी की सीट पर रखें, या सामान्य अंजनेयासन में रहें।",
+    "video": {
+      "id": "-6MGjYmHdYQ",
+      "title": "Lizard Pose - Foundations of Yoga",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Half Camel": {
+    "title_hi": "अर्ध उष्ट्रासन",
+    "overview_en": "Half Camel is a gentle kneeling backbend with the hands supporting the lower back. The chest lifts and opens while the hips stay over the knees, giving a sense of space across the front of the body.",
+    "overview_hi": "अर्ध उष्ट्रासन घुटनों के बल किया जाने वाला हल्का पीछे झुकने का आसन है, जिसमें हाथ कमर को सहारा देते हैं। कूल्हे घुटनों के ऊपर रहते हैं और छाती ऊपर उठकर खुलती है, जिससे शरीर के सामने वाले हिस्से में खुलापन महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Kneel tall",
+        "title_hi": "सीधे घुटनों पर खड़े हों",
+        "instruction_en": "Kneel with padding under both knees, knees hip-width apart and hips over the knees.",
+        "instruction_hi": "दोनों घुटनों के नीचे गद्दी रखकर घुटने टेकें, घुटने कूल्हों की चौड़ाई पर और कूल्हे घुटनों के ऊपर।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Support the back",
+        "title_hi": "पीठ को सहारा दें",
+        "instruction_en": "Place your hands on the back of your hips or lower back, fingers pointing down.",
+        "instruction_hi": "हाथों को कूल्हों के पीछे या कमर पर रखें, उंगलियाँ नीचे की ओर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the chest",
+        "title_hi": "छाती उठाएँ",
+        "instruction_en": "Lengthen up through the spine and lift the chest a little toward the ceiling. Keep the hips over the knees.",
+        "instruction_hi": "रीढ़ को ऊपर की ओर लंबा करें और छाती को थोड़ा छत की ओर उठाएँ। कूल्हे घुटनों के ऊपर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Keep the neck easy",
+        "title_hi": "गर्दन आरामदायक रखें",
+        "instruction_en": "Keep the chin slightly tucked or look forward instead of dropping the head back.",
+        "instruction_hi": "सिर को पीछे गिराने की बजाय ठुड्डी हल्की अंदर रखें या सामने देखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling the front of the body open.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और शरीर के सामने वाले हिस्से को खुलता महसूस करें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Come up slowly",
+        "title_hi": "धीरे से ऊपर आएँ",
+        "instruction_en": "Lead with the chest to return upright, then sit back on your heels or rest in Child’s Pose.",
+        "instruction_hi": "छाती को आगे रखते हुए सीधे लौटें, फिर एड़ियों पर बैठें या बालासन में आराम करें।",
+        "seconds": 20
+      }
+    ],
+    "benefits_en": "Opens the chest, shoulders and front of the hips and strengthens the back muscles. It is a gentle introduction to backbends.",
+    "benefits_hi": "यह छाती, कंधों और कूल्हों के आगे के हिस्से को खोलता है और पीठ की मांसपेशियों को मज़बूत करता है। यह पीछे झुकने वाले आसनों का हल्का परिचय है।",
+    "cautions_en": "Avoid with acute lower back or neck injuries, recent spinal surgery, or knee pain when kneeling. People with uncontrolled high blood pressure or vertigo should take care and keep the head upright.",
+    "cautions_hi": "तेज़ कमर या गर्दन की चोट, हाल की रीढ़ की सर्जरी या घुटने टेकने पर दर्द हो तो इसे न करें। अनियंत्रित उच्च रक्तचाप या चक्कर आने की समस्या वाले लोग सावधानी रखें और सिर सीधा रखें।",
+    "modifications_en": "Tuck the toes to raise the heels, add extra knee padding, practise with the thighs against a wall, or do a seated chest opener on a chair.",
+    "modifications_hi": "एड़ियाँ ऊँची करने के लिए पैर की उंगलियाँ मोड़ें, घुटनों के नीचे अतिरिक्त गद्दी रखें, जाँघों को दीवार से टिकाकर अभ्यास करें, या कुर्सी पर बैठकर छाती खोलें।",
+    "video": {
+      "id": "_IXgi1GEqYs",
+      "title": "How to do Ardha Ustrasana, Half Camel Pose | Spira Power Yoga",
+      "author": "Spira Power Yoga",
+      "match": "exact"
+    }
+  },
+  "Kneeling Side Plank": {
+    "title_hi": "घुटने के सहारे वसिष्ठासन",
+    "overview_en": "Kneeling Side Plank is a supported version of Side Plank with the lower knee on the floor. It builds strength in the side of the body and shoulder while the knee keeps the pose stable.",
+    "overview_hi": "यह वसिष्ठासन का सहारे वाला रूप है, जिसमें नीचे वाला घुटना ज़मीन पर रहता है। घुटने से आसन स्थिर रहता है और शरीर के बगल वाले हिस्से व कंधे में मज़बूती आती है।",
+    "steps": [
+      {
+        "title_en": "Start in Tabletop",
+        "title_hi": "भरमनासन से शुरू करें",
+        "instruction_en": "Come to hands and knees. Place a folded blanket under the knees for padding.",
+        "instruction_hi": "हाथों और घुटनों पर आएँ। घुटनों के नीचे सहारे के लिए मोड़ा हुआ कंबल रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Extend the top leg",
+        "title_hi": "ऊपर वाला पैर फैलाएँ",
+        "instruction_en": "Stretch your left leg out to the side or back, with the foot on the floor. Keep the right knee down.",
+        "instruction_hi": "बाएँ पैर को बगल में या पीछे फैलाएँ, पैर ज़मीन पर रखें। दायाँ घुटना नीचे रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Open the chest",
+        "title_hi": "छाती खोलें",
+        "instruction_en": "Keep the right hand under the right shoulder and turn your chest to face the left side, placing the left hand on your hip.",
+        "instruction_hi": "दायाँ हाथ दाएँ कंधे के नीचे रखें और छाती को बाईं ओर घुमाएँ, बायाँ हाथ कमर पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the hips",
+        "title_hi": "कूल्हे उठाएँ",
+        "instruction_en": "Press into the lower hand and knee and lift the hips slightly. Reach the left arm up if steady.",
+        "instruction_hi": "नीचे वाले हाथ और घुटने से दबाव देकर कूल्हों को थोड़ा उठाएँ। स्थिर हों तो बायाँ हाथ ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here with natural breathing, keeping the neck in line with the spine.",
+        "instruction_hi": "गर्दन को रीढ़ की सीध में रखते हुए सहज साँस के साथ यहीं रहें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Return to Tabletop and repeat on the other side for the same time.",
+        "instruction_hi": "भरमनासन में लौटें और दूसरी तरफ़ उतनी ही देर दोहराएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Sit back into Child’s Pose and rest the wrists.",
+        "instruction_hi": "बालासन में पीछे बैठें और कलाइयों को आराम दें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the shoulders, arms, obliques and hips and improves balance in a supported, approachable way.",
+    "benefits_hi": "यह कंधों, बाँहों, पेट की बगल वाली मांसपेशियों और कूल्हों को मज़बूत करता है और सहारे के साथ आसान तरीके से संतुलन बढ़ाता है।",
+    "cautions_en": "Take care with wrist, elbow or shoulder injuries and knee pain. Avoid sinking into the supporting shoulder.",
+    "cautions_hi": "कलाई, कोहनी या कंधे की चोट और घुटने के दर्द में सावधानी रखें। सहारा देने वाले कंधे में धँसने से बचें।",
+    "modifications_en": "Rest on the forearm instead of the hand, keep the top hand on the hip, or practise a side lean against a wall while standing.",
+    "modifications_hi": "हाथ की बजाय अग्रबाहु पर टिकें, ऊपर वाला हाथ कमर पर रखें, या खड़े होकर दीवार पर बगल से टिकने का अभ्यास करें।",
+    "video": {
+      "id": "UurF0EhHFLg",
+      "title": "How to do a Side plank kneeling",
+      "author": "Rehab My Patient",
+      "match": "exact"
+    }
+  },
+  "Kneeling Side Bend": {
+    "title_hi": "घुटनों के बल बगल में झुकना",
+    "overview_en": "Kneeling Side Bend is a simple lateral stretch done while kneeling tall. One hand rests on the hip while the other arm reaches up and over, gently opening the side of the body.",
+    "overview_hi": "यह घुटनों के बल सीधे खड़े होकर किया जाने वाला सरल बगल का खिंचाव है। एक हाथ कमर पर रहता है और दूसरा हाथ ऊपर से दूसरी ओर जाता है, जिससे शरीर का बगल वाला हिस्सा धीरे से खुलता है।",
+    "steps": [
+      {
+        "title_en": "Kneel tall",
+        "title_hi": "सीधे घुटनों पर खड़े हों",
+        "instruction_en": "Kneel upright on padding with knees hip-width apart and hips over the knees.",
+        "instruction_hi": "गद्दी पर घुटनों के बल सीधे खड़े हों, घुटने कूल्हों की चौड़ाई पर और कूल्हे घुटनों के ऊपर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place one hand",
+        "title_hi": "एक हाथ रखें",
+        "instruction_en": "Rest your right hand on your right hip.",
+        "instruction_hi": "दायाँ हाथ दाईं कमर पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach up and over",
+        "title_hi": "ऊपर और बगल में फैलाएँ",
+        "instruction_en": "Raise your left arm and gently reach it up and over toward the right, keeping the hips steady.",
+        "instruction_hi": "बायाँ हाथ उठाएँ और कूल्हों को स्थिर रखते हुए उसे धीरे से ऊपर से दाईं ओर फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the chest facing forward and breathe into the left ribs.",
+        "instruction_hi": "छाती सामने रखें और बाईं पसलियों में साँस भरें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Return to centre and repeat to the left for the same time.",
+        "instruction_hi": "बीच में लौटें और उतनी ही देर बाईं ओर दोहराएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Lower the arms and sit back on your heels or a block.",
+        "instruction_hi": "हाथ नीचे करें और एड़ियों या ब्लॉक पर पीछे बैठें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Stretches the side body, ribs and shoulders and engages the legs and core to stay upright.",
+    "benefits_hi": "यह शरीर के बगल वाले हिस्से, पसलियों और कंधों को खींचता है और सीधे रहने के लिए पैरों व पेट की मांसपेशियों को सक्रिय करता है।",
+    "cautions_en": "Take care with knee pain, shoulder injuries or lower back problems. Avoid leaning back or forward while bending sideways.",
+    "cautions_hi": "घुटने के दर्द, कंधे की चोट या कमर की समस्या में सावधानी रखें। बगल में झुकते समय पीछे या आगे न झुकें।",
+    "modifications_en": "Add extra padding under the knees, keep both hands on the hips, or practise the same side bend seated on a chair.",
+    "modifications_hi": "घुटनों के नीचे अतिरिक्त गद्दी रखें, दोनों हाथ कमर पर रखें, या कुर्सी पर बैठकर यही बगल का झुकाव करें।",
+    "video": {
+      "id": "-ge84Pnidr0",
+      "title": "Kneeling side bends",
+      "author": "Swell Physiotherapy and Pilates",
+      "match": "exact"
+    }
+  },
+  "Kneeling Arm Reach": {
+    "title_hi": "घुटनों के बल हाथ आगे फैलाना",
+    "overview_en": "Kneeling Arm Reach is a simple upright pose sitting back over padded heels or a block, with both arms lifted forward. It encourages tall posture and gently works the shoulders.",
+    "overview_hi": "इस सरल आसन में गद्दी वाली एड़ियों या ब्लॉक पर पीछे बैठकर दोनों हाथ आगे उठाए जाते हैं। यह सीधी मुद्रा को बढ़ावा देता है और कंधों पर हल्का काम करता है।",
+    "steps": [
+      {
+        "title_en": "Sit back",
+        "title_hi": "पीछे बैठें",
+        "instruction_en": "Kneel on padding and sit back over your heels or on a block placed between the feet.",
+        "instruction_hi": "गद्दी पर घुटने टेकें और एड़ियों पर या पैरों के बीच रखे ब्लॉक पर पीछे बैठें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ लंबी करें",
+        "instruction_en": "Rest your hands on your thighs and lift through the crown of the head.",
+        "instruction_hi": "हाथों को जाँघों पर रखें और सिर के ऊपरी भाग से ऊपर उठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the arms",
+        "title_hi": "हाथ उठाएँ",
+        "instruction_en": "Raise both arms forward to a comfortable height, palms facing each other. Keep the shoulders relaxed.",
+        "instruction_hi": "दोनों हाथों को आरामदायक ऊँचाई तक आगे उठाएँ, हथेलियाँ आमने-सामने। कंधे ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here, breathing naturally, keeping the ribs from flaring forward.",
+        "instruction_hi": "पसलियों को आगे निकलने न दें और सहज साँस लेते हुए यहीं रहें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Lower and repeat",
+        "title_hi": "नीचे करें और दोहराएँ",
+        "instruction_en": "Lower the arms to rest, then lift them again for a second round.",
+        "instruction_hi": "हाथों को आराम के लिए नीचे करें, फिर दूसरी बार फिर से उठाएँ।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come out",
+        "title_hi": "बाहर आएँ",
+        "instruction_en": "Lower the arms, lean forward onto your hands and stretch the legs out.",
+        "instruction_hi": "हाथ नीचे करें, हाथों पर आगे झुकें और पैर फैलाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Builds gentle strength in the shoulders and upper back, supports upright posture and stretches the fronts of the ankles and thighs.",
+    "benefits_hi": "यह कंधों और ऊपरी पीठ को हल्की मज़बूती देता है, सीधी मुद्रा में मदद करता है और टखनों व जाँघों के सामने वाले हिस्से को खींचता है।",
+    "cautions_en": "Take care with knee or ankle pain and shoulder injuries. If sitting on the heels is uncomfortable, use a block or chair.",
+    "cautions_hi": "घुटने या टखने के दर्द और कंधे की चोट में सावधानी रखें। अगर एड़ियों पर बैठना असहज हो तो ब्लॉक या कुर्सी का उपयोग करें।",
+    "modifications_en": "Sit on a block or cushion, lift the arms lower, raise one arm at a time, or practise seated on a chair.",
+    "modifications_hi": "ब्लॉक या गद्दी पर बैठें, हाथ कम ऊँचे उठाएँ, एक-एक हाथ उठाएँ, या कुर्सी पर बैठकर अभ्यास करें।",
+    "video": {
+      "id": "Yqg6sXUdYxM",
+      "title": "15 Min Seated & Kneeling Yoga | Side Body Stretch",
+      "author": "Studio.InaYoga",
+      "match": "group"
+    }
+  },
+  "Kneeling Lunge Side Reach": {
+    "title_hi": "अंजनेयासन में बगल की ओर फैलाव",
+    "overview_en": "Kneeling Lunge Side Reach combines a low lunge with a side bend: the arm on the kneeling side reaches up and across. It stretches the front of the back hip and the whole side of the body in one line.",
+    "overview_hi": "इस आसन में अंजनेयासन और बगल का झुकाव साथ होता है: घुटने वाली तरफ़ का हाथ ऊपर और दूसरी ओर जाता है। यह पीछे वाले कूल्हे के सामने वाले हिस्से और शरीर के पूरे बगल वाले हिस्से को एक रेखा में खींचता है।",
+    "steps": [
+      {
+        "title_en": "Set up the lunge",
+        "title_hi": "लंज में आएँ",
+        "instruction_en": "Step your right foot forward into a low lunge with the left knee on padding and the front shin near upright.",
+        "instruction_hi": "दाएँ पैर को आगे रखकर अंजनेयासन में आएँ, बायाँ घुटना गद्दी पर और आगे की पिंडली लगभग सीधी।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the torso",
+        "title_hi": "धड़ उठाएँ",
+        "instruction_en": "Bring your torso upright and rest your right hand on your front thigh.",
+        "instruction_hi": "धड़ को सीधा करें और दायाँ हाथ आगे वाली जाँघ पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach up and across",
+        "title_hi": "ऊपर और बगल में फैलाएँ",
+        "instruction_en": "Raise your left arm and reach it a little up and over toward the right.",
+        "instruction_hi": "बायाँ हाथ उठाएँ और उसे थोड़ा ऊपर से दाईं ओर फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay steady and breathe into the long left side from the hip to the fingertips.",
+        "instruction_hi": "स्थिर रहें और कूल्हे से उंगलियों तक लंबे बाएँ हिस्से में साँस भरें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Switch sides",
+        "title_hi": "तरफ़ बदलें",
+        "instruction_en": "Lower the arm, step back to kneeling and repeat with the left foot forward and the right arm reaching for the same time.",
+        "instruction_hi": "हाथ नीचे करें, घुटनों के बल लौटें और बायाँ पैर आगे व दायाँ हाथ ऊपर रखते हुए उतनी ही देर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Rest",
+        "title_hi": "आराम करें",
+        "instruction_en": "Rest in Child’s Pose for a few breaths.",
+        "instruction_hi": "कुछ साँसों के लिए बालासन में आराम करें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the hip flexors, side body and shoulders together and builds balance in the lunge position.",
+    "benefits_hi": "यह कूल्हे के आगे के हिस्से, शरीर के बगल वाले हिस्से और कंधों को एक साथ खींचता है और लंज स्थिति में संतुलन बढ़ाता है।",
+    "cautions_en": "Take care with knee pain in the back knee, hip or lower back problems, and shoulder injuries. Keep the reach small and stop if balance feels shaky.",
+    "cautions_hi": "पीछे वाले घुटने के दर्द, कूल्हे या कमर की समस्या और कंधे की चोट में सावधानी रखें। फैलाव कम रखें और संतुलन डगमगाए तो रुक जाएँ।",
+    "modifications_en": "Double the knee padding, keep a hand on a block or chair for balance, or practise the side reach seated.",
+    "modifications_hi": "घुटने के नीचे दोहरी गद्दी रखें, संतुलन के लिए एक हाथ ब्लॉक या कुर्सी पर रखें, या बैठकर बगल में फैलाव करें।",
+    "video": {
+      "id": "BEkqwFHAv60",
+      "title": "3 Active Easy Hip Stretches |Side Bend + Low Lunge + High Lunge | Yoga Spot",
+      "author": "Angelina Jamison",
+      "match": "group"
+    }
+  }
+}

@@ -33,6 +33,7 @@
     "seed:super-admin:production": "node --env-file-if-exists=.env.production dist/database/seeds/seed-super-admin.js",
     "seed:wellness": "node --env-file-if-exists=.env.local --import tsx src/database/seeds/seed-wellness.ts",
     "seed:wellness:production": "node --env-file-if-exists=.env.production dist/database/seeds/seed-wellness.js --apply",
+    "seed:wellness:refresh:production": "node --env-file-if-exists=.env.production dist/database/seeds/seed-wellness.js --apply --sessions --publish --refresh",
     "seed:jaipur": "node --env-file-if-exists=.env.local --import tsx src/database/seeds/seed-jaipur.ts",
     "seed:jaipur:production": "node --env-file-if-exists=.env.production dist/database/seeds/seed-jaipur.js --apply",
     "seed:jaipur:reset:production": "node --env-file-if-exists=.env.production dist/database/seeds/seed-jaipur.js --apply --reset",

@@ -319,7 +319,7 @@ describe('Admin-managed meditation library', () => {
       title_en: 'Existing chair session',
       youtubeUrl: 'https://youtu.be/-Ts01MC2mIo',
     }).expect(201);
-    expect(await seedWellness(db)).toEqual({ inserted: catalog.length - 1, skipped: 1 });
+    expect(await seedWellness(db)).toEqual({ inserted: catalog.length - 1, refreshed: 0, skipped: 1 });
     const videos = await request(server)
       .get('/api/v1/admin/meditation?section=yoga&kind=video&search=Tree%20Pose')
       .set(auth())
@@ -342,7 +342,7 @@ describe('Admin-managed meditation library', () => {
     expect(page.body.items).toEqual(expect.arrayContaining([expect.objectContaining({ section: 'yoga', published: false })]));
 
     const { id, videoId, ...practice } = catalog.find(({ section, kind }) => section === 'yoga' && kind === 'practice')!;
-    expect(videoId).toBeNull();
+    expect(videoId).toMatch(/^[A-Za-z0-9_-]{11}$/);
     const seeded = await request(server).get(`/api/v1/admin/meditation/${id}`).set(auth()).expect(200);
     await request(server).get(`/api/v1/public/meditation/content/${id}`).expect(404);
     await request(server).patch(`/api/v1/admin/meditation/${id}`).set(auth()).send({
@@ -351,12 +351,19 @@ describe('Admin-managed meditation library', () => {
       published: true,
       expectedUpdatedAt: seeded.body.updatedAt,
     }).expect(200);
-    expect(await seedWellness(db)).toEqual({ inserted: 0, skipped: catalog.length });
+    expect(await seedWellness(db)).toEqual({ inserted: 0, refreshed: 0, skipped: catalog.length });
     const published = await request(server).get(`/api/v1/public/meditation/content/${id}`).expect(200);
     expect(published.body).toMatchObject({ title_en: 'Chair Mountain edited', publishedVersion: 1 });
 
+    // --refresh restores seed content on seed-owned rows and publishes it as a new version.
+    expect(await seedWellness(db, { refresh: true })).toEqual({ inserted: 0, refreshed: catalog.length - 1, skipped: 1 });
+    const refreshed = await request(server).get(`/api/v1/public/meditation/content/${id}`).expect(200);
+    expect(refreshed.body).toMatchObject({ title_en: 'Chair Mountain', publishedVersion: 2 });
+    const history = await request(server).get(`/api/v1/admin/meditation/${id}/versions`).set(auth()).expect(200);
+    expect(history.body).toHaveLength(2);
+
     await request(server).delete(`/api/v1/admin/meditation/${id}`).set(auth()).expect(200);
-    expect(await seedWellness(db)).toEqual({ inserted: 0, skipped: catalog.length });
+    expect(await seedWellness(db)).toEqual({ inserted: 0, refreshed: 0, skipped: catalog.length });
     await request(server).get(`/api/v1/public/meditation/content/${id}`).expect(404);
   });
 });

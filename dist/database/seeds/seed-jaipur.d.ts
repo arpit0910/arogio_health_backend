@@ -1278,11 +1278,12 @@ export declare function seedJaipur<TQuery extends PgQueryResultHKT, TSchema exte
 }): Promise<{
     wellness: {
         inserted: number;
+        refreshed: number;
         skipped: number;
     };
     departments: 12;
     diseases: 12;
-    hospitals: 20;
-    doctors: 24;
-    bloodBanks: 12;
+    hospitals: number;
+    doctors: number;
+    bloodBanks: number;
 }>;

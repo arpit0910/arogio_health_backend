@@ -10,6 +10,7 @@ export type CareDetails = {
   precautions: string;
   latitude: number | null;
   longitude: number | null;
+  imageCredit?: string;
 };
 export const careDirectoryEntries = pgTable(
   'care_directory_entries',

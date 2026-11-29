@@ -1,0 +1,685 @@
+{
+  "A minute to arrive": {
+    "title_hi": "एक मिनट, यहीं पहुँचने के लिए",
+    "description_en": "A very short practice for the moment between one task and the next. Instead of rushing on, you pause for about a minute to notice where you are: the surface holding you, the light in the room and one ordinary object nearby. Nothing needs to change. It is simply a way of landing in the present before you carry on with your day.",
+    "description_hi": "एक काम खत्म करके दूसरा शुरू करने के बीच का एक छोटा-सा अभ्यास। जल्दी से आगे बढ़ने के बजाय, लगभग एक मिनट रुककर देखें कि आप कहाँ हैं: आपको सहारा देती सतह, कमरे की रोशनी और पास रखी कोई साधारण चीज़। कुछ भी बदलने की ज़रूरत नहीं है। यह बस दिन में आगे बढ़ने से पहले इस पल में लौट आने का एक तरीका है।",
+    "preparation_en": "Sit on a chair with your feet on the floor, or stand with your weight spread evenly over both feet. Any quiet-enough spot works, even a desk or a waiting room. Keep your eyes open and let your gaze rest on something still, or lower your eyes if that feels easier. It suits any time of day, especially before a meeting, a meal or a phone call.",
+    "preparation_hi": "कुर्सी पर बैठें और पैर ज़मीन पर रखें, या खड़े होकर अपना वज़न दोनों पैरों पर बराबर बाँट लें। कोई भी ठीक-ठाक शांत जगह चलेगी, चाहे आपकी मेज़ हो या इंतज़ार करने की जगह। आँखें खुली रखें और नज़र किसी स्थिर चीज़ पर टिकाएँ, या चाहें तो नज़र थोड़ी नीचे कर लें। यह दिन में कभी भी किया जा सकता है, खासकर किसी मीटिंग, खाने या फ़ोन कॉल से पहले।",
+    "benefits_en": "Many people find that a brief pause helps them feel a little less hurried and a little more aware of their surroundings. Short practices like this are easy to repeat during the day and can be a gentle first step into meditation if longer sessions feel like too much.",
+    "benefits_hi": "बहुत से लोगों को लगता है कि ऐसा छोटा-सा ठहराव उन्हें थोड़ा कम जल्दबाज़ और आसपास के प्रति थोड़ा ज़्यादा सजग महसूस कराता है। ऐसे छोटे अभ्यास दिन में कई बार आसानी से दोहराए जा सकते हैं, और अगर लंबे सत्र भारी लगें तो ध्यान की शुरुआत के लिए यह एक हल्का पहला कदम हो सकता है।",
+    "cautions_en": "If noticing your body or surroundings brings up distress, dizziness or panic, stop, look around the room and move in whatever way feels comfortable. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "अगर शरीर या आसपास पर ध्यान देने से बेचैनी, चक्कर या घबराहट हो, तो रुक जाएँ, कमरे में चारों ओर देखें और जैसे आरामदायक लगे वैसे हिलें-डुलें। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Find your place",
+        "title_hi": "अपनी जगह बनाएँ",
+        "instruction_en": "Sit or stand in a way that feels steady. Let your gaze settle on something still, like a wall, a cup or a window frame. There is no need to close your eyes.",
+        "instruction_hi": "ऐसे बैठें या खड़े हों जिसमें आप स्थिर महसूस करें। अपनी नज़र किसी स्थिर चीज़ पर टिकने दें, जैसे दीवार, कप या खिड़की का किनारा। आँखें बंद करने की ज़रूरत नहीं है।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Notice what holds you",
+        "title_hi": "सहारे को महसूस करें",
+        "instruction_en": "Feel the chair, floor or ground taking your weight. Notice where the contact is clearest, perhaps the soles of your feet or the back of your legs.",
+        "instruction_hi": "महसूस करें कि कुर्सी, फ़र्श या ज़मीन आपका वज़न संभाल रही है। देखें कि यह स्पर्श सबसे साफ़ कहाँ महसूस होता है, शायद पैरों के तलवों में या जाँघों के पीछे।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Let breathing be",
+        "title_hi": "साँस को अपने आप चलने दें",
+        "instruction_en": "Let your breathing take care of itself. You do not need to slow it or deepen it. Just notice that it is happening.",
+        "instruction_hi": "साँस को अपने आप चलने दें। उसे धीमा या गहरा करने की ज़रूरत नहीं है। बस ध्यान दें कि साँस चल रही है।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Look around",
+        "title_hi": "चारों ओर देखें",
+        "instruction_en": "Turn your head slowly and notice one thing in the room, its color or shape. Then carry this small moment of arrival into whatever comes next.",
+        "instruction_hi": "धीरे से सिर घुमाएँ और कमरे में किसी एक चीज़ को देखें, उसका रंग या आकार। फिर पहुँचने के इस छोटे-से पल को अपने अगले काम में साथ ले जाएँ।",
+        "seconds": 15
+      }
+    ],
+    "video": {
+      "id": "4ICTEa3BPUQ",
+      "title": "1-Minute Grounding Meditation",
+      "author": "Mindful",
+      "match": "exact"
+    }
+  },
+  "Breath at your own pace": {
+    "title_hi": "अपनी रफ़्तार से साँस",
+    "description_en": "A three-minute practice of following your natural breath, just as it is. You choose one place where breathing is easy to feel, rest your attention there and gently come back whenever the mind wanders. Wandering is expected and is part of the practice, not a mistake. There is no special way to breathe and nothing to achieve.",
+    "description_hi": "तीन मिनट का अभ्यास, जिसमें आप अपनी स्वाभाविक साँस को जैसी है वैसी ही देखते हैं। आप एक जगह चुनते हैं जहाँ साँस आसानी से महसूस हो, वहाँ ध्यान टिकाते हैं, और जब भी मन भटके, धीरे से लौट आते हैं। मन का भटकना स्वाभाविक है और अभ्यास का हिस्सा है, कोई गलती नहीं। साँस लेने का कोई खास तरीका नहीं है और कुछ हासिल करने की ज़रूरत नहीं है।",
+    "preparation_en": "Sit on a chair or cushion with your back upright but not stiff, hands resting on your thighs or in your lap. You can also lie down if sitting is uncomfortable. Choose a place where you will not be interrupted for a few minutes. Close your eyes, or keep them open with a soft, lowered gaze. Morning or a midday break works well.",
+    "preparation_hi": "कुर्सी या गद्दी पर बैठें, पीठ सीधी रखें पर अकड़ी हुई नहीं, हाथ जाँघों पर या गोद में रखें। बैठना असुविधाजनक हो तो लेट भी सकते हैं। ऐसी जगह चुनें जहाँ कुछ मिनट कोई टोके नहीं। आँखें बंद कर लें, या खुली रखकर नज़र नरमी से नीचे कर लें। सुबह या दोपहर का ब्रेक इसके लिए अच्छा समय है।",
+    "benefits_en": "Following the breath is one of the most common ways people begin meditating. With practice, many notice it becomes a little easier to spot when their attention has drifted and to return to the present. Some people find it a restful break in a busy day.",
+    "benefits_hi": "साँस पर ध्यान देना ध्यान शुरू करने के सबसे आम तरीकों में से एक है। अभ्यास के साथ बहुत से लोग पाते हैं कि यह पहचानना थोड़ा आसान हो जाता है कि ध्यान कब भटक गया, और फिर इस पल में लौटना भी। कुछ लोगों को यह व्यस्त दिन में एक आरामदायक ठहराव लगता है।",
+    "cautions_en": "Some people feel anxious or light-headed when they focus on breathing. If that happens, open your eyes and shift attention to your feet or hands instead. Never force or hold the breath. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "कुछ लोगों को साँस पर ध्यान देने से घबराहट या हल्कापन महसूस हो सकता है। ऐसा हो तो आँखें खोलें और ध्यान पैरों या हाथों पर ले जाएँ। साँस पर कभी ज़ोर न डालें और उसे न रोकें। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Settle in",
+        "title_hi": "आराम से बैठ जाएँ",
+        "instruction_en": "Let your body settle into the chair or floor. Let your shoulders drop a little and your hands rest. Close your eyes or lower your gaze.",
+        "instruction_hi": "शरीर को कुर्सी या फ़र्श पर टिक जाने दें। कंधों को थोड़ा ढीला छोड़ें और हाथों को आराम दें। आँखें बंद करें या नज़र नीचे कर लें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Find a cue",
+        "title_hi": "एक संकेत ढूँढें",
+        "instruction_en": "Notice where breathing is easiest to feel. It might be cool air at the nostrils, the rise of the chest or the belly gently moving. Choose one place. Keep the breath natural.",
+        "instruction_hi": "देखें कि साँस सबसे आसानी से कहाँ महसूस होती है। शायद नाक में ठंडी हवा, छाती का उठना या पेट का हल्का-सा हिलना। कोई एक जगह चुन लें। साँस को स्वाभाविक रहने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rest with the breath",
+        "title_hi": "साँस के साथ ठहरें",
+        "instruction_en": "Rest your attention on that place. Notice the beginning of a breath, the middle and the end, without changing anything. Some breaths are long, some short.",
+        "instruction_hi": "अपना ध्यान उसी जगह पर रहने दें। बिना कुछ बदले साँस की शुरुआत, बीच और अंत को महसूस करें। कुछ साँसें लंबी होंगी, कुछ छोटी।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Come back gently",
+        "title_hi": "धीरे से लौट आएँ",
+        "instruction_en": "When you notice that your attention has moved to a thought, sound or plan, that noticing is the practice. Kindly bring attention back to one breath. Repeat as often as needed.",
+        "instruction_hi": "जब आप देखें कि ध्यान किसी विचार, आवाज़ या योजना की ओर चला गया है, तो यह पहचानना ही अभ्यास है। प्यार से ध्यान को एक साँस पर वापस ले आएँ। जितनी बार ज़रूरत हो, ऐसा करें।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Let go of the cue",
+        "title_hi": "संकेत को छोड़ दें",
+        "instruction_en": "Release your focus on the breath. Feel your feet or the support under you. Open your eyes, look around and move on when you are ready.",
+        "instruction_hi": "साँस पर टिका ध्यान छोड़ दें। अपने पैरों या नीचे के सहारे को महसूस करें। आँखें खोलें, चारों ओर देखें और जब तैयार हों तब आगे बढ़ें।",
+        "seconds": 30
+      }
+    ],
+    "video": {
+      "id": "VL_Xl9RTkEo",
+      "title": "Mindfulness of Breathing - 5-Minute Guided Meditation for All Levels",
+      "author": "Marco Colnaghi",
+      "match": "exact"
+    }
+  },
+  "Counting five breaths": {
+    "title_hi": "पाँच साँसों की गिनती",
+    "description_en": "A breath-counting practice that gives a busy mind something simple to hold onto. You quietly count each natural out-breath from one to five, then start again at one. Losing count is completely normal; when you notice it, you simply begin again. The counting is only a support for attention, not a test.",
+    "description_hi": "साँस गिनने का एक अभ्यास, जो व्यस्त मन को थामने के लिए कुछ सरल देता है। आप हर स्वाभाविक छोड़ी गई साँस को मन में एक से पाँच तक गिनते हैं, फिर एक से शुरू करते हैं। गिनती भूल जाना बिल्कुल सामान्य है; जब ध्यान आए, बस फिर से शुरू कर दें। गिनती केवल ध्यान का सहारा है, कोई परीक्षा नहीं।",
+    "preparation_en": "Sit comfortably on a chair or cushion with your spine upright and shoulders relaxed. Rest your hands on your thighs. Pick a quiet place where you can sit for a few minutes. You can close your eyes or keep them open, resting your gaze on one spot about a metre in front of you. It can be helpful when the mind feels scattered.",
+    "preparation_hi": "कुर्सी या गद्दी पर आराम से बैठें, रीढ़ सीधी और कंधे ढीले रखें। हाथ जाँघों पर रखें। कोई शांत जगह चुनें जहाँ कुछ मिनट बैठ सकें। आँखें बंद कर सकते हैं या खुली रख सकते हैं, नज़र अपने से लगभग एक मीटर आगे किसी एक जगह पर टिकाकर। जब मन बिखरा हुआ लगे, तब यह मददगार हो सकता है।",
+    "benefits_en": "Counting gives attention a clear, gentle structure, which many beginners find easier than following the breath alone. Over time, some people notice they can settle a little more quickly and recognise sooner when the mind has wandered.",
+    "benefits_hi": "गिनती ध्यान को एक साफ़ और हल्का ढाँचा देती है, जो कई शुरुआती लोगों को सिर्फ़ साँस देखने से आसान लगता है। समय के साथ कुछ लोग पाते हैं कि वे थोड़ा जल्दी शांत हो पाते हैं और जल्दी पहचान लेते हैं कि मन कब भटका।",
+    "cautions_en": "Do not try to make breaths longer or hold them to fit the count. If counting makes you tense, anxious or dizzy, stop counting, open your eyes and rest your attention on the room. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "गिनती के लिए साँस को लंबा करने या रोकने की कोशिश न करें। अगर गिनती से तनाव, घबराहट या चक्कर महसूस हो, तो गिनना छोड़ें, आँखें खोलें और ध्यान कमरे पर ले आएँ। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Settle your gaze",
+        "title_hi": "नज़र को टिकाएँ",
+        "instruction_en": "Look at one spot or soften your gaze toward the floor. Let your shoulders rest and your jaw loosen. Close your eyes if you prefer.",
+        "instruction_hi": "किसी एक जगह को देखें या नज़र को नरमी से फ़र्श की ओर कर लें। कंधों को आराम दें और जबड़े को ढीला छोड़ें। चाहें तो आँखें बंद कर लें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Notice a few breaths",
+        "title_hi": "कुछ साँसों को देखें",
+        "instruction_en": "Before counting, simply notice a few natural breaths. Feel the moment when an in-breath turns into an out-breath.",
+        "instruction_hi": "गिनती से पहले, बस कुछ स्वाभाविक साँसों को देखें। उस पल को महसूस करें जब अंदर जाती साँस बाहर आने लगती है।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Count one to five",
+        "title_hi": "एक से पाँच तक गिनें",
+        "instruction_en": "At the end of the next easy out-breath, silently count one. At the end of the following out-breath, count two. Continue up to five, then return to one.",
+        "instruction_hi": "अगली सहज छोड़ी गई साँस के अंत में मन ही मन ‘एक’ गिनें। उसके बाद वाली साँस के अंत में ‘दो’। ऐसे ही पाँच तक जाएँ, फिर एक पर लौट आएँ।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Begin again",
+        "title_hi": "फिर से शुरू करें",
+        "instruction_en": "If you lose count or find you have gone past five, that is fine. Notice it with kindness and begin again at one. Each new start is part of the practice.",
+        "instruction_hi": "अगर गिनती भूल जाएँ या पाँच से आगे निकल जाएँ, तो कोई बात नहीं। इसे प्यार से पहचानें और फिर एक से शुरू करें। हर नई शुरुआत अभ्यास का हिस्सा है।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Finish without counting",
+        "title_hi": "बिना गिनती के समाप्त करें",
+        "instruction_en": "Let the numbers go. Sit for a few breaths without counting, then open your eyes and notice the room around you.",
+        "instruction_hi": "अंकों को छोड़ दें। कुछ साँसें बिना गिने बैठें, फिर आँखें खोलें और अपने आसपास के कमरे को देखें।",
+        "seconds": 30
+      }
+    ],
+    "video": {
+      "id": "AkxMnKxcz60",
+      "title": "Guided Meditation - Counting the Breaths",
+      "author": "One Mind Dharma",
+      "match": "exact"
+    }
+  },
+  "Body scan from feet to face": {
+    "title_hi": "पैरों से चेहरे तक शरीर का अवलोकन",
+    "description_en": "A body scan in which attention travels slowly from the feet up to the face, noticing whatever is present along the way: pressure, warmth, tingling, tightness or very little at all. You are not trying to relax or fix anything, only to notice. You can skip any area you would rather not focus on.",
+    "description_hi": "शरीर का अवलोकन, जिसमें ध्यान धीरे-धीरे पैरों से चेहरे तक जाता है और रास्ते में जो भी महसूस हो उसे देखता है: दबाव, गर्माहट, झनझनाहट, खिंचाव या बहुत कम संवेदना। आपको आराम करने या कुछ ठीक करने की कोशिश नहीं करनी है, बस देखना है। जिस हिस्से पर ध्यान न देना चाहें, उसे छोड़ सकते हैं।",
+    "preparation_en": "Lie on your back on a mat or bed with arms by your sides, or sit in a supportive chair with feet flat on the floor. Use a pillow or blanket if it helps. Choose a quiet, warm place where you will not be disturbed. Close your eyes or keep a soft gaze toward the ceiling or floor. It suits a calm part of the day, such as after work.",
+    "preparation_hi": "चटाई या बिस्तर पर पीठ के बल लेटें और हाथ बगल में रखें, या सहारे वाली कुर्सी पर पैर ज़मीन पर टिकाकर बैठें। तकिया या कंबल मददगार हो तो लें। कोई शांत, गर्म जगह चुनें जहाँ कोई परेशान न करे। आँखें बंद करें या नज़र नरमी से छत या फ़र्श की ओर रखें। यह दिन के किसी शांत समय, जैसे काम के बाद, अच्छा रहता है।",
+    "benefits_en": "Body scans are a familiar part of many mindfulness programmes. People often say they help them notice physical sensations they usually overlook and feel a bit more at home in their body. Some find it a pleasant way to wind down.",
+    "benefits_hi": "शरीर का अवलोकन कई माइंडफ़ुलनेस कार्यक्रमों का जाना-पहचाना हिस्सा है। लोग अक्सर बताते हैं कि इससे उन्हें वे संवेदनाएँ दिखती हैं जिन पर आमतौर पर ध्यान नहीं जाता, और वे अपने शरीर में थोड़ा ज़्यादा सहज महसूस करते हैं। कुछ लोगों को यह आराम की ओर बढ़ने का अच्छा तरीका लगता है।",
+    "cautions_en": "Focusing on the body can be hard after trauma or during pain. Skip any area, open your eyes or move whenever you need. If you feel panic or dizziness, sit up slowly and look around. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "किसी सदमे के बाद या दर्द के दौरान शरीर पर ध्यान देना कठिन हो सकता है। जब भी ज़रूरत हो, कोई हिस्सा छोड़ दें, आँखें खोलें या हिलें। घबराहट या चक्कर लगे तो धीरे से उठकर बैठें और चारों ओर देखें। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Arrive in the body",
+        "title_hi": "शरीर में लौटें",
+        "instruction_en": "Feel the whole body resting on the bed, floor or chair. Let your breathing be natural. Know that you can open your eyes or shift position at any time.",
+        "instruction_hi": "पूरे शरीर को बिस्तर, फ़र्श या कुर्सी पर टिका हुआ महसूस करें। साँस को स्वाभाविक रहने दें। याद रखें कि आप कभी भी आँखें खोल सकते हैं या मुद्रा बदल सकते हैं।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Feet and legs",
+        "title_hi": "पैर और टाँगें",
+        "instruction_en": "Bring attention to your toes, soles and heels. Notice pressure, temperature or very little sensation; all are fine. Move slowly up through the ankles, calves, knees and thighs.",
+        "instruction_hi": "ध्यान को पैरों की उँगलियों, तलवों और एड़ियों पर ले जाएँ। दबाव, तापमान या बहुत कम संवेदना, जो भी हो, सब ठीक है। धीरे-धीरे टखनों, पिंडलियों, घुटनों और जाँघों तक ऊपर बढ़ें।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Hips and belly",
+        "title_hi": "कूल्हे और पेट",
+        "instruction_en": "Notice where the hips meet the surface beneath you. Then notice the belly, perhaps its gentle movement as you breathe. Skip any area that feels uncomfortable to focus on.",
+        "instruction_hi": "देखें कि कूल्हे नीचे की सतह से कहाँ मिलते हैं। फिर पेट पर ध्यान दें, शायद साँस के साथ उसका हल्का-सा हिलना। जिस हिस्से पर ध्यान देना असहज लगे, उसे छोड़ दें।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Back, chest and shoulders",
+        "title_hi": "पीठ, छाती और कंधे",
+        "instruction_en": "Move attention up the back, noticing contact or warmth. Notice the chest and then the shoulders. If there is tightness, simply acknowledge it without needing to change it.",
+        "instruction_hi": "ध्यान को पीठ पर ऊपर की ओर ले जाएँ, स्पर्श या गर्माहट को देखते हुए। फिर छाती और कंधों को महसूस करें। अगर कहीं खिंचाव हो, तो उसे बिना बदले बस स्वीकार करें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Arms and hands",
+        "title_hi": "बाँहें और हाथ",
+        "instruction_en": "Let attention travel down the upper arms, elbows and forearms to the hands. Notice how your hands rest, the palms, the backs of the hands and each finger.",
+        "instruction_hi": "ध्यान को ऊपरी बाँहों, कोहनियों और कलाइयों से होते हुए हाथों तक ले जाएँ। देखें कि हाथ कैसे टिके हैं, हथेलियाँ, हाथ का पिछला हिस्सा और हर उँगली।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Neck and face",
+        "title_hi": "गर्दन और चेहरा",
+        "instruction_en": "Notice the neck and throat, then the jaw, mouth, cheeks and the area around the eyes and forehead. Let the face be however it is.",
+        "instruction_hi": "गर्दन और गले को महसूस करें, फिर जबड़ा, मुँह, गाल और आँखों व माथे के आसपास का हिस्सा। चेहरे को जैसा है वैसा रहने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Notice the whole body",
+        "title_hi": "पूरे शरीर को महसूस करें",
+        "instruction_en": "Let your attention widen to hold the whole body at once. Then wiggle your fingers and toes, open your eyes and return to the room when ready.",
+        "instruction_hi": "ध्यान को इतना फैलने दें कि पूरा शरीर एक साथ महसूस हो। फिर हाथ-पैर की उँगलियाँ हिलाएँ, आँखें खोलें और जब तैयार हों तब कमरे में लौट आएँ।",
+        "seconds": 30
+      }
+    ],
+    "video": {
+      "id": "c2z0CyF4DRs",
+      "title": "Guided Body Scan Meditation No Music (10 Minutes)",
+      "author": "Declutter The Mind",
+      "match": "exact"
+    }
+  },
+  "Listening to nearby sounds": {
+    "title_hi": "आसपास की आवाज़ों को सुनना",
+    "description_en": "An eyes-open meditation that uses the sounds already around you as the focus. Traffic, birds, a fan or voices all become part of the practice. Rather than labelling sounds as good or bad, you let them come and go, noticing whether they are near or far, loud or soft. It works well in places that are not perfectly quiet.",
+    "description_hi": "आँखें खुली रखकर किया जाने वाला ध्यान, जिसमें आसपास पहले से मौजूद आवाज़ें ही ध्यान का केंद्र होती हैं। गाड़ियाँ, पक्षी, पंखा या लोगों की आवाज़ें, सब अभ्यास का हिस्सा बन जाती हैं। आवाज़ों को अच्छा या बुरा कहने के बजाय, आप उन्हें आने-जाने देते हैं और देखते हैं कि वे पास हैं या दूर, तेज़ हैं या धीमी। यह उन जगहों पर भी अच्छा काम करता है जो पूरी तरह शांत नहीं हैं।",
+    "preparation_en": "Sit comfortably on a chair, bench or cushion, or stand if you prefer. Keep your eyes open with a relaxed gaze; closing them is optional. Any setting works, indoors by a window or outdoors in a park or balcony. Avoid doing it while driving or crossing roads. It can fit into a morning, a work break or the evening.",
+    "preparation_hi": "कुर्सी, बेंच या गद्दी पर आराम से बैठें, या चाहें तो खड़े रहें। आँखें खुली रखें और नज़र ढीली रखें; बंद करना आपकी मर्ज़ी है। कोई भी जगह चलेगी, घर में खिड़की के पास या बाहर किसी पार्क या बालकनी में। गाड़ी चलाते हुए या सड़क पार करते हुए यह न करें। इसे सुबह, काम के ब्रेक या शाम में कर सकते हैं।",
+    "benefits_en": "Sound is always available, so many people find it an easy anchor, especially if focusing on the breath or body feels uncomfortable. Listening this way can make everyday surroundings feel more interesting and help some people feel more present.",
+    "benefits_hi": "आवाज़ें हमेशा मौजूद रहती हैं, इसलिए बहुत से लोगों को यह आसान सहारा लगता है, खासकर तब जब साँस या शरीर पर ध्यान देना असहज लगे। इस तरह सुनने से रोज़ का माहौल ज़्यादा दिलचस्प लग सकता है और कुछ लोग इस पल में ज़्यादा मौजूद महसूस करते हैं।",
+    "cautions_en": "If a sound is upsetting or brings back difficult memories, shift attention to something you can see or to your feet, or stop. If you feel panicky or dizzy, look around and move gently. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "अगर कोई आवाज़ परेशान करे या मुश्किल यादें लौटाए, तो ध्यान किसी दिखाई देने वाली चीज़ या पैरों पर ले जाएँ, या रुक जाएँ। घबराहट या चक्कर लगे तो चारों ओर देखें और धीरे से हिलें। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Listen from where you are",
+        "title_hi": "जहाँ हैं वहीं से सुनें",
+        "instruction_en": "Keep your body comfortable and your eyes open. Notice whichever sound is easiest to hear right now.",
+        "instruction_hi": "शरीर को आराम से रखें और आँखें खुली रखें। अभी जो आवाज़ सबसे आसानी से सुनाई दे, उस पर ध्यान दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Sounds coming and going",
+        "title_hi": "आती-जाती आवाज़ें",
+        "instruction_en": "Let sounds arrive and fade on their own. You do not need to search for them or name them. Notice the beginning and end of a sound when you can.",
+        "instruction_hi": "आवाज़ों को अपने आप आने और धीमे होने दें। उन्हें ढूँढने या नाम देने की ज़रूरत नहीं है। जब हो सके, किसी आवाज़ की शुरुआत और अंत पर ध्यान दें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Near and far",
+        "title_hi": "पास और दूर",
+        "instruction_en": "Notice whether one sound seems closer and another farther away. You might notice soft sounds in the background, like a fan or distant traffic.",
+        "instruction_hi": "देखें कि कोई आवाज़ पास लगती है और कोई दूर। पीछे की हल्की आवाज़ें भी सुनाई दे सकती हैं, जैसे पंखा या दूर का ट्रैफ़िक।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Back to listening",
+        "title_hi": "फिर से सुनने पर लौटें",
+        "instruction_en": "When a sound pulls you into a story or a thought, notice that and return to simply hearing.",
+        "instruction_hi": "जब कोई आवाज़ आपको किसी कहानी या विचार में खींच ले, तो उसे पहचानें और फिर से बस सुनने पर लौट आएँ।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Return to your seat",
+        "title_hi": "अपनी जगह पर लौटें",
+        "instruction_en": "Feel the support beneath you. Look around once more and notice what you can see as well as hear.",
+        "instruction_hi": "अपने नीचे के सहारे को महसूस करें। एक बार फिर चारों ओर देखें और ध्यान दें कि क्या दिखता है और क्या सुनाई देता है।",
+        "seconds": 20
+      }
+    ],
+    "video": {
+      "id": "XZtl3qF0TsM",
+      "title": "10 Minute Guided Sound Meditation Using Mindfulness",
+      "author": "Declutter The Mind",
+      "match": "exact"
+    }
+  },
+  "Gentle walking awareness": {
+    "title_hi": "हल्की चाल पर ध्यान",
+    "description_en": "A walking meditation that brings attention to a few ordinary steps in a clear, familiar place. You walk at your normal pace with your eyes open, noticing how each foot lifts, moves and meets the ground. If walking is not comfortable, you can do the same practice seated by noticing your feet on the floor.",
+    "description_hi": "चलते हुए किया जाने वाला ध्यान, जिसमें किसी साफ़, जानी-पहचानी जगह पर कुछ साधारण कदमों पर ध्यान दिया जाता है। आप आँखें खुली रखकर अपनी सामान्य रफ़्तार से चलते हैं और देखते हैं कि हर पैर कैसे उठता है, आगे बढ़ता है और ज़मीन को छूता है। अगर चलना आरामदायक न हो, तो बैठे-बैठे फ़र्श पर पैरों को महसूस करके भी यही अभ्यास कर सकते हैं।",
+    "preparation_en": "Choose a level, uncluttered path of about ten to twenty steps, such as a hallway, terrace or garden path. Wear comfortable shoes or walk barefoot on a safe surface. Keep your eyes open and look ahead. Use your usual walking aid if you have one, and stay near something to hold. Daylight hours are best.",
+    "preparation_hi": "लगभग दस से बीस कदम का समतल, खाली रास्ता चुनें, जैसे गलियारा, छत या बगीचे का रास्ता। आरामदायक जूते पहनें या सुरक्षित सतह पर नंगे पैर चलें। आँखें खुली रखें और आगे देखें। अगर आप चलने में कोई सहारा इस्तेमाल करते हैं तो उसे साथ रखें, और पकड़ने लायक किसी चीज़ के पास रहें। दिन का उजाला सबसे अच्छा समय है।",
+    "benefits_en": "Walking meditation suits people who find sitting still difficult. It links mindfulness with a daily activity, and many people say it helps them feel more grounded and more aware of their body as they move through the day.",
+    "benefits_hi": "चलते हुए ध्यान उन लोगों के लिए अच्छा है जिन्हें स्थिर बैठना कठिन लगता है। यह माइंडफ़ुलनेस को रोज़ की एक गतिविधि से जोड़ता है, और बहुत से लोग कहते हैं कि इससे वे ज़्यादा स्थिर और दिन भर चलते-फिरते अपने शरीर के प्रति ज़्यादा सजग महसूस करते हैं।",
+    "cautions_en": "Always keep your eyes open and watch where you are going. Stop and hold something steady if you feel dizzy, unsteady or anxious. Do not practise near traffic or on uneven ground. This practice is not a substitute for medical, physiotherapy or mental health care.",
+    "cautions_hi": "हमेशा आँखें खुली रखें और देखें कि कहाँ जा रहे हैं। चक्कर, लड़खड़ाहट या घबराहट हो तो रुककर किसी मज़बूत चीज़ को पकड़ लें। ट्रैफ़िक के पास या ऊबड़-खाबड़ ज़मीन पर अभ्यास न करें। यह अभ्यास डॉक्टरी, फ़िज़ियोथेरेपी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Choose your route",
+        "title_hi": "अपना रास्ता चुनें",
+        "instruction_en": "Find a clear, level path. Keep your eyes open and use your usual walking aid if you have one. You can also sit and notice your feet instead.",
+        "instruction_hi": "एक साफ़, समतल रास्ता ढूँढें। आँखें खुली रखें और अगर कोई चलने का सहारा इस्तेमाल करते हैं तो उसे लें। चाहें तो बैठकर अपने पैरों को महसूस कर सकते हैं।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Stand and feel the ground",
+        "title_hi": "खड़े होकर ज़मीन महसूस करें",
+        "instruction_en": "Before you start, stand still for a moment. Feel the weight in both feet and notice how the body keeps itself balanced.",
+        "instruction_hi": "शुरू करने से पहले एक पल स्थिर खड़े रहें। दोनों पैरों में वज़न महसूस करें और देखें कि शरीर अपना संतुलन कैसे बनाए रखता है।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Feel each step",
+        "title_hi": "हर कदम महसूस करें",
+        "instruction_en": "Begin walking at your normal pace. Notice how each foot meets the ground, heel then toes, or however it happens for you. Keep watching where you are going.",
+        "instruction_hi": "अपनी सामान्य रफ़्तार से चलना शुरू करें। देखें कि हर पैर ज़मीन से कैसे मिलता है, पहले एड़ी फिर उँगलियाँ, या जैसे भी आपके लिए होता है। देखते रहें कि कहाँ जा रहे हैं।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Lift, move, place",
+        "title_hi": "उठाना, बढ़ाना, रखना",
+        "instruction_en": "If it helps, notice three parts of each step: the foot lifting, moving forward and being placed down. When the mind wanders, return to the next step.",
+        "instruction_hi": "अगर मदद मिले, तो हर कदम के तीन हिस्से देखें: पैर का उठना, आगे बढ़ना और नीचे रखा जाना। जब मन भटके, तो अगले कदम पर लौट आएँ।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Turn with care",
+        "title_hi": "ध्यान से मुड़ें",
+        "instruction_en": "At the end of your path, slow down and turn around carefully, noticing the change in direction. Then walk back the same way.",
+        "instruction_hi": "रास्ते के अंत में धीमे हो जाएँ और सावधानी से मुड़ें, दिशा बदलने को महसूस करते हुए। फिर उसी तरह वापस चलें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Pause in a safe place",
+        "title_hi": "सुरक्षित जगह पर रुकें",
+        "instruction_en": "When it is safe to stop, stand still and notice the ground under both feet. Look around before carrying on with your day.",
+        "instruction_hi": "जब रुकना सुरक्षित हो, स्थिर खड़े हों और दोनों पैरों के नीचे की ज़मीन महसूस करें। दिन में आगे बढ़ने से पहले चारों ओर देखें।",
+        "seconds": 20
+      }
+    ],
+    "video": {
+      "id": "4RPShl45ixc",
+      "title": "Mindfulness meditation classic walking meditation (15 min)",
+      "author": "OpenUp",
+      "match": "exact"
+    }
+  },
+  "Kind wishes for yourself": {
+    "title_hi": "अपने लिए शुभकामनाएँ",
+    "description_en": "A short loving-kindness (metta) practice directed toward yourself. You choose a simple, believable wish, such as “May I have a peaceful moment”, and repeat it quietly from time to time. You do not have to feel anything in particular. Whatever comes up, warmth, awkwardness or nothing much, is allowed to be there.",
+    "description_hi": "अपने प्रति प्रेम-करुणा (मैत्री) का एक छोटा अभ्यास। आप एक सरल और सच्ची लगने वाली शुभकामना चुनते हैं, जैसे “मुझे एक शांत पल मिले”, और उसे बीच-बीच में चुपचाप दोहराते हैं। आपको कुछ खास महसूस करना ज़रूरी नहीं है। जो भी आए, गर्माहट, अटपटापन या कुछ खास नहीं, उसे रहने दें।",
+    "preparation_en": "Sit comfortably on a chair or cushion, or lie down. Some people like to rest a hand on the chest or belly, but this is optional. Find a private, quiet place where you can speak words silently without feeling self-conscious. Close your eyes or keep a soft gaze. It suits mornings or the end of a difficult day.",
+    "preparation_hi": "कुर्सी या गद्दी पर आराम से बैठें, या लेट जाएँ। कुछ लोग एक हाथ छाती या पेट पर रखना पसंद करते हैं, पर यह ज़रूरी नहीं है। कोई निजी, शांत जगह चुनें जहाँ आप बिना झिझक मन में शब्द दोहरा सकें। आँखें बंद करें या नज़र नरम रखें। यह सुबह या किसी कठिन दिन के अंत में अच्छा रहता है।",
+    "benefits_en": "Loving-kindness practice is a traditional way of cultivating a friendlier attitude. Many people find that offering themselves a kind phrase softens self-criticism a little and makes it easier to treat themselves the way they would treat a friend.",
+    "benefits_hi": "प्रेम-करुणा का अभ्यास दोस्ताना रवैया विकसित करने का एक पारंपरिक तरीका है। बहुत से लोग पाते हैं कि खुद को एक प्यार भरा वाक्य देने से आत्म-आलोचना थोड़ी नरम होती है और खुद से वैसा व्यवहार करना आसान हो जाता है जैसा वे किसी दोस्त से करते।",
+    "cautions_en": "Kindness toward yourself can sometimes stir up sadness or difficult feelings. That is common. If it feels too much, open your eyes, feel your feet and stop. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "खुद के प्रति दया कभी-कभी उदासी या मुश्किल भावनाएँ जगा सकती है। यह आम बात है। अगर बहुत भारी लगे, तो आँखें खोलें, पैरों को महसूस करें और रुक जाएँ। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Settle and arrive",
+        "title_hi": "शांत होकर बैठें",
+        "instruction_en": "Let your body settle and your breathing be natural. If you like, rest a hand on your chest or simply let your hands rest in your lap.",
+        "instruction_hi": "शरीर को टिक जाने दें और साँस को स्वाभाविक रहने दें। चाहें तो एक हाथ छाती पर रखें, या हाथों को बस गोद में आराम दें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Choose a phrase",
+        "title_hi": "एक वाक्य चुनें",
+        "instruction_en": "Try “May I have a peaceful moment” or choose a simple wish of your own, such as “May I be at ease”. Pick words that feel natural, not forced.",
+        "instruction_hi": "“मुझे एक शांत पल मिले” आज़माएँ, या अपनी कोई सरल शुभकामना चुनें, जैसे “मैं सहज रहूँ”। ऐसे शब्द चुनें जो स्वाभाविक लगें, ज़बरदस्ती नहीं।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Repeat your wish",
+        "title_hi": "अपनी शुभकामना दोहराएँ",
+        "instruction_en": "Repeat the phrase quietly in your mind, slowly, leaving space between repetitions. There is no need to rush.",
+        "instruction_hi": "वाक्य को मन में धीरे-धीरे दोहराएँ, हर बार के बीच थोड़ी जगह छोड़ते हुए। जल्दी करने की कोई ज़रूरत नहीं है।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Let feelings be present",
+        "title_hi": "भावनाओं को रहने दें",
+        "instruction_en": "Notice whatever you feel. Warmth, doubt or nothing at all are all fine. When the mind wanders, gently return to your wish.",
+        "instruction_hi": "जो भी महसूस हो, उसे देखें। गर्माहट, संदेह या कुछ भी नहीं, सब ठीक है। जब मन भटके, तो धीरे से अपनी शुभकामना पर लौट आएँ।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Rest the words",
+        "title_hi": "शब्दों को विश्राम दें",
+        "instruction_en": "Set the phrase aside. Notice what you can hear around you, then open your eyes when you are ready.",
+        "instruction_hi": "वाक्य को एक तरफ़ रख दें। आसपास क्या सुनाई देता है, उस पर ध्यान दें, फिर जब तैयार हों तब आँखें खोलें।",
+        "seconds": 30
+      }
+    ],
+    "video": {
+      "id": "3SutlEy_MT8",
+      "title": "Loving-Kindness  Meditation | Self-Compassion Practice Guided by Dr. Kristin Neff",
+      "author": "Dr. Kristin Neff",
+      "match": "exact"
+    }
+  },
+  "Kind wishes for someone you know": {
+    "title_hi": "किसी अपने के लिए शुभकामनाएँ",
+    "description_en": "A loving-kindness practice in which you bring to mind someone you feel comfortable thinking about, a friend, relative, neighbour or even a pet, and silently offer them a simple wish for a good day. The wish does not need to be grand. Ordinary hopes, like a moment of rest or a kind conversation, are enough.",
+    "description_hi": "प्रेम-करुणा का एक अभ्यास, जिसमें आप किसी ऐसे व्यक्ति को याद करते हैं जिसके बारे में सोचना सहज लगे, कोई दोस्त, रिश्तेदार, पड़ोसी या पालतू जानवर भी, और मन ही मन उसके अच्छे दिन की एक सरल कामना करते हैं। कामना बड़ी होना ज़रूरी नहीं है। साधारण उम्मीदें, जैसे थोड़ा आराम या कोई प्यारी बातचीत, काफ़ी हैं।",
+    "preparation_en": "Sit comfortably on a chair or cushion with your back supported and hands resting. Choose a quiet place where you can picture someone without distraction. Close your eyes, or keep them open and rest your gaze on the floor. Before you start, decide who you will think of; an easy, uncomplicated relationship works best. Any time of day is fine.",
+    "preparation_hi": "कुर्सी या गद्दी पर आराम से बैठें, पीठ को सहारा दें और हाथों को आराम दें। कोई शांत जगह चुनें जहाँ बिना ध्यान भटके किसी को याद कर सकें। आँखें बंद करें, या खुली रखकर नज़र फ़र्श पर टिकाएँ। शुरू करने से पहले तय कर लें कि किसे याद करेंगे; कोई सहज, बिना उलझन वाला रिश्ता सबसे अच्छा रहता है। दिन में कभी भी कर सकते हैं।",
+    "benefits_en": "Wishing others well is a traditional part of loving-kindness meditation. Many people say it helps them feel a little more connected to the people in their life and brings a warmer tone to how they think about others.",
+    "benefits_hi": "दूसरों के भले की कामना करना प्रेम-करुणा ध्यान का पारंपरिक हिस्सा है। बहुत से लोग कहते हैं कि इससे वे अपने जीवन के लोगों से थोड़ा ज़्यादा जुड़ा महसूस करते हैं और दूसरों के बारे में सोचने में थोड़ी ज़्यादा गर्माहट आती है।",
+    "cautions_en": "Thinking about others can bring up grief, worry or mixed feelings. If that happens, choose someone easier, picture a pet, or open your eyes and stop. This practice is not a substitute for medical, grief or mental health care.",
+    "cautions_hi": "दूसरों के बारे में सोचने से दुख, चिंता या मिली-जुली भावनाएँ उठ सकती हैं। ऐसा हो तो किसी आसान व्यक्ति को चुनें, किसी पालतू को याद करें, या आँखें खोलकर रुक जाएँ। यह अभ्यास डॉक्टरी, शोक-परामर्श या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Settle in",
+        "title_hi": "आराम से बैठें",
+        "instruction_en": "Let your body rest and your breathing find its own rhythm. Notice the support under you.",
+        "instruction_hi": "शरीर को आराम दें और साँस को अपनी लय में चलने दें। अपने नीचे के सहारे को महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Think of someone",
+        "title_hi": "किसी को याद करें",
+        "instruction_en": "Choose a person you feel comfortable thinking about. You can also picture a pet. Imagine their face or recall the sound of their voice.",
+        "instruction_hi": "किसी ऐसे व्यक्ति को चुनें जिसके बारे में सोचना सहज लगे। किसी पालतू जानवर को भी याद कर सकते हैं। उनका चेहरा सोचें या उनकी आवाज़ याद करें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Offer a small wish",
+        "title_hi": "एक छोटी कामना करें",
+        "instruction_en": "Silently wish them an ordinary good thing, such as “May you have a moment of rest today” or “May your day go gently”.",
+        "instruction_hi": "मन ही मन उनके लिए कोई साधारण अच्छी बात चाहें, जैसे “आज तुम्हें थोड़ा आराम मिले” या “तुम्हारा दिन आराम से बीते”।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Repeat when it feels natural",
+        "title_hi": "जब स्वाभाविक लगे, दोहराएँ",
+        "instruction_en": "Repeat the wish slowly, now and then. If your attention drifts, picture the person again and return to the words.",
+        "instruction_hi": "कामना को बीच-बीच में धीरे से दोहराएँ। अगर ध्यान भटके, तो उस व्यक्ति को फिर याद करें और शब्दों पर लौट आएँ।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Notice how it feels",
+        "title_hi": "देखें कैसा लगता है",
+        "instruction_en": "Notice any feeling that comes with the wish, in the chest, the face or anywhere else. Any response, or none, is fine.",
+        "instruction_hi": "कामना के साथ आने वाली किसी भी भावना पर ध्यान दें, छाती में, चेहरे पर या कहीं और। कोई भी प्रतिक्रिया हो या न हो, सब ठीक है।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Return to the room",
+        "title_hi": "कमरे में लौटें",
+        "instruction_en": "Let the image fade. Pay attention to one nearby sound, then open your eyes and look around.",
+        "instruction_hi": "छवि को धुँधला हो जाने दें। पास की किसी एक आवाज़ पर ध्यान दें, फिर आँखें खोलें और चारों ओर देखें।",
+        "seconds": 20
+      }
+    ],
+    "video": {
+      "id": "vTheSOnVf6U",
+      "title": "Day 8: Loving-Kindness for a Loved One | 5-Minute Guided Meditation",
+      "author": "Five Minute Meditations",
+      "match": "exact"
+    }
+  },
+  "Watching thoughts pass": {
+    "title_hi": "विचारों को गुज़रते देखना",
+    "description_en": "A practice for noticing thoughts without getting caught up in them. You rest attention on a simple anchor, such as your hands or the sounds in the room, and when a thought pulls you away you lightly note “thinking” and come back. The aim is not to stop thoughts, which is not really possible, but to notice them a little sooner.",
+    "description_hi": "विचारों में उलझे बिना उन्हें पहचानने का अभ्यास। आप ध्यान को किसी सरल सहारे पर टिकाते हैं, जैसे अपने हाथ या कमरे की आवाज़ें, और जब कोई विचार आपको दूर ले जाए तो हल्के से मन में ‘सोच रहा हूँ’ या ‘विचार’ कहकर लौट आते हैं। मकसद विचारों को रोकना नहीं है, जो सच में मुमकिन भी नहीं, बल्कि उन्हें थोड़ा जल्दी पहचानना है।",
+    "preparation_en": "Sit upright on a chair or cushion with your feet grounded and hands resting on your thighs or knees. Choose a quiet place where you can sit for about four minutes. Close your eyes, or keep them open with a soft gaze on the floor. It can help on days when the mind feels busy, perhaps in the morning or after work.",
+    "preparation_hi": "कुर्सी या गद्दी पर सीधे बैठें, पैर ज़मीन पर टिके रहें और हाथ जाँघों या घुटनों पर रखें। कोई शांत जगह चुनें जहाँ लगभग चार मिनट बैठ सकें। आँखें बंद करें, या खुली रखकर नज़र नरमी से फ़र्श पर टिकाएँ। यह उन दिनों में मददगार हो सकता है जब मन बहुत व्यस्त लगे, शायद सुबह या काम के बाद।",
+    "benefits_en": "Many people find that noting thoughts helps them see that a thought is just a thought, not necessarily a fact or an instruction. Over time this can make it a little easier to step back from worries and repetitive thinking.",
+    "benefits_hi": "बहुत से लोग पाते हैं कि विचारों को पहचानने से उन्हें दिखता है कि विचार सिर्फ़ विचार है, ज़रूरी नहीं कि वह सच्चाई या कोई आदेश हो। समय के साथ इससे चिंताओं और बार-बार आने वाले विचारों से थोड़ा पीछे हटना आसान हो सकता है।",
+    "cautions_en": "If thoughts become distressing or intrusive, or you feel panic or dizziness, open your eyes, name a few things you can see and stop for now. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "अगर विचार परेशान करने वाले या बार-बार घुसने वाले हो जाएँ, या घबराहट या चक्कर महसूस हो, तो आँखें खोलें, कुछ दिखाई देने वाली चीज़ों के नाम लें और अभी के लिए रुक जाएँ। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Pick an anchor",
+        "title_hi": "एक सहारा चुनें",
+        "instruction_en": "Choose the feeling of your hands resting or the sound of the room. This is the place you will come back to.",
+        "instruction_hi": "अपने टिके हुए हाथों की अनुभूति या कमरे की आवाज़ को चुनें। यही वह जगह है जहाँ आप बार-बार लौटेंगे।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rest with the anchor",
+        "title_hi": "सहारे के साथ ठहरें",
+        "instruction_en": "Spend a little time getting to know your anchor. Notice its details, the warmth of the hands or the different layers of sound.",
+        "instruction_hi": "कुछ देर अपने सहारे को जानने में बिताएँ। उसकी बारीकियों पर ध्यान दें, हाथों की गर्माहट या आवाज़ों की अलग-अलग परतें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Notice a thought",
+        "title_hi": "किसी विचार को पहचानें",
+        "instruction_en": "When a thought draws your attention away, silently say “thinking” if that helps. Use a light, friendly tone, as if noticing a passing cloud.",
+        "instruction_hi": "जब कोई विचार ध्यान को दूर ले जाए, तो मदद मिले तो मन में ‘विचार’ कहें। हल्के, दोस्ताना ढंग से, जैसे गुज़रते बादल को देख रहे हों।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Return to the anchor",
+        "title_hi": "सहारे पर लौटें",
+        "instruction_en": "After noting, return to your anchor. There is no need to finish the thought or push it away. Let it drift on by itself.",
+        "instruction_hi": "पहचानने के बाद अपने सहारे पर लौट आएँ। विचार को पूरा करने या दूर धकेलने की ज़रूरत नहीं है। उसे अपने आप बह जाने दें।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Notice the gaps",
+        "title_hi": "बीच की खाली जगह देखें",
+        "instruction_en": "You may notice brief moments between thoughts, or thoughts that come and go quickly. Notice this without trying to make it happen.",
+        "instruction_hi": "शायद आपको विचारों के बीच छोटे-छोटे खाली पल दिखें, या ऐसे विचार जो जल्दी आते-जाते हैं। इसे बिना ज़बरदस्ती किए बस देखें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back slowly",
+        "title_hi": "धीरे-धीरे लौटें",
+        "instruction_en": "Let the practice go. Notice the space around you, open your eyes and take your time moving on.",
+        "instruction_hi": "अभ्यास को छोड़ दें। अपने आसपास की जगह को महसूस करें, आँखें खोलें और आराम से आगे बढ़ें।",
+        "seconds": 40
+      }
+    ],
+    "video": {
+      "id": "cesbu-AbcuU",
+      "title": "Mental Noting Meditation (6 min)",
+      "author": "Student Wellness Dartmouth",
+      "match": "exact"
+    }
+  },
+  "A quiet pause before sleep": {
+    "title_hi": "नींद से पहले एक शांत ठहराव",
+    "description_en": "A slower evening practice for settling into your bedtime routine. Lying or sitting comfortably, you follow the places where your body touches the bed, pillow or chair, moving from one point of contact to another. There is no goal of falling asleep; if you drift off, that is fine, and if you do not, you have simply rested.",
+    "description_hi": "सोने की दिनचर्या में ढलने के लिए शाम का एक धीमा अभ्यास। आराम से लेटकर या बैठकर, आप उन जगहों पर ध्यान देते हैं जहाँ शरीर बिस्तर, तकिए या कुर्सी को छूता है, एक स्पर्श-बिंदु से दूसरे तक। सो जाना कोई लक्ष्य नहीं है; नींद आ जाए तो ठीक, न आए तो भी आपने आराम किया।",
+    "preparation_en": "Lie on your back or side in bed, or sit in a comfortable chair. Adjust pillows and blankets beforehand so you are warm and supported. Dim the lights and put your phone on silent or out of reach once the session starts. Close your eyes or let them rest half open. Practise in the last part of your evening, ideally after screens are off.",
+    "preparation_hi": "बिस्तर पर पीठ या करवट के बल लेटें, या आरामदायक कुर्सी पर बैठें। पहले ही तकिए और कंबल ठीक कर लें ताकि गर्माहट और सहारा रहे। रोशनी धीमी करें और सत्र शुरू होने के बाद फ़ोन को साइलेंट पर रखें या दूर रख दें। आँखें बंद करें या आधी खुली रहने दें। शाम के आख़िरी हिस्से में, हो सके तो स्क्रीन बंद करने के बाद, अभ्यास करें।",
+    "benefits_en": "A calm, regular routine before bed is something many people find helpful for winding down. Shifting attention from the day's thoughts to simple body contact can help some people feel more settled as they prepare for rest.",
+    "benefits_hi": "सोने से पहले की एक शांत, नियमित दिनचर्या बहुत से लोगों को धीरे-धीरे शांत होने में मददगार लगती है। दिन भर के विचारों से ध्यान हटाकर शरीर के साधारण स्पर्श पर लाने से कुछ लोग आराम की तैयारी करते समय ज़्यादा स्थिर महसूस करते हैं।",
+    "cautions_en": "If lying still with eyes closed brings up anxiety or unwanted memories, keep a soft light on, open your eyes or sit up. Ongoing sleep problems deserve a conversation with a doctor; this practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "अगर आँखें बंद करके स्थिर लेटने से बेचैनी या अनचाही यादें आएँ, तो हल्की रोशनी जलाए रखें, आँखें खोलें या उठकर बैठ जाएँ। लगातार नींद की समस्या हो तो डॉक्टर से बात करें; यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Find a comfortable position",
+        "title_hi": "आरामदायक स्थिति बनाएँ",
+        "instruction_en": "Sit or lie in a position you can rest in. Adjust any cushions or blankets now so you will not need to move much later.",
+        "instruction_hi": "ऐसी स्थिति में बैठें या लेटें जिसमें आराम कर सकें। तकिए या कंबल अभी ठीक कर लें ताकि बाद में ज़्यादा हिलना न पड़े।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Let the day settle",
+        "title_hi": "दिन को थमने दें",
+        "instruction_en": "Notice that the day's tasks are done for now. Let your breathing be slow or quick, whatever it is. There is nothing more to do right now.",
+        "instruction_hi": "ध्यान दें कि अभी के लिए दिन के काम पूरे हो गए हैं। साँस धीमी हो या तेज़, जैसी भी हो, उसे वैसे ही रहने दें। अभी और कुछ करने की ज़रूरत नहीं है।",
+        "seconds": 30
+      },
+      {
+        "title_en": "First point of contact",
+        "title_hi": "पहला स्पर्श-बिंदु",
+        "instruction_en": "Notice one place your body touches the surface, perhaps the back of the head on the pillow. Stay with it, noticing pressure, softness or warmth.",
+        "instruction_hi": "शरीर की वह एक जगह देखें जो सतह को छू रही है, शायद तकिए पर सिर का पिछला हिस्सा। उसी पर ठहरें, दबाव, कोमलता या गर्माहट को महसूस करते हुए।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Follow the points of contact",
+        "title_hi": "स्पर्श-बिंदुओं के साथ चलें",
+        "instruction_en": "After a while, move your attention to another place: the shoulders, the back, the hips, the heels. Take your time with each one.",
+        "instruction_hi": "कुछ देर बाद ध्यान को दूसरी जगह ले जाएँ: कंधे, पीठ, कूल्हे, एड़ियाँ। हर एक के साथ समय लें।",
+        "seconds": 60
+      },
+      {
+        "title_en": "Feel the whole body supported",
+        "title_hi": "पूरे शरीर का सहारा महसूस करें",
+        "instruction_en": "Sense all the points of contact together, the whole body being held by the bed or chair. Let it be heavy if it wants to.",
+        "instruction_hi": "सभी स्पर्श-बिंदुओं को एक साथ महसूस करें, पूरा शरीर बिस्तर या कुर्सी पर टिका हुआ। अगर शरीर भारी होना चाहे तो होने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Set the practice down",
+        "title_hi": "अभ्यास को विराम दें",
+        "instruction_en": "Allow your attention to rest wherever it lands. You can drift toward sleep or move on with your evening when you feel ready.",
+        "instruction_hi": "ध्यान को जहाँ भी टिके, वहीं रहने दें। आप नींद की ओर बढ़ सकते हैं, या जब तैयार हों तब अपनी शाम में आगे बढ़ें।",
+        "seconds": 30
+      }
+    ],
+    "video": {
+      "id": "kq2TuzbVR6U",
+      "title": "10 Minute Guided Body Scan Meditation to Relax and Sleep Deeply",
+      "author": "Headspace",
+      "match": "group"
+    }
+  },
+  "One small thing you appreciated": {
+    "title_hi": "एक छोटी-सी बात जो अच्छी लगी",
+    "description_en": "A short appreciation practice. You recall one ordinary moment from today that felt neutral or pleasant, such as a warm cup of tea, a comfortable seat or a friendly greeting, and spend a little time with its details. It is not about forcing gratitude or ignoring hard things, only about letting a small good moment be noticed.",
+    "description_hi": "सराहना का एक छोटा अभ्यास। आप आज का कोई साधारण पल याद करते हैं जो सामान्य या अच्छा लगा हो, जैसे गर्म चाय का कप, आरामदायक जगह या किसी का प्यार से अभिवादन, और कुछ देर उसकी बारीकियों के साथ रहते हैं। यह ज़बरदस्ती आभार जताने या मुश्किल बातों को नज़रअंदाज़ करने के बारे में नहीं है, बस एक छोटे अच्छे पल को देख पाने के बारे में है।",
+    "preparation_en": "Sit comfortably on a chair, sofa or bed with your back supported. A quiet corner of your home works well. Close your eyes or let your gaze rest on something calm, like a plant or the sky outside a window. Evening is a natural time to look back on the day, but you can also use it during a lunch break.",
+    "preparation_hi": "कुर्सी, सोफ़े या बिस्तर पर पीठ को सहारा देकर आराम से बैठें। घर का कोई शांत कोना अच्छा रहता है। आँखें बंद करें या नज़र किसी शांत चीज़ पर टिकाएँ, जैसे कोई पौधा या खिड़की के बाहर आसमान। दिन को याद करने के लिए शाम स्वाभाविक समय है, पर इसे दोपहर के खाने के ब्रेक में भी कर सकते हैं।",
+    "benefits_en": "Noticing small pleasant moments is a simple habit that many people enjoy. Some find that it gently balances a tendency to replay what went wrong and helps them remember that ordinary days also contain good moments.",
+    "benefits_hi": "छोटे अच्छे पलों को देखना एक सरल आदत है जो बहुत से लोगों को पसंद आती है। कुछ लोग पाते हैं कि इससे गलत हुई बातों को बार-बार दोहराने की आदत थोड़ी संतुलित होती है और याद रहता है कि साधारण दिनों में भी अच्छे पल होते हैं।",
+    "cautions_en": "On a hard day it may be difficult to find anything; that is okay, and a neutral moment is enough. If memories become upsetting, open your eyes and look around the room. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "किसी कठिन दिन कुछ भी ढूँढना मुश्किल हो सकता है; यह ठीक है, कोई सामान्य पल भी काफ़ी है। अगर यादें परेशान करने लगें, तो आँखें खोलें और कमरे में चारों ओर देखें। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Settle for a moment",
+        "title_hi": "एक पल के लिए ठहरें",
+        "instruction_en": "Let your body rest and notice the support beneath you. Let your breathing be natural.",
+        "instruction_hi": "शरीर को आराम दें और नीचे के सहारे को महसूस करें। साँस को स्वाभाविक रहने दें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Remember a small detail",
+        "title_hi": "कोई छोटी बात याद करें",
+        "instruction_en": "Think of a neutral or pleasant moment from today, such as a comfortable seat, a sip of water or a friendly greeting. Pick the first one that comes.",
+        "instruction_hi": "आज का कोई सामान्य या अच्छा पल याद करें, जैसे आरामदायक जगह, पानी का एक घूँट या किसी का प्यार से नमस्ते कहना। जो पहला याद आए, वही चुन लें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Notice what stood out",
+        "title_hi": "देखें क्या खास लगा",
+        "instruction_en": "Recall a sound, color or feeling from that moment if you wish. Where were you? What was around you? You can return to your surroundings at any time.",
+        "instruction_hi": "चाहें तो उस पल की कोई आवाज़, रंग या एहसास याद करें। आप कहाँ थे? आसपास क्या था? आप कभी भी अपने आसपास लौट सकते हैं।",
+        "seconds": 50
+      },
+      {
+        "title_en": "Notice how it feels now",
+        "title_hi": "अभी कैसा लगता है, देखें",
+        "instruction_en": "Notice how remembering this moment feels in your body right now. A small lift, a softening or nothing much are all fine.",
+        "instruction_hi": "देखें कि इस पल को याद करना अभी आपके शरीर में कैसा महसूस होता है। हल्का-सा उत्साह, थोड़ी नरमी या कुछ खास नहीं, सब ठीक है।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Let the memory rest",
+        "title_hi": "याद को विश्राम दें",
+        "instruction_en": "Let the memory fade. Notice the support beneath you and bring your attention back to the room.",
+        "instruction_hi": "याद को धुँधला हो जाने दें। नीचे के सहारे को महसूस करें और ध्यान को कमरे में वापस ले आएँ।",
+        "seconds": 35
+      }
+    ],
+    "video": {
+      "id": "zyUy9w953L0",
+      "title": "5 Minute Meditation for Gratitude (guided meditation)",
+      "author": "Great Meditation",
+      "match": "exact"
+    }
+  },
+  "Mindful hands": {
+    "title_hi": "हाथों पर सजग ध्यान",
+    "description_en": "A short practice that uses the sensations in one hand as a quiet point of attention. You notice contact, warmth, texture or tingling in the palm and fingers, and come back to one small detail whenever your mind moves away. Hands are easy to feel and always with you, so this can be done almost anywhere, even at a desk.",
+    "description_hi": "एक छोटा अभ्यास, जिसमें एक हाथ की संवेदनाओं को ध्यान का शांत केंद्र बनाया जाता है। आप हथेली और उँगलियों में स्पर्श, गर्माहट, बनावट या झनझनाहट को देखते हैं, और जब भी मन भटके, किसी एक छोटी बारीकी पर लौट आते हैं। हाथ आसानी से महसूस होते हैं और हमेशा साथ रहते हैं, इसलिए इसे लगभग कहीं भी, मेज़ पर बैठे-बैठे भी किया जा सकता है।",
+    "preparation_en": "Sit on a chair with your feet on the floor. Rest your hands on your knees, thighs or a table, palms up or down, whichever feels easier. Any reasonably quiet place works. Keep your eyes open and look at your hand, or close your eyes if you prefer. It fits well into short breaks during work or study.",
+    "preparation_hi": "कुर्सी पर बैठें और पैर ज़मीन पर रखें। हाथों को घुटनों, जाँघों या मेज़ पर रखें, हथेलियाँ ऊपर या नीचे, जो आसान लगे। कोई भी ठीक-ठाक शांत जगह चलेगी। आँखें खुली रखकर अपने हाथ को देखें, या चाहें तो आँखें बंद कर लें। यह काम या पढ़ाई के छोटे ब्रेक में अच्छी तरह फ़िट हो जाता है।",
+    "benefits_en": "Focusing on the hands is a simple, discreet way to practise attention. People who find breath focus uncomfortable often prefer it, and many say it helps them feel a bit more present in the middle of a busy day.",
+    "benefits_hi": "हाथों पर ध्यान देना ध्यान का अभ्यास करने का एक सरल और चुपचाप किया जाने वाला तरीका है। जिन्हें साँस पर ध्यान देना असहज लगता है, वे अक्सर इसे पसंद करते हैं, और बहुत से लोग कहते हैं कि इससे व्यस्त दिन के बीच वे थोड़ा ज़्यादा मौजूद महसूस करते हैं।",
+    "cautions_en": "If you have pain, numbness or injury in your hands, choose another anchor such as sounds. If you feel anxious or dizzy, open your eyes, look around and stop. This practice is not a substitute for medical or mental health care.",
+    "cautions_hi": "अगर हाथों में दर्द, सुन्नपन या चोट हो, तो कोई दूसरा सहारा चुनें, जैसे आवाज़ें। अगर घबराहट या चक्कर महसूस हो, तो आँखें खोलें, चारों ओर देखें और रुक जाएँ। यह अभ्यास डॉक्टरी या मानसिक स्वास्थ्य देखभाल का विकल्प नहीं है।",
+    "steps": [
+      {
+        "title_en": "Rest your hands",
+        "title_hi": "हाथों को आराम दें",
+        "instruction_en": "Let your hands rest on your knees or on a table. Let the fingers be loose and slightly curled.",
+        "instruction_hi": "हाथों को घुटनों या मेज़ पर टिकने दें। उँगलियों को ढीला और थोड़ा मुड़ा हुआ रहने दें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Notice one hand",
+        "title_hi": "एक हाथ पर ध्यान दें",
+        "instruction_en": "Choose one hand. Pay attention to where it touches the surface and to any warmth, coolness or texture you can feel.",
+        "instruction_hi": "एक हाथ चुनें। ध्यान दें कि वह सतह को कहाँ छूता है, और जो भी गर्माहट, ठंडक या बनावट महसूस हो।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Finger by finger",
+        "title_hi": "एक-एक उँगली",
+        "instruction_en": "Move attention slowly from the thumb to the little finger, noticing each one. Some may feel clear, others hardly at all.",
+        "instruction_hi": "ध्यान को धीरे-धीरे अँगूठे से छोटी उँगली तक ले जाएँ, हर एक को महसूस करते हुए। कुछ साफ़ महसूस होंगी, कुछ मुश्किल से।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come back to one detail",
+        "title_hi": "एक बारीकी पर लौटें",
+        "instruction_en": "When attention moves away, notice where it went and come back to one detail, like the pulse in the palm or the contact under a fingertip.",
+        "instruction_hi": "जब ध्यान भटके, तो देखें कि वह कहाँ गया और किसी एक बारीकी पर लौट आएँ, जैसे हथेली में धड़कन या उँगली के सिरे के नीचे का स्पर्श।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Widen your attention",
+        "title_hi": "ध्यान को फैलाएँ",
+        "instruction_en": "Notice both hands together, then one sound around you. Gently move your fingers before returning to your day.",
+        "instruction_hi": "दोनों हाथों को एक साथ महसूस करें, फिर आसपास की कोई एक आवाज़ सुनें। दिन में लौटने से पहले धीरे से उँगलियाँ हिलाएँ।",
+        "seconds": 20
+      }
+    ],
+    "video": {
+      "id": "ZwP4DVfadnE",
+      "title": "Mindful Meditation: Focus on Physical Sensations in Hand (5 Min)",
+      "author": "Venus Rising",
+      "match": "exact"
+    }
+  }
+}

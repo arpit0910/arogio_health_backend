@@ -46,6 +46,7 @@ const schema = __importStar(require("../schema"));
 const meditation_sessions_1 = require("./meditation-sessions");
 const wellness_videos_1 = require("./wellness-videos");
 const yoga_postures_1 = require("./yoga-postures");
+const seed_details_1 = require("./seed-details");
 const { meditationLibraryItems: items, wellnessPublicationVersions: versions } = schema;
 const yogaPreparation = {
     chair: 'Use a firm, stable chair on a level surface. Keep the movement small and stop if you feel pain or lose your balance.',
@@ -65,63 +66,6 @@ const yogaPreparationHi = {
     balance: 'किसी योग्य योग प्रशिक्षक से अपने संतुलन का आकलन कराएं और अपने लिए उपयुक्त विकल्प चुनें।',
     instructor: 'अभ्यास से पहले योग्य योग प्रशिक्षक से इस आसन की जानकारी लें और अपने अनुभव के अनुसार सरल विकल्प पूछें।',
 };
-const yogaImpact = {
-    chair: {
-        en: 'Gently mobilizes the spine, shoulders, and hips while keeping joints supported with minimal balance strain.',
-        hi: 'जोड़ों को सहारा देते हुए रीढ़, कंधों और कूल्हों में हल्का लचीलापन लाता है और संतुलन का दबाव कम रखता है।',
-    },
-    standing: {
-        en: 'Builds leg strength, upright posture, ankle stability, and mindful body alignment.',
-        hi: 'पैरों की ताकत, सीधी मुद्रा, टखनों की स्थिरता और शरीर के संतुलित संरेखण को बेहतर बनाता है।',
-    },
-    seated: {
-        en: 'Releases tension in the hips, lower back, and hamstrings while encouraging calm, steady breathing.',
-        hi: 'कूल्हों, कमर के निचले हिस्से और हैमस्ट्रिंग के तनाव को कम करता है तथा शांत और स्थिर श्वास में मदद करता है।',
-    },
-    kneeling: {
-        en: 'Improves spinal mobility, gentle core engagement, and shoulder flexibility.',
-        hi: 'रीढ़ की गतिशीलता, कोर की हल्की मजबूती और कंधों के लचीलेपन में सुधार करता है।',
-    },
-    floor: {
-        en: 'Supports deep relaxation, gentle back release, and nervous system recovery.',
-        hi: 'गहरे विश्राम, पीठ के हल्के खिंचाव और तंत्रिका तंत्र को शांत करने में सहायक है।',
-    },
-    balance: {
-        en: 'Enhances neuromuscular coordination, focus, and lower-body stability when practiced safely.',
-        hi: 'सुरक्षित अभ्यास करने पर शारीरिक समन्वय, एकाग्रता और निचले शरीर की स्थिरता को बढ़ाता है।',
-    },
-    instructor: {
-        en: 'Targets deeper strength, flexibility, and breath control under qualified supervision.',
-        hi: 'योग्य मार्गदर्शन में गहरी शक्ति, लचीलेपन और श्वास नियंत्रण को विकसित करता है।',
-    },
-};
-const postureVideoMap = {
-    'chair mountain': 'https://www.youtube.com/watch?v=-Ts01MC2mIo',
-    'mountain pose': 'https://www.youtube.com/watch?v=NYhH8Gr35cI',
-    'tree pose': 'https://www.youtube.com/watch?v=yVE4XXFFO70',
-    'cat': 'https://www.youtube.com/watch?v=y39PrKY_4JM',
-    'cow': 'https://www.youtube.com/watch?v=y39PrKY_4JM',
-    "extended child's pose": 'https://www.youtube.com/watch?v=eqVMAPM00DM',
-    'triangle pose': 'https://www.youtube.com/watch?v=upFYlxZHif0',
-    'downward-facing dog': 'https://www.youtube.com/watch?v=j97SSGsnCAQ',
-    'warrior i': 'https://www.youtube.com/watch?v=5rT--p_cLOc',
-    'warrior ii': 'https://www.youtube.com/watch?v=4Ejz7IgODlU',
-    'cobra pose': 'https://www.youtube.com/watch?v=n6jrC6WeF84',
-    'bridge pose': 'https://www.youtube.com/watch?v=NnbvPeAIhmA',
-    'reclined twist': 'https://www.youtube.com/watch?v=mKC3IeldPOc',
-};
-function findPostureVideo(name) {
-    const key = name.toLowerCase();
-    for (const [pattern, url] of Object.entries(postureVideoMap)) {
-        if (key.includes(pattern))
-            return url;
-    }
-    return '';
-}
-function findPostureVideoId(name) {
-    const url = findPostureVideo(name);
-    return url ? (0, meditation_library_input_1.youtubeVideoId)(url) : null;
-}
 function seedId(section, key) {
     const bytes = (0, node_crypto_1.createHash)('sha256')
         .update(`arogio:wellness-starter:${section}:${key}`)
@@ -135,7 +79,9 @@ function prepareRecord(section, title, data) {
     const practice = meditation_library_input_1.meditationInput.parse(data);
     const videoId = practice.youtubeUrl ? (0, meditation_library_input_1.youtubeVideoId)(practice.youtubeUrl) : null;
     return {
-        id: practice.kind === 'video' && videoId ? seedId('video', videoId) : seedId(section, title.toLowerCase()),
+        id: practice.kind === 'video' && videoId
+            ? seedId('video', videoId)
+            : seedId(section, title.toLowerCase()),
         kind: practice.kind,
         section,
         title_en: practice.title_en,
@@ -160,130 +106,76 @@ function prepareRecord(section, title, data) {
             : practice.steps.reduce((total, step) => total + step.seconds, 0) * practice.repeat,
     };
 }
+function phaseOf(index, total) {
+    return index === 0 ? 'warmup' : index === total - 1 ? 'cooldown' : 'main';
+}
+function requireDetail(details, key, file) {
+    const detail = details[key];
+    if (!detail)
+        throw new Error(`Missing "${key}" in src/database/seeders/${file}.`);
+    return detail;
+}
+const yogaDetailFiles = {
+    chair: 'wellness/yoga-chair-standing.json',
+    standing: 'wellness/yoga-chair-standing.json',
+    seated: 'wellness/yoga-seated-kneeling.json',
+    kneeling: 'wellness/yoga-seated-kneeling.json',
+    floor: 'wellness/yoga-floor-balance.json',
+    balance: 'wellness/yoga-floor-balance.json',
+    instructor: 'wellness/yoga-instructor.json',
+};
 function prepareWellnessSeed() {
-    const meditation = meditation_sessions_1.meditationSessions.map(({ title, description, steps }, index) => prepareRecord('meditation', title, {
-        kind: 'practice',
-        section: 'meditation',
-        title_en: title,
-        title_hi: title,
-        description_en: description,
-        description_hi: 'शांत होकर अपनी श्वास और वर्तमान क्षण पर ध्यान केंद्रित करने का निर्देशित अभ्यास।',
-        preparation_en: 'Find a comfortable place to pause. You can keep your eyes open and stop whenever you like.',
-        preparation_hi: 'रुकने के लिए एक आरामदायक स्थान चुनें। आप आंखें खुली रख सकते हैं और जब चाहें रुक सकते हैं।',
-        impact_en: 'Calms racing thoughts, lowers mental fatigue, and supports steady, relaxed breathing.',
-        impact_hi: 'तेज विचारों को शांत करता है, मानसिक थकान कम करता है और सहज श्वास में मदद करता है।',
-        difficulty: 'gentle',
-        imageUrl: 'posture:meditation',
-        steps: steps.map(([title_en, instruction_en, seconds]) => ({
-            title_en,
-            title_hi: title_en,
-            instruction_en,
-            instruction_hi: instruction_en,
-            seconds,
-        })),
-        sortOrder: 1000 + index,
-    }));
+    const sessionDetails = (0, seed_details_1.loadDetails)('wellness/meditation.json');
+    const meditation = meditation_sessions_1.meditationSessions.map(({ title }, index) => {
+        const detail = requireDetail(sessionDetails, title, 'wellness/meditation.json');
+        return prepareRecord('meditation', title, {
+            kind: 'practice',
+            section: 'meditation',
+            title_en: title,
+            title_hi: detail.title_hi,
+            description_en: detail.description_en,
+            description_hi: detail.description_hi,
+            preparation_en: `${detail.preparation_en}\n\nTake care: ${detail.cautions_en}`,
+            preparation_hi: `${detail.preparation_hi}\n\nसावधानी: ${detail.cautions_hi}`,
+            impact_en: detail.benefits_en,
+            impact_hi: detail.benefits_hi,
+            difficulty: 'gentle',
+            imageUrl: 'posture:meditation',
+            youtubeUrl: detail.video ? `https://www.youtube.com/watch?v=${detail.video.id}` : '',
+            steps: detail.steps.map((step, i) => ({ ...step, phase: phaseOf(i, detail.steps.length) })),
+            sortOrder: 1000 + index,
+        });
+    });
+    const yogaDetails = new Map();
     let sortOrder = 2000;
-    const yoga = Object.keys(yoga_postures_1.yogaPostureGroups).flatMap((group) => yoga_postures_1.yogaPostureGroups[group].map(([name, sanskrit, cue, paired]) => {
+    const yoga = Object.keys(yoga_postures_1.yogaPostureGroups).flatMap((group) => yoga_postures_1.yogaPostureGroups[group].map(([name, sanskrit]) => {
+        const file = yogaDetailFiles[group];
+        if (!yogaDetails.has(file))
+            yogaDetails.set(file, (0, seed_details_1.loadDetails)(file));
+        const detail = requireDetail(yogaDetails.get(file), name, file);
         const instructorLed = group === 'instructor' || group === 'balance';
-        const description = [
-            sanskrit && `${sanskrit}.`,
-            instructorLed ? 'Instructor-guided posture preview.' : '',
-            cue,
-        ]
-            .filter(Boolean)
-            .join(' ');
-        const descriptionHi = [
-            sanskrit ? `${sanskrit}।` : '',
-            instructorLed ? 'प्रशिक्षक-निर्देशित आसन पूर्वावलोकन।' : '',
-            `अभ्यास निर्देश: ${cue}`,
-        ]
-            .filter(Boolean)
-            .join(' ');
-        const postureVideoId = findPostureVideoId(name);
+        const imageUrl = `posture:${group}`;
         return prepareRecord('yoga', name, {
             kind: 'practice',
             section: 'yoga',
             title_en: name,
-            title_hi: sanskrit ? `${name} (${sanskrit})` : name,
+            title_hi: detail.title_hi,
             sanskritName: sanskrit,
             difficulty: instructorLed ? 'intermediate' : group === 'chair' ? 'gentle' : 'beginner',
-            imageUrl: `posture:${group}`,
-            description_en: description,
-            description_hi: descriptionHi,
-            preparation_en: yogaPreparation[group],
-            preparation_hi: yogaPreparationHi[group],
-            impact_en: yogaImpact[group].en,
-            impact_hi: yogaImpact[group].hi,
-            steps: instructorLed
-                ? [
-                    {
-                        title_en: 'Review the posture',
-                        title_hi: 'आसन की समीक्षा करें',
-                        instruction_en: description,
-                        instruction_hi: descriptionHi,
-                        seconds: 15,
-                        sanskritName: sanskrit,
-                        imageUrl: `posture:${group}`,
-                        impact_en: yogaImpact[group].en,
-                        impact_hi: yogaImpact[group].hi,
-                        videoId: postureVideoId,
-                        phase: 'main',
-                    },
-                    {
-                        title_en: 'Plan with your instructor',
-                        title_hi: 'प्रशिक्षक के साथ योजना बनाएं',
-                        instruction_en: 'Ask about the setup, an appropriate modification, and how to come out of the posture. Use this preview as a reference.',
-                        instruction_hi: 'सही शुरुआत, सरल विकल्प और आसन से बाहर आने के तरीके के बारे में प्रशिक्षक से पूछें।',
-                        seconds: 15,
-                        phase: 'cooldown',
-                    },
-                ]
-                : [
-                    {
-                        title_en: 'Get ready',
-                        title_hi: 'तैयार हो जाएं',
-                        instruction_en: yogaPreparation[group],
-                        instruction_hi: yogaPreparationHi[group],
-                        seconds: 15,
-                        phase: 'warmup',
-                    },
-                    {
-                        title_en: paired ? 'Try the first side' : 'Try the posture',
-                        title_hi: paired ? 'पहली तरफ से अभ्यास करें' : 'आसन का अभ्यास करें',
-                        instruction_en: cue,
-                        instruction_hi: `${cue} (आरामदायक श्वास के साथ स्थिर रहें।)`,
-                        seconds: 15,
-                        sanskritName: sanskrit,
-                        imageUrl: `posture:${group}`,
-                        impact_en: yogaImpact[group].en,
-                        impact_hi: yogaImpact[group].hi,
-                        videoId: postureVideoId,
-                        phase: 'main',
-                    },
-                    ...(paired
-                        ? [
-                            {
-                                title_en: 'Try the other side',
-                                title_hi: 'दूसरी तरफ से अभ्यास करें',
-                                instruction_en: `Return to your starting position first. Repeat on the other side. ${cue}`,
-                                instruction_hi: `पहले प्रारंभिक स्थिति में लौटें और दूसरी तरफ दोहराएं। ${cue}`,
-                                seconds: 15,
-                                sanskritName: sanskrit,
-                                imageUrl: `posture:${group}`,
-                                phase: 'main',
-                            },
-                        ]
-                        : []),
-                    {
-                        title_en: 'Return to rest',
-                        title_hi: 'विश्राम की स्थिति में लौटें',
-                        instruction_en: 'Move out of the posture slowly and take a comfortable pause.',
-                        instruction_hi: 'धीरे-धीरे आसन से बाहर आएं और आराम से विश्राम करें।',
-                        seconds: 10,
-                        phase: 'cooldown',
-                    },
-                ],
+            imageUrl,
+            youtubeUrl: `https://www.youtube.com/watch?v=${detail.video.id}`,
+            description_en: detail.overview_en,
+            description_hi: detail.overview_hi,
+            preparation_en: `${yogaPreparation[group]}\n\nTake care: ${detail.cautions_en}\n\nEasier options: ${detail.modifications_en}`,
+            preparation_hi: `${yogaPreparationHi[group]}\n\nसावधानी: ${detail.cautions_hi}\n\nसरल विकल्प: ${detail.modifications_hi}`,
+            impact_en: detail.benefits_en,
+            impact_hi: detail.benefits_hi,
+            steps: detail.steps.map((step, i) => {
+                const phase = phaseOf(i, detail.steps.length);
+                return phase === 'main'
+                    ? { ...step, phase, sanskritName: sanskrit, imageUrl, videoId: detail.video.id }
+                    : { ...step, phase };
+            }),
             sortOrder: sortOrder++,
         });
     }));
@@ -499,26 +391,63 @@ async function seedWellness(db, options = {}) {
         const inserts = catalog.filter(({ id, kind, section, title_en, videoId }) => !knownIds.has(id) &&
             !knownTitles.has(titleKey(kind, section, title_en)) &&
             (kind !== 'video' || !videoId || !knownVideos.has(videoId)));
-        if (!inserts.length)
-            return { inserted: 0, skipped: catalog.length };
         const updatedAt = new Date();
-        const inserted = await tx
-            .insert(items)
-            .values(inserts.map((item) => ({
-            ...item,
-            published: options.publish ? true : item.published,
-            publishedVersion: options.publish ? 1 : 0,
-            updatedAt,
-        })))
-            .onConflictDoNothing({ target: items.id })
-            .returning({ id: items.id });
-        return { inserted: inserted.length, skipped: catalog.length - inserted.length };
+        const recordVersion = (row) => {
+            return tx.insert(versions).values({
+                itemId: row.id,
+                version: row.publishedVersion,
+                manifest: { ...row, createdBy: undefined },
+                publishedAt: row.updatedAt,
+            });
+        };
+        const inserted = inserts.length
+            ? await tx
+                .insert(items)
+                .values(inserts.map((item) => ({
+                ...item,
+                published: options.publish ? true : item.published,
+                publishedVersion: options.publish ? 1 : 0,
+                updatedAt,
+            })))
+                .onConflictDoNothing({ target: items.id })
+                .returning()
+            : [];
+        for (const row of inserted)
+            if (row.published)
+                await recordVersion(row);
+        let refreshed = 0;
+        if (options.refresh) {
+            const owned = new Set(existing.map(({ id }) => id));
+            for (const { id, ...content } of catalog) {
+                if (!owned.has(id))
+                    continue;
+                const [row] = await tx
+                    .update(items)
+                    .set({
+                    ...content,
+                    published: undefined,
+                    publishedVersion: (0, drizzle_orm_1.sql) `case when ${items.published} then ${items.publishedVersion} + 1 else ${items.publishedVersion} end`,
+                    updatedAt,
+                })
+                    .where((0, drizzle_orm_1.eq)(items.id, id))
+                    .returning();
+                if (row?.published)
+                    await recordVersion(row);
+                refreshed++;
+            }
+        }
+        return {
+            inserted: inserted.length,
+            refreshed,
+            skipped: catalog.length - inserted.length - refreshed,
+        };
     });
 }
 async function main() {
     const options = new Set(process.argv.slice(2));
     const includeSessions = options.has('--sessions');
     const publish = options.has('--publish');
+    const refresh = options.has('--refresh');
     const mode = options.has('--local') ? '--local' : options.has('--apply') ? '--apply' : null;
     if (!mode) {
         const catalog = prepareWellnessSeed();
@@ -526,13 +455,13 @@ async function main() {
         const yoga = catalog.filter(({ kind, section }) => kind === 'practice' && section === 'yoga').length;
         const meditation = catalog.filter(({ kind, section }) => kind === 'practice' && section === 'meditation').length;
         const videos = catalog.length - yoga - meditation;
-        console.log(`Validated ${yoga} yoga postures, ${meditation} meditation sessions, ${videos} videos, and ${sessions.length} structured sessions. Use --apply or --local (with optional --sessions --publish).`);
+        console.log(`Validated ${yoga} yoga postures, ${meditation} meditation sessions, ${videos} videos, and ${sessions.length} structured sessions. Use --apply or --local (with optional --sessions --publish --refresh).`);
         return;
     }
-    const { inserted, skipped } = mode === '--local'
-        ? await seedEmbeddedDatabase({ includeSessions, publish })
-        : await seedPostgres({ includeSessions, publish });
-    console.log(`Inserted ${inserted} wellness ${publish ? 'published items' : 'drafts'}. Skipped ${skipped} existing entries.`);
+    const { inserted, refreshed, skipped } = mode === '--local'
+        ? await seedEmbeddedDatabase({ includeSessions, publish, refresh })
+        : await seedPostgres({ includeSessions, publish, refresh });
+    console.log(`Inserted ${inserted} wellness ${publish ? 'published items' : 'drafts'}. Refreshed ${refreshed}. Skipped ${skipped} existing entries.`);
 }
 async function seedPostgres(options = {}) {
     if (!process.env.DATABASE_URL)

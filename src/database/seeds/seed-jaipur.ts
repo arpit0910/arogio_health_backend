@@ -1,11 +1,13 @@
 import { createHash } from 'node:crypto';
-import { resolve } from 'node:path';
+import { existsSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import type { PgDatabase, PgQueryResultHKT } from 'drizzle-orm/pg-core';
 import { drizzle } from 'drizzle-orm/node-postgres';
 import { Pool } from 'pg';
 import sharp from 'sharp';
 import * as schema from '../schema';
 import { seedWellness } from './seed-wellness';
+import { seedersDir, loadDetails, type DoctorDetail, type FacilityDetail } from './seed-details';
 
 const {
   bloodBankDirectoryEntries,
@@ -18,11 +20,6 @@ const {
   medicalDepartments,
   medicalDiseases,
 } = schema;
-
-function initialsFor(name: string): string {
-  const words = name.replace(/^Dr\.?\s+/i, '').split(/\s+/).filter(Boolean);
-  return words.slice(0, 2).map((w) => w[0]!.toUpperCase()).join('') || 'AR';
-}
 
 const departmentSvgPaths: Record<string, { bg: string; fg: string; path: string }> = {
   stethoscope: {
@@ -99,27 +96,85 @@ async function renderDepartmentIconImage(iconKey: string, name: string): Promise
   return sharp(Buffer.from(svg)).jpeg({ quality: 88 }).toBuffer();
 }
 
+const cardStyles = {
+  hospital: {
+    from: '#E6F6F0',
+    to: '#B9E6D6',
+    fg: '#087D65',
+    badge: 'HOSPITAL',
+    icon: '<rect x="-38" y="-110" width="76" height="220" rx="14"/><rect x="-110" y="-38" width="220" height="76" rx="14"/>',
+  },
+  blood_bank: {
+    from: '#FDECEA',
+    to: '#F6C4C0',
+    fg: '#B42318',
+    badge: 'BLOOD BANK',
+    icon: '<path d="M0 -120 C40 -60 90 -10 90 40 a90 90 0 0 1 -180 0 C-90 -10 -40 -60 0 -120 z"/>',
+  },
+  doctor: {
+    from: '#E3F7FA',
+    to: '#B5E5EC',
+    fg: '#006973',
+    badge: 'SPECIALIST',
+    icon: '<circle cx="0" cy="-55" r="55"/><path d="M-105 115 a105 95 0 0 1 210 0 z"/>',
+  },
+} as const;
+
+function escapeSvg(text: string) {
+  return text.replace(/[<>&'"]/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+// Splits a name into at most two lines of roughly `width` characters.
+function wrapLines(text: string, width: number): string[] {
+  const lines: string[] = [];
+  for (const word of text.split(/\s+/)) {
+    const last = lines.at(-1);
+    if (last !== undefined && (last + ' ' + word).length <= width)
+      lines[lines.length - 1] = `${last} ${word}`;
+    else lines.push(word);
+  }
+  return lines.length > 2
+    ? [
+        lines[0]!,
+        `${lines
+          .slice(1)
+          .join(' ')
+          .slice(0, width - 1)}…`,
+      ]
+    : lines;
+}
+
+// Fallback artwork when no freely licensed photo exists (800x600, matching photo crops).
 async function renderCardImage(
   kind: 'hospital' | 'doctor' | 'blood_bank',
   name: string,
   tag: string,
 ): Promise<Buffer> {
-  const bg = kind === 'blood_bank' ? '#FCE4E2' : kind === 'doctor' ? '#D0F7FB' : '#DCF3EC';
-  const fg = kind === 'blood_bank' ? '#9B2226' : kind === 'doctor' ? '#006973' : '#087D65';
-  const badge = kind === 'blood_bank' ? 'BLOOD BANK' : kind === 'doctor' ? 'SPECIALIST' : 'HOSPITAL';
-  const initials = initialsFor(name);
-  const safeTag = tag.replace(/[<>&'"]/g, '').slice(0, 26);
-  const svg = `<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
-    <rect width="400" height="400" fill="${bg}"/>
-    <circle cx="340" cy="60" r="90" fill="${fg}" fill-opacity="0.10"/>
-    <circle cx="60" cy="350" r="100" fill="${fg}" fill-opacity="0.08"/>
-    <rect x="130" y="96" width="140" height="140" rx="36" fill="#FFFFFF"/>
-    <text x="200" y="182" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="${fg}" text-anchor="middle">${initials}</text>
-    <rect x="115" y="262" width="170" height="32" rx="16" fill="${fg}"/>
-    <text x="200" y="283" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">${badge}</text>
-    <text x="200" y="332" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0A1F1B" text-anchor="middle">${safeTag}</text>
+  const style = cardStyles[kind];
+  const lines = wrapLines(name, 26)
+    .map((line, i) => `<tspan x="400" dy="${i ? 50 : 0}">${escapeSvg(line)}</tspan>`)
+    .join('');
+  const svg = `<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${style.from}"/><stop offset="1" stop-color="${style.to}"/></linearGradient></defs>
+    <rect width="800" height="600" fill="url(#g)"/>
+    <circle cx="700" cy="80" r="180" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="90" cy="560" r="160" fill="#FFFFFF" fill-opacity="0.2"/>
+    <circle cx="400" cy="200" r="130" fill="#FFFFFF"/>
+    <g transform="translate(400 200) scale(0.62)" fill="${style.fg}">${style.icon}</g>
+    <rect x="300" y="350" width="200" height="40" rx="20" fill="${style.fg}"/>
+    <text x="400" y="377" font-family="Arial, sans-serif" font-size="18" font-weight="bold" letter-spacing="2" fill="#FFFFFF" text-anchor="middle">${style.badge}</text>
+    <text y="450" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#0A1F1B" text-anchor="middle">${lines}</text>
+    <text x="400" y="565" font-family="Arial, sans-serif" font-size="24" fill="${style.fg}" text-anchor="middle">${escapeSvg(tag.slice(0, 40))}</text>
   </svg>`;
   return sharp(Buffer.from(svg)).jpeg({ quality: 86 }).toBuffer();
+}
+
+// Prefers the downloaded Wikimedia Commons photo (see seeders/jaipur/images/CREDITS.json).
+async function recordImage(recordKey: string, fallback: () => Promise<Buffer>) {
+  const photo = join(seedersDir, 'jaipur', 'images', `${recordKey}.jpg`);
+  return existsSync(photo)
+    ? sharp(photo).rotate().resize(800, 600, { fit: 'cover' }).jpeg({ quality: 82 }).toBuffer()
+    : fallback();
 }
 
 function seedUuid(key: string): string {
@@ -134,8 +189,10 @@ export const jaipurDepartments = [
     record_key: 'dept-general-medicine',
     name_en: 'General Medicine',
     name_hi: 'सामान्य चिकित्सा',
-    description_en: 'Primary care for fever, infections, diabetes, hypertension, and routine adult health.',
-    description_hi: 'बुखार, संक्रमण, मधुमेह, उच्च रक्तचाप और सामान्य वयस्क स्वास्थ्य के लिए प्राथमिक देखभाल।',
+    description_en:
+      'Primary care for fever, infections, diabetes, hypertension, and routine adult health.',
+    description_hi:
+      'बुखार, संक्रमण, मधुमेह, उच्च रक्तचाप और सामान्य वयस्क स्वास्थ्य के लिए प्राथमिक देखभाल।',
     icon: 'stethoscope',
     sort_order: 1,
   },
@@ -246,8 +303,10 @@ export const jaipurDiseases = [
     department_key: 'dept-cardiology',
     name_en: 'Hypertension (High Blood Pressure)',
     name_hi: 'उच्च रक्तचाप (हाई बीपी)',
-    description_en: 'Persistent elevated blood pressure in the arteries that increases heart and stroke risk.',
-    description_hi: 'धमनियों में लगातार बढ़ा हुआ रक्तचाप जो हृदय रोग और स्ट्रोक का जोखिम बढ़ाता है।',
+    description_en:
+      'Persistent elevated blood pressure in the arteries that increases heart and stroke risk.',
+    description_hi:
+      'धमनियों में लगातार बढ़ा हुआ रक्तचाप जो हृदय रोग और स्ट्रोक का जोखिम बढ़ाता है।',
     symptoms_en: 'Often silent; may cause headache, dizziness, or shortness of breath when severe.',
     symptoms_hi: 'अक्सर लक्षणहीन; गंभीर स्थिति में सिरदर्द, चक्कर आना या सांस फूलना हो सकता है।',
     precautions_en: 'Limit salt, walk daily, take prescribed medicines regularly, and monitor BP.',
@@ -260,7 +319,8 @@ export const jaipurDiseases = [
     name_en: 'Type 2 Diabetes',
     name_hi: 'टाइप 2 मधुमेह (डायबिटीज)',
     description_en: 'Chronic condition affecting how the body regulates blood sugar (glucose).',
-    description_hi: 'एक दीर्घकालिक स्थिति जो शरीर में रक्त शर्करा (ग्लूकोज) के स्तर को प्रभावित करती है।',
+    description_hi:
+      'एक दीर्घकालिक स्थिति जो शरीर में रक्त शर्करा (ग्लूकोज) के स्तर को प्रभावित करती है।',
     symptoms_en: 'Increased thirst, frequent urination, fatigue, and slow-healing wounds.',
     symptoms_hi: 'अधिक प्यास लगना, बार-बार पेशाब आना, थकान और घाव देर से भरना।',
     precautions_en: 'Balanced low-sugar meals, regular exercise, foot care, and HbA1c monitoring.',
@@ -276,8 +336,10 @@ export const jaipurDiseases = [
     description_hi: 'मच्छर जनित वायरल बुखार जो राजस्थान में मानसून के दौरान और बाद में आम है।',
     symptoms_en: 'High fever, severe headache, pain behind eyes, joint/muscle aches, and rash.',
     symptoms_hi: 'तेज बुखार, गंभीर सिरदर्द, आंखों के पीछे दर्द, जोड़ों में दर्द और चकत्ते।',
-    precautions_en: 'Prevent standing water, use mosquito nets, stay hydrated, and avoid self-medicating with NSAIDs.',
-    precautions_hi: 'पानी जमा न होने दें, मच्छरदानी का उपयोग करें, तरल पदार्थ पिएं और डॉक्टर से मिलें।',
+    precautions_en:
+      'Prevent standing water, use mosquito nets, stay hydrated, and avoid self-medicating with NSAIDs.',
+    precautions_hi:
+      'पानी जमा न होने दें, मच्छरदानी का उपयोग करें, तरल पदार्थ पिएं और डॉक्टर से मिलें।',
     icon: 'thermometer',
   },
   {
@@ -285,11 +347,14 @@ export const jaipurDiseases = [
     department_key: 'dept-pulmonology',
     name_en: 'Bronchial Asthma',
     name_hi: 'दमा (अस्थमा)',
-    description_en: 'Chronic airway inflammation causing wheezing, chest tightness, and breathlessness.',
-    description_hi: 'श्वसन मार्ग की सूजन जिससे घरघराहट, सीने में जकड़न और सांस लेने में कठिनाई होती है।',
+    description_en:
+      'Chronic airway inflammation causing wheezing, chest tightness, and breathlessness.',
+    description_hi:
+      'श्वसन मार्ग की सूजन जिससे घरघराहट, सीने में जकड़न और सांस लेने में कठिनाई होती है।',
     symptoms_en: 'Shortness of breath, wheezing, and persistent night or early-morning cough.',
     symptoms_hi: 'सांस फूलना, सीटी जैसी आवाज आना और रात या सुबह के समय लगातार खांसी।',
-    precautions_en: 'Avoid dust and smoke triggers, carry prescribed rescue inhaler, and practice gentle breathing.',
+    precautions_en:
+      'Avoid dust and smoke triggers, carry prescribed rescue inhaler, and practice gentle breathing.',
     precautions_hi: 'धूल और धुएं से बचें, निर्धारित इनहेलर साथ रखें और सहज श्वास अभ्यास करें।',
     icon: 'wind',
   },
@@ -302,7 +367,8 @@ export const jaipurDiseases = [
     description_hi: 'घुटनों, कूल्हों और हाथों के जोड़ों में घिसाव के कारण होने वाला दर्द और जकड़न।',
     symptoms_en: 'Joint stiffness after rest, aching during movement, and mild swelling.',
     symptoms_hi: 'आराम के बाद जोड़ों में जकड़न, चलने पर दर्द और हल्की सूजन।',
-    precautions_en: 'Maintain healthy weight, do low-impact chair/mat exercises, and avoid deep squatting if painful.',
+    precautions_en:
+      'Maintain healthy weight, do low-impact chair/mat exercises, and avoid deep squatting if painful.',
     precautions_hi: 'संतुलित वजन रखें, हल्का व्यायाम करें और दर्द होने पर गहरे बैठने से बचें।',
     icon: 'activity',
   },
@@ -312,10 +378,12 @@ export const jaipurDiseases = [
     name_en: 'Migraine',
     name_hi: 'माइग्रेन (अधकपारी)',
     description_en: 'Recurrent throbbing headache often accompanied by light or sound sensitivity.',
-    description_hi: 'बार-बार होने वाला तेज सिरदर्द जो अक्सर रोशनी या आवाज के प्रति संवेदनशीलता के साथ होता है।',
+    description_hi:
+      'बार-बार होने वाला तेज सिरदर्द जो अक्सर रोशनी या आवाज के प्रति संवेदनशीलता के साथ होता है।',
     symptoms_en: 'One-sided pulsing headache, nausea, and sensitivity to bright light or noise.',
     symptoms_hi: 'एक तरफ धड़कता हुआ सिरदर्द, जी मिचलाना और तेज रोशनी या शोर से परेशानी।',
-    precautions_en: 'Keep regular sleep/meal times, stay hydrated in Jaipur heat, and avoid known triggers.',
+    precautions_en:
+      'Keep regular sleep/meal times, stay hydrated in Jaipur heat, and avoid known triggers.',
     precautions_hi: 'नियमित नींद और भोजन का समय रखें, पर्याप्त पानी पिएं और ट्रिगर्स से बचें।',
     icon: 'brain',
   },
@@ -341,7 +409,8 @@ export const jaipurDiseases = [
     description_hi: 'पेट का एसिड भोजन नली में वापस आने से सीने में जलन और खट्टी डकार।',
     symptoms_en: 'Burning chest discomfort after meals, sour taste, and bloating.',
     symptoms_hi: 'भोजन के बाद सीने में जलन, खट्टा स्वाद और पेट फूलना।',
-    precautions_en: 'Eat smaller meals, avoid lying down immediately after dinner, and limit spicy/fried foods.',
+    precautions_en:
+      'Eat smaller meals, avoid lying down immediately after dinner, and limit spicy/fried foods.',
     precautions_hi: 'कम मात्रा में भोजन करें, खाने के तुरंत बाद न लेटें और तला-भुना कम खाएं।',
     icon: 'pill',
   },
@@ -350,11 +419,13 @@ export const jaipurDiseases = [
     department_key: 'dept-dermatology',
     name_en: 'Eczema & Skin Allergy',
     name_hi: 'एक्जिमा एवं त्वचा एलर्जी',
-    description_en: 'Dry, itchy, inflamed patches of skin triggered by weather, dust, or irritants.',
+    description_en:
+      'Dry, itchy, inflamed patches of skin triggered by weather, dust, or irritants.',
     description_hi: 'मौसम, धूल या एलर्जी के कारण त्वचा पर सूखापन, खुजली और लाल चकत्ते।',
     symptoms_en: 'Dryness, itching, redness, and rough skin patches.',
     symptoms_hi: 'त्वचा में सूखापन, तेज खुजली, लालिमा और खुरदुरे चकत्ते।',
-    precautions_en: 'Use mild fragrance-free moisturizer, wear breathable cotton, and avoid harsh soaps.',
+    precautions_en:
+      'Use mild fragrance-free moisturizer, wear breathable cotton, and avoid harsh soaps.',
     precautions_hi: 'हल्के मॉइस्चराइजर का उपयोग करें, सूती कपड़े पहनें और तेज साबुन से बचें।',
     icon: 'sparkles',
   },
@@ -363,8 +434,10 @@ export const jaipurDiseases = [
     department_key: 'dept-ent',
     name_en: 'Sinusitis',
     name_hi: 'साइनस (साइनोसाइटिस)',
-    description_en: 'Inflammation of the nasal sinuses causing facial pressure and nasal congestion.',
-    description_hi: 'नाक के साइनस में सूजन जिससे चेहरे पर भारीपन और नाक बंद होने की समस्या होती है।',
+    description_en:
+      'Inflammation of the nasal sinuses causing facial pressure and nasal congestion.',
+    description_hi:
+      'नाक के साइनस में सूजन जिससे चेहरे पर भारीपन और नाक बंद होने की समस्या होती है।',
     symptoms_en: 'Blocked nose, forehead or cheek pressure, headache, and thick nasal discharge.',
     symptoms_hi: 'नाक बंद होना, माथे या गालों में दबाव, सिरदर्द और नाक बहना।',
     precautions_en: 'Try steam inhalation, stay hydrated, and avoid dust exposure.',
@@ -376,11 +449,14 @@ export const jaipurDiseases = [
     department_key: 'dept-gynecology',
     name_en: 'PCOS (Polycystic Ovary Syndrome)',
     name_hi: 'पीसीओएस (हार्मोनल असंतुलन)',
-    description_en: 'Common hormonal condition affecting menstrual regularity and metabolic health.',
-    description_hi: 'हार्मोनल असंतुलन जो मासिक धर्म की अनियमितता और मेटाबॉलिज्म को प्रभावित करता है।',
+    description_en:
+      'Common hormonal condition affecting menstrual regularity and metabolic health.',
+    description_hi:
+      'हार्मोनल असंतुलन जो मासिक धर्म की अनियमितता और मेटाबॉलिज्म को प्रभावित करता है।',
     symptoms_en: 'Irregular periods, acne, weight changes, and fatigue.',
     symptoms_hi: 'अनियमित मासिक धर्म, मुंहासे, वजन में बदलाव और थकान।',
-    precautions_en: 'Regular brisk walking or yoga, balanced high-fiber meals, and timely gynecologist check-ups.',
+    precautions_en:
+      'Regular brisk walking or yoga, balanced high-fiber meals, and timely gynecologist check-ups.',
     precautions_hi: 'नियमित टहलना या योग, संतुलित आहार और समय पर स्त्री रोग विशेषज्ञ से परामर्श।',
     icon: 'heart-handshake',
   },
@@ -389,11 +465,14 @@ export const jaipurDiseases = [
     department_key: 'dept-oncology',
     name_en: 'Anemia & Blood Screening',
     name_hi: 'एनीमिया एवं रक्त जांच',
-    description_en: 'Low hemoglobin or red blood cell levels requiring dietary and medical evaluation.',
-    description_hi: 'शरीर में हीमोग्लोबिन या लाल रक्त कोशिकाओं की कमी जिसके लिए चिकित्सकीय जांच आवश्यक है।',
+    description_en:
+      'Low hemoglobin or red blood cell levels requiring dietary and medical evaluation.',
+    description_hi:
+      'शरीर में हीमोग्लोबिन या लाल रक्त कोशिकाओं की कमी जिसके लिए चिकित्सकीय जांच आवश्यक है।',
     symptoms_en: 'Persistent tiredness, pale skin, dizziness, and shortness of breath on exertion.',
     symptoms_hi: 'लगातार थकान, त्वचा का पीला पड़ना, चक्कर आना और मेहनत करने पर सांस फूलना।',
-    precautions_en: 'Eat iron-rich foods, get CBC blood tests done as advised, and consult a physician.',
+    precautions_en:
+      'Eat iron-rich foods, get CBC blood tests done as advised, and consult a physician.',
     precautions_hi: 'आयरन युक्त आहार लें, डॉक्टर की सलाह से सीबीसी रक्त जांच कराएं।',
     icon: 'shield',
   },
@@ -424,9 +503,19 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-    specialties: ['General Medicine', 'Cardiology', 'Neurology', 'Orthopedics', 'Oncology', 'Pediatrics', 'Emergency'],
-    summary_en: 'Rajasthan’s largest government tertiary referral hospital with 24/7 trauma, emergency, super-specialty OPDs, and blood bank.',
-    summary_hi: 'राजस्थान का सबसे बड़ा सरकारी रेफरल अस्पताल, जहां 24/7 ट्रॉमा, आपातकालीन सेवाएं और सभी प्रमुख विशेषज्ञ विभाग उपलब्ध हैं।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Neurology',
+      'Orthopedics',
+      'Oncology',
+      'Pediatrics',
+      'Emergency',
+    ],
+    summary_en:
+      'Rajasthan’s largest government tertiary referral hospital with 24/7 trauma, emergency, super-specialty OPDs, and blood bank.',
+    summary_hi:
+      'राजस्थान का सबसे बड़ा सरकारी रेफरल अस्पताल, जहां 24/7 ट्रॉमा, आपातकालीन सेवाएं और सभी प्रमुख विशेषज्ञ विभाग उपलब्ध हैं।',
   },
   {
     record_key: 'hosp-fortis-jaipur',
@@ -452,9 +541,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['Cardiology', 'Neurology', 'Orthopedics', 'Oncology', 'Gastroenterology', 'Emergency'],
-    summary_en: 'NABH-accredited multi-specialty tertiary care hospital on JLN Marg with 24/7 cardiac & trauma emergency.',
-    summary_hi: 'जेएलएन मार्ग पर एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 हृदय और आपातकालीन देखभाल के साथ।',
+    specialties: [
+      'Cardiology',
+      'Neurology',
+      'Orthopedics',
+      'Oncology',
+      'Gastroenterology',
+      'Emergency',
+    ],
+    summary_en:
+      'NABH-accredited multi-specialty tertiary care hospital on JLN Marg with 24/7 cardiac & trauma emergency.',
+    summary_hi:
+      'जेएलएन मार्ग पर एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 हृदय और आपातकालीन देखभाल के साथ।',
   },
   {
     record_key: 'hosp-ehcc-jaipur',
@@ -480,9 +578,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['Cardiology', 'Neurology', 'Orthopedics', 'Pulmonology', 'Gastroenterology', 'Emergency'],
-    summary_en: 'Tertiary care hospital near Jawahar Circle specializing in cardiac sciences, neurology, orthopedics, and critical care.',
-    summary_hi: 'जवाहर सर्किल के पास स्थित मल्टी-स्पेशलिटी अस्पताल, हृदय, न्यूरोलॉजी और क्रिटिकल केयर सेवाओं के लिए प्रसिद्ध।',
+    specialties: [
+      'Cardiology',
+      'Neurology',
+      'Orthopedics',
+      'Pulmonology',
+      'Gastroenterology',
+      'Emergency',
+    ],
+    summary_en:
+      'Tertiary care hospital near Jawahar Circle specializing in cardiac sciences, neurology, orthopedics, and critical care.',
+    summary_hi:
+      'जवाहर सर्किल के पास स्थित मल्टी-स्पेशलिटी अस्पताल, हृदय, न्यूरोलॉजी और क्रिटिकल केयर सेवाओं के लिए प्रसिद्ध।',
   },
   {
     record_key: 'hosp-sdmh-jaipur',
@@ -508,9 +615,19 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['General Medicine', 'Cardiology', 'Pediatrics', 'Gynecology & Obstetrics', 'Ophthalmology', 'ENT', 'Oncology'],
-    summary_en: 'Trusted charitable multi-specialty hospital near Rambagh Circle with 24/7 emergency and blood bank.',
-    summary_hi: 'रामबाग सर्किल के पास विश्वसनीय ट्रस्ट मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और ब्लड बैंक सुविधाओं के साथ।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Ophthalmology',
+      'ENT',
+      'Oncology',
+    ],
+    summary_en:
+      'Trusted charitable multi-specialty hospital near Rambagh Circle with 24/7 emergency and blood bank.',
+    summary_hi:
+      'रामबाग सर्किल के पास विश्वसनीय ट्रस्ट मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और ब्लड बैंक सुविधाओं के साथ।',
   },
   {
     record_key: 'hosp-narayana-jaipur',
@@ -536,9 +653,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['Cardiology', 'Orthopedics', 'Neurology', 'Oncology', 'Gynecology & Obstetrics', 'Pediatrics'],
-    summary_en: 'NABH-accredited multi-specialty hospital in Pratap Nagar offering 24/7 emergency, cardiac, and surgical care.',
-    summary_hi: 'प्रताप नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और हृदय देखभाल के साथ।',
+    specialties: [
+      'Cardiology',
+      'Orthopedics',
+      'Neurology',
+      'Oncology',
+      'Gynecology & Obstetrics',
+      'Pediatrics',
+    ],
+    summary_en:
+      'NABH-accredited multi-specialty hospital in Pratap Nagar offering 24/7 emergency, cardiac, and surgical care.',
+    summary_hi:
+      'प्रताप नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और हृदय देखभाल के साथ।',
   },
   {
     record_key: 'hosp-manipal-jaipur',
@@ -564,9 +690,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Neurology', 'Dermatology', 'Pulmonology'],
-    summary_en: 'Multi-specialty hospital serving North Jaipur (Vidyadhar Nagar / Sikar Road) with 24/7 emergency and ICU care.',
-    summary_hi: 'विद्याधर नगर और सीकर रोड क्षेत्र में 24/7 आपातकालीन और आईसीयू सुविधाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Orthopedics',
+      'Neurology',
+      'Dermatology',
+      'Pulmonology',
+    ],
+    summary_en:
+      'Multi-specialty hospital serving North Jaipur (Vidyadhar Nagar / Sikar Road) with 24/7 emergency and ICU care.',
+    summary_hi:
+      'विद्याधर नगर और सीकर रोड क्षेत्र में 24/7 आपातकालीन और आईसीयू सुविधाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
   },
   {
     record_key: 'hosp-mgmch-sitapura',
@@ -592,9 +727,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar', 'ESIC'],
-    specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Oncology'],
-    summary_en: 'Large medical college teaching hospital in Sitapura providing 24/7 emergency, super-specialty, and transplant care.',
-    summary_hi: 'सीतापुरा में स्थित मेडिकल कॉलेज एवं सुपर-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Orthopedics',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Oncology',
+    ],
+    summary_en:
+      'Large medical college teaching hospital in Sitapura providing 24/7 emergency, super-specialty, and transplant care.',
+    summary_hi:
+      'सीतापुरा में स्थित मेडिकल कॉलेज एवं सुपर-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
   },
   {
     record_key: 'hosp-ck-birla-jaipur',
@@ -620,9 +764,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['Cardiology', 'Orthopedics', 'Gynecology & Obstetrics', 'Pediatrics', 'Neurology', 'ENT'],
-    summary_en: 'NABH-accredited multi-specialty hospital on Gopalpura Bypass with 24/7 emergency and critical care.',
-    summary_hi: 'गोपालपुरा बाईपास पर स्थित एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
+    specialties: [
+      'Cardiology',
+      'Orthopedics',
+      'Gynecology & Obstetrics',
+      'Pediatrics',
+      'Neurology',
+      'ENT',
+    ],
+    summary_en:
+      'NABH-accredited multi-specialty hospital on Gopalpura Bypass with 24/7 emergency and critical care.',
+    summary_hi:
+      'गोपालपुरा बाईपास पर स्थित एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
   },
   {
     record_key: 'hosp-apex-jaipur',
@@ -648,9 +801,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Oncology', 'Pulmonology', 'Emergency'],
-    summary_en: 'Multi-specialty hospital in Malviya Nagar with 24/7 emergency, ICU, and blood bank.',
-    summary_hi: 'मालवीय नगर में स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन, आईसीयू और ब्लड बैंक सुविधाओं के साथ।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Orthopedics',
+      'Oncology',
+      'Pulmonology',
+      'Emergency',
+    ],
+    summary_en:
+      'Multi-specialty hospital in Malviya Nagar with 24/7 emergency, ICU, and blood bank.',
+    summary_hi:
+      'मालवीय नगर में स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन, आईसीयू और ब्लड बैंक सुविधाओं के साथ।',
   },
   {
     record_key: 'hosp-metro-mas-jaipur',
@@ -676,9 +838,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'ESIC', 'Major TPA Insurance'],
-    specialties: ['Cardiology', 'Orthopedics', 'Neurology', 'General Medicine', 'Pulmonology', 'Emergency'],
-    summary_en: 'Multi-specialty heart and critical-care hospital serving Mansarovar with 24/7 emergency services.',
-    summary_hi: 'मानसरोवर क्षेत्र में 24/7 आपातकालीन और हृदय देखभाल सेवाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
+    specialties: [
+      'Cardiology',
+      'Orthopedics',
+      'Neurology',
+      'General Medicine',
+      'Pulmonology',
+      'Emergency',
+    ],
+    summary_en:
+      'Multi-specialty heart and critical-care hospital serving Mansarovar with 24/7 emergency services.',
+    summary_hi:
+      'मानसरोवर क्षेत्र में 24/7 आपातकालीन और हृदय देखभाल सेवाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
   },
   {
     record_key: 'hosp-rungta-jaipur',
@@ -704,8 +875,16 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['General Medicine', 'Pediatrics', 'Gynecology & Obstetrics', 'Orthopedics', 'ENT', 'Emergency'],
-    summary_en: 'Multi-specialty hospital on Calgiri Road, Malviya Nagar with 24/7 emergency and maternal-child care.',
+    specialties: [
+      'General Medicine',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Orthopedics',
+      'ENT',
+      'Emergency',
+    ],
+    summary_en:
+      'Multi-specialty hospital on Calgiri Road, Malviya Nagar with 24/7 emergency and maternal-child care.',
     summary_hi: 'मालवीय नगर में कालगिरी रोड पर 24/7 आपातकालीन और मातृ-शिशु देखभाल वाला अस्पताल।',
   },
   {
@@ -732,9 +911,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['Cardiology', 'General Medicine', 'Orthopedics', 'Neurology', 'Gastroenterology', 'Emergency'],
-    summary_en: 'Established multi-specialty hospital on JLN Marg with 24/7 emergency, ICU, and surgical care.',
-    summary_hi: 'जेएलएन मार्ग पर स्थित प्रमुख मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
+    specialties: [
+      'Cardiology',
+      'General Medicine',
+      'Orthopedics',
+      'Neurology',
+      'Gastroenterology',
+      'Emergency',
+    ],
+    summary_en:
+      'Established multi-specialty hospital on JLN Marg with 24/7 emergency, ICU, and surgical care.',
+    summary_hi:
+      'जेएलएन मार्ग पर स्थित प्रमुख मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
   },
   {
     record_key: 'hosp-jaipuria-jaipur',
@@ -760,9 +948,18 @@ export const jaipurHospitals = [
     nabh_accredited: false,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-    specialties: ['General Medicine', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Ophthalmology', 'ENT'],
-    summary_en: 'Government teaching hospital affiliated with RUHS serving South Jaipur with 24/7 emergency and blood bank.',
-    summary_hi: 'आरयूएचएस से संबद्ध सरकारी शिक्षण अस्पताल, दक्षिण जयपुर में 24/7 आपातकालीन और ब्लड बैंक के साथ।',
+    specialties: [
+      'General Medicine',
+      'Orthopedics',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Ophthalmology',
+      'ENT',
+    ],
+    summary_en:
+      'Government teaching hospital affiliated with RUHS serving South Jaipur with 24/7 emergency and blood bank.',
+    summary_hi:
+      'आरयूएचएस से संबद्ध सरकारी शिक्षण अस्पताल, दक्षिण जयपुर में 24/7 आपातकालीन और ब्लड बैंक के साथ।',
   },
   {
     record_key: 'hosp-jklon-jaipur',
@@ -789,8 +986,10 @@ export const jaipurHospitals = [
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
     specialties: ['Pediatrics', 'Emergency'],
-    summary_en: 'Rajasthan’s premier government children’s hospital with 24/7 NICU, PICU, and pediatric emergency care.',
-    summary_hi: 'राजस्थान का प्रमुख सरकारी बाल चिकित्सालय, 24/7 एनआईसीयू, पीआईसीयू और शिशु आपातकालीन देखभाल के साथ।',
+    summary_en:
+      'Rajasthan’s premier government children’s hospital with 24/7 NICU, PICU, and pediatric emergency care.',
+    summary_hi:
+      'राजस्थान का प्रमुख सरकारी बाल चिकित्सालय, 24/7 एनआईसीयू, पीआईसीयू और शिशु आपातकालीन देखभाल के साथ।',
   },
   {
     record_key: 'hosp-shalby-jaipur',
@@ -816,9 +1015,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['Orthopedics', 'Cardiology', 'Neurology', 'Oncology', 'General Medicine', 'Emergency'],
-    summary_en: 'Multi-specialty hospital in West Jaipur (Vaishali Nagar) known for joint replacement, cardiac, and emergency care.',
-    summary_hi: 'वैशाली नगर, पश्चिम जयपुर में स्थित मल्टी-स्पेशलिटी अस्पताल, जॉइंट रिप्लेसमेंट, हृदय और आपातकालीन सेवाओं के लिए प्रसिद्ध।',
+    specialties: [
+      'Orthopedics',
+      'Cardiology',
+      'Neurology',
+      'Oncology',
+      'General Medicine',
+      'Emergency',
+    ],
+    summary_en:
+      'Multi-specialty hospital in West Jaipur (Vaishali Nagar) known for joint replacement, cardiac, and emergency care.',
+    summary_hi:
+      'वैशाली नगर, पश्चिम जयपुर में स्थित मल्टी-स्पेशलिटी अस्पताल, जॉइंट रिप्लेसमेंट, हृदय और आपातकालीन सेवाओं के लिए प्रसिद्ध।',
   },
   {
     record_key: 'hosp-jnu-jaipur',
@@ -844,9 +1052,18 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-    specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Emergency'],
-    summary_en: 'Teaching hospital in East Jaipur (Jagatpura) offering 24/7 emergency, ICU, and multi-specialty services.',
-    summary_hi: 'जगतपुरा, पूर्वी जयपुर में स्थित मेडिकल कॉलेज अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Orthopedics',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Emergency',
+    ],
+    summary_en:
+      'Teaching hospital in East Jaipur (Jagatpura) offering 24/7 emergency, ICU, and multi-specialty services.',
+    summary_hi:
+      'जगतपुरा, पूर्वी जयपुर में स्थित मेडिकल कॉलेज अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
   },
   {
     record_key: 'hosp-monilek-jaipur',
@@ -872,9 +1089,17 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Gynecology & Obstetrics', 'Emergency'],
-    summary_en: 'NABH-accredited multi-specialty hospital in Jawahar Nagar with 24/7 emergency and nephrology/renal care.',
-    summary_hi: 'जवाहर नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
+    specialties: [
+      'General Medicine',
+      'Cardiology',
+      'Orthopedics',
+      'Gynecology & Obstetrics',
+      'Emergency',
+    ],
+    summary_en:
+      'NABH-accredited multi-specialty hospital in Jawahar Nagar with 24/7 emergency and nephrology/renal care.',
+    summary_hi:
+      'जवाहर नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
   },
   {
     record_key: 'hosp-bhandari-jaipur',
@@ -900,9 +1125,17 @@ export const jaipurHospitals = [
     nabh_accredited: true,
     is_24_7: true,
     cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-    specialties: ['General Medicine', 'Orthopedics', 'Gynecology & Obstetrics', 'Gastroenterology', 'Emergency'],
-    summary_en: 'Multi-specialty surgical and medical hospital on Gopalpura Bypass / Tonk Road with 24/7 emergency.',
-    summary_hi: 'गोपालपुरा बाईपास / टोंक रोड पर स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन देखभाल के साथ।',
+    specialties: [
+      'General Medicine',
+      'Orthopedics',
+      'Gynecology & Obstetrics',
+      'Gastroenterology',
+      'Emergency',
+    ],
+    summary_en:
+      'Multi-specialty surgical and medical hospital on Gopalpura Bypass / Tonk Road with 24/7 emergency.',
+    summary_hi:
+      'गोपालपुरा बाईपास / टोंक रोड पर स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन देखभाल के साथ।',
   },
   {
     record_key: 'hosp-kanwatia-jaipur',
@@ -928,9 +1161,18 @@ export const jaipurHospitals = [
     nabh_accredited: false,
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-    specialties: ['General Medicine', 'Pediatrics', 'Gynecology & Obstetrics', 'Orthopedics', 'Ophthalmology', 'Emergency'],
-    summary_en: 'Government hospital serving Shastri Nagar, Vidyadhar Nagar, and Jhotwara with 24/7 emergency.',
-    summary_hi: 'शास्त्री नगर, विद्याधर नगर और झोटवाड़ा क्षेत्र की सेवा करने वाला सरकारी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
+    specialties: [
+      'General Medicine',
+      'Pediatrics',
+      'Gynecology & Obstetrics',
+      'Orthopedics',
+      'Ophthalmology',
+      'Emergency',
+    ],
+    summary_en:
+      'Government hospital serving Shastri Nagar, Vidyadhar Nagar, and Jhotwara with 24/7 emergency.',
+    summary_hi:
+      'शास्त्री नगर, विद्याधर नगर और झोटवाड़ा क्षेत्र की सेवा करने वाला सरकारी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
   },
   {
     record_key: 'hosp-zanana-jaipur',
@@ -957,7 +1199,8 @@ export const jaipurHospitals = [
     is_24_7: true,
     cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
     specialties: ['Gynecology & Obstetrics', 'Pediatrics', 'Emergency'],
-    summary_en: 'Dedicated government maternity, obstetrics, and women’s specialty hospital near Chandpole Gate.',
+    summary_en:
+      'Dedicated government maternity, obstetrics, and women’s specialty hospital near Chandpole Gate.',
     summary_hi: 'चांदपोल गेट के पास स्थित प्रमुख सरकारी महिला एवं प्रसूति रोग अस्पताल।',
   },
 ] as const;
@@ -1205,8 +1448,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. अमित कुमार सिंघल',
     qualifications: ['MBBS', 'MD (Medicine)', 'DM (Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Director, Interventional Cardiology at Fortis Escorts Hospital, Jaipur. Specializes in coronary angioplasty, complex stenting, and heart failure management.',
-    summary_hi: 'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में इंटरवेंशनल कार्डियोलॉजी के निदेशक। कोरोनरी एंजियोप्लास्टी, स्टेंटिंग और हृदय रोग उपचार के विशेषज्ञ।',
+    summary_en:
+      'Director, Interventional Cardiology at Fortis Escorts Hospital, Jaipur. Specializes in coronary angioplasty, complex stenting, and heart failure management.',
+    summary_hi:
+      'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में इंटरवेंशनल कार्डियोलॉजी के निदेशक। कोरोनरी एंजियोप्लास्टी, स्टेंटिंग और हृदय रोग उपचार के विशेषज्ञ।',
     website: 'https://www.fortishealthcare.com/hospitals/jaipur',
   },
   {
@@ -1218,8 +1463,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. अनूप झुरानी',
     qualifications: ['MBBS', 'MS (Orthopedics)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Senior Director & HOD, Orthopaedics and Joint Replacement at Fortis Escorts Hospital, Jaipur. Focuses on robotic and computer-navigated knee & hip replacement.',
-    summary_hi: 'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में ऑर्थोपेडिक्स एवं जॉइंट रिप्लेसमेंट के विभागाध्यक्ष। रोबोटिक घुटना और कूल्हा प्रत्यारोपण के विशेषज्ञ।',
+    summary_en:
+      'Senior Director & HOD, Orthopaedics and Joint Replacement at Fortis Escorts Hospital, Jaipur. Focuses on robotic and computer-navigated knee & hip replacement.',
+    summary_hi:
+      'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में ऑर्थोपेडिक्स एवं जॉइंट रिप्लेसमेंट के विभागाध्यक्ष। रोबोटिक घुटना और कूल्हा प्रत्यारोपण के विशेषज्ञ।',
     website: 'https://www.fortishealthcare.com/hospitals/jaipur',
   },
   {
@@ -1231,8 +1478,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. नीतू रामरखियानी',
     qualifications: ['MBBS', 'MD (Medicine)', 'DM (Neurology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Director, Neurology at Fortis Escorts Hospital, Jaipur. Treats stroke, epilepsy, movement disorders, migraine, and neuropathies.',
-    summary_hi: 'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में न्यूरोलॉजी की निदेशक। स्ट्रोक, मिर्गी, माइग्रेन और तंत्रिका विकारों की विशेषज्ञ।',
+    summary_en:
+      'Director, Neurology at Fortis Escorts Hospital, Jaipur. Treats stroke, epilepsy, movement disorders, migraine, and neuropathies.',
+    summary_hi:
+      'फोर्टिस एस्कॉर्ट्स अस्पताल, जयपुर में न्यूरोलॉजी की निदेशक। स्ट्रोक, मिर्गी, माइग्रेन और तंत्रिका विकारों की विशेषज्ञ।',
     website: 'https://www.fortishealthcare.com/hospitals/jaipur',
   },
   {
@@ -1244,8 +1493,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. संजीव शर्मा',
     qualifications: ['MBBS', 'MD', 'DM (Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Chairman & Senior Interventional Cardiologist at Eternal Hospital (EHCC), Jaipur. Specializes in complex coronary interventions and preventive cardiology.',
-    summary_hi: 'इटरनल अस्पताल (ईएचसीसी), जयपुर में चेयरमैन एवं वरिष्ठ इंटरवेंशनल कार्डियोलॉजिस्ट। जटिल हृदय प्रक्रियाओं के विशेषज्ञ।',
+    summary_en:
+      'Chairman & Senior Interventional Cardiologist at Eternal Hospital (EHCC), Jaipur. Specializes in complex coronary interventions and preventive cardiology.',
+    summary_hi:
+      'इटरनल अस्पताल (ईएचसीसी), जयपुर में चेयरमैन एवं वरिष्ठ इंटरवेंशनल कार्डियोलॉजिस्ट। जटिल हृदय प्रक्रियाओं के विशेषज्ञ।',
     website: 'https://www.eternalhospital.com',
   },
   {
@@ -1257,7 +1508,8 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. सुरेंद्र खोस्या',
     qualifications: ['MBBS', 'MD', 'DM (Neurology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Consultant Neurology (Epilepsy & Stroke Specialist) at Eternal Hospital (EHCC), Jaipur. Manages acute stroke, seizure disorders, and headache syndromes.',
+    summary_en:
+      'Consultant Neurology (Epilepsy & Stroke Specialist) at Eternal Hospital (EHCC), Jaipur. Manages acute stroke, seizure disorders, and headache syndromes.',
     summary_hi: 'इटरनल अस्पताल (ईएचसीसी), जयपुर में न्यूरोलॉजी (मिर्गी एवं स्ट्रोक) विशेषज्ञ।',
     website: 'https://www.eternalhospital.com',
   },
@@ -1270,8 +1522,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. राजीव भार्गव',
     qualifications: ['MBBS', 'MS (Orthopedics)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Chairman & HOD, Orthopaedics at Eternal Hospital (EHCC), Jaipur. Specializes in trauma, joint replacement, and reconstructive orthopedics.',
-    summary_hi: 'इटरनल अस्पताल (ईएचसीसी), जयपुर में ऑर्थोपेडिक्स विभाग के चेयरमैन एवं विभागाध्यक्ष। ट्रॉमा और जॉइंट रिप्लेसमेंट विशेषज्ञ।',
+    summary_en:
+      'Chairman & HOD, Orthopaedics at Eternal Hospital (EHCC), Jaipur. Specializes in trauma, joint replacement, and reconstructive orthopedics.',
+    summary_hi:
+      'इटरनल अस्पताल (ईएचसीसी), जयपुर में ऑर्थोपेडिक्स विभाग के चेयरमैन एवं विभागाध्यक्ष। ट्रॉमा और जॉइंट रिप्लेसमेंट विशेषज्ञ।',
     website: 'https://www.eternalhospital.com',
   },
   {
@@ -1283,8 +1537,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. देवेंद्र कुमार श्रीमाल',
     qualifications: ['MBBS', 'MD', 'DM (Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Director, Adult Cardiology at Narayana Multispeciality Hospital, Jaipur. Focuses on interventional cardiology, angiography, and heart failure.',
-    summary_hi: 'नारायणा मल्टीस्पेशलिटी अस्पताल, जयपुर में एडल्ट कार्डियोलॉजी के निदेशक। एंजियोग्राफी और हार्ट फेल्योर उपचार के विशेषज्ञ।',
+    summary_en:
+      'Director, Adult Cardiology at Narayana Multispeciality Hospital, Jaipur. Focuses on interventional cardiology, angiography, and heart failure.',
+    summary_hi:
+      'नारायणा मल्टीस्पेशलिटी अस्पताल, जयपुर में एडल्ट कार्डियोलॉजी के निदेशक। एंजियोग्राफी और हार्ट फेल्योर उपचार के विशेषज्ञ।',
     website: 'https://www.narayanahealth.org/hospitals/jaipur',
   },
   {
@@ -1296,8 +1552,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. उषा अग्रवाल',
     qualifications: ['MBBS', 'MS (Obstetrics & Gynaecology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Senior Consultant, Obstetrics & Gynaecology at Narayana Multispeciality Hospital, Jaipur. Manages high-risk pregnancies, menstrual disorders, and menopausal care.',
-    summary_hi: 'नारायणा मल्टीस्पेशलिटी अस्पताल, जयपुर में प्रसूति एवं स्त्री रोग की वरिष्ठ विशेषज्ञ। उच्च जोखिम वाली गर्भावस्था और महिला स्वास्थ्य की विशेषज्ञ।',
+    summary_en:
+      'Senior Consultant, Obstetrics & Gynaecology at Narayana Multispeciality Hospital, Jaipur. Manages high-risk pregnancies, menstrual disorders, and menopausal care.',
+    summary_hi:
+      'नारायणा मल्टीस्पेशलिटी अस्पताल, जयपुर में प्रसूति एवं स्त्री रोग की वरिष्ठ विशेषज्ञ। उच्च जोखिम वाली गर्भावस्था और महिला स्वास्थ्य की विशेषज्ञ।',
     website: 'https://www.narayanahealth.org/hospitals/jaipur',
   },
   {
@@ -1309,7 +1567,8 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. प्रशांत महावर',
     qualifications: ['MBBS', 'MD (Pediatrics)', 'FNB (Paediatric Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Senior Consultant, Paediatric Cardiology & Pediatrics at Narayana Multispeciality Hospital, Jaipur. Specializes in congenital heart care and fetal echocardiography.',
+    summary_en:
+      'Senior Consultant, Paediatric Cardiology & Pediatrics at Narayana Multispeciality Hospital, Jaipur. Specializes in congenital heart care and fetal echocardiography.',
     summary_hi: 'नारायणा मल्टीस्पेशलिटी अस्पताल, जयपुर में बाल हृदय रोग एवं शिशु रोग विशेषज्ञ।',
     website: 'https://www.narayanahealth.org/hospitals/jaipur',
   },
@@ -1393,7 +1652,8 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. बी. आर. बगड़िया',
     qualifications: ['MBBS', 'MS (Orthopedics)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Consultant Orthopaedics (Joint Replacement & Arthroscopy) at Manipal Hospital, Jaipur.',
+    summary_en:
+      'Consultant Orthopaedics (Joint Replacement & Arthroscopy) at Manipal Hospital, Jaipur.',
     summary_hi: 'मणिपाल अस्पताल, जयपुर में हड्डी एवं जोड़ रोग विशेषज्ञ।',
     website: 'https://www.manipalhospitals.com',
   },
@@ -1417,8 +1677,10 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. सुभाष सी. काला',
     qualifications: ['MBBS', 'MD', 'DM (Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Senior Interventional Cardiologist at Santokba Durlabhji Memorial Hospital (SDMH), Jaipur.',
-    summary_hi: 'संतोकबा दुर्लभजी मेमोरियल अस्पताल (एसडीएमएच), जयपुर में वरिष्ठ इंटरवेंशनल कार्डियोलॉजिस्ट।',
+    summary_en:
+      'Senior Interventional Cardiologist at Santokba Durlabhji Memorial Hospital (SDMH), Jaipur.',
+    summary_hi:
+      'संतोकबा दुर्लभजी मेमोरियल अस्पताल (एसडीएमएच), जयपुर में वरिष्ठ इंटरवेंशनल कार्डियोलॉजिस्ट।',
     website: 'https://sdmh.in',
   },
   {
@@ -1429,7 +1691,8 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. नितिन कंसल',
     qualifications: ['MBBS', 'MD', 'DM (Cardiology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Cardiologist & Electrophysiology Specialist at Santokba Durlabhji Memorial Hospital (SDMH), Jaipur.',
+    summary_en:
+      'Cardiologist & Electrophysiology Specialist at Santokba Durlabhji Memorial Hospital (SDMH), Jaipur.',
     summary_hi: 'संतोकबा दुर्लभजी मेमोरियल अस्पताल (एसडीएमएच), जयपुर में हृदय रोग विशेषज्ञ।',
     website: 'https://sdmh.in',
   },
@@ -1441,7 +1704,8 @@ export const jaipurDoctors = [
     name_hi: 'डॉ. प्रिया अग्रवाल',
     qualifications: ['MBBS', 'MD', 'DM (Neurology)'],
     languages: ['English', 'Hindi'],
-    summary_en: 'Head of Neurology at Santokba Durlabhji Institute of Neurosciences (SDMH), Jaipur.',
+    summary_en:
+      'Head of Neurology at Santokba Durlabhji Institute of Neurosciences (SDMH), Jaipur.',
     summary_hi: 'संतोकबा दुर्लभजी मेमोरियल अस्पताल (एसडीएमएच), जयपुर में न्यूरोलॉजी विभागाध्यक्ष।',
     website: 'https://sdmh.in',
   },
@@ -1495,39 +1759,85 @@ export const jaipurDoctors = [
   },
 ] as const;
 
+// Applies researched values over a seed record. Corrections only replace fields the record
+// already has, and researched nulls never erase existing data.
+function withDetails<T extends object, D extends { corrections?: Record<string, unknown> }>(
+  record: T,
+  detail: D | undefined,
+) {
+  const { corrections = {}, ...facts } = detail ?? ({} as D);
+  const fixes = Object.entries(corrections).filter(([key]) => key in record);
+  const known = Object.entries(facts).filter(([, value]) => value != null);
+  return { ...record, ...Object.fromEntries([...fixes, ...known]) } as T &
+    Partial<Omit<D, 'corrections'>>;
+}
+
 export async function seedJaipur<
   TQuery extends PgQueryResultHKT,
   TSchema extends Record<string, unknown>,
 >(db: PgDatabase<TQuery, TSchema>, options: { reset?: boolean } = {}) {
   const now = new Date();
+  const facilityDetails = loadDetails<{
+    hospitals: Record<string, FacilityDetail>;
+    bloodBanks: Record<string, FacilityDetail>;
+  }>('jaipur/facility-research.json');
+  const doctorDetails = loadDetails<Record<string, DoctorDetail>>('jaipur/doctor-research.json');
+  const hospitalRecords = jaipurHospitals.map((h) =>
+    withDetails(h, facilityDetails.hospitals[h.record_key]),
+  );
+  const bankRecords = jaipurBloodBanks.map((b) =>
+    withDetails(b, facilityDetails.bloodBanks[b.record_key]),
+  );
+  const doctorRecords = jaipurDoctors.map((d) => withDetails(d, doctorDetails[d.record_key]));
   const deptImages = new Map<string, { data: Buffer; rev: string; url: string }>();
   for (const dept of jaipurDepartments) {
     const id = seedUuid(dept.record_key);
     const rev = seedUuid(`img:${dept.record_key}`);
     const data = await renderDepartmentIconImage(dept.icon, dept.name_en);
-    deptImages.set(dept.record_key, { data, rev, url: `/api/v1/public/departments/${id}/image?v=${rev}` });
+    deptImages.set(dept.record_key, {
+      data,
+      rev,
+      url: `/api/v1/public/departments/${id}/image?v=${rev}`,
+    });
   }
   const hospitalImages = new Map<string, { data: Buffer; rev: string; url: string }>();
-  for (const hosp of jaipurHospitals) {
+  for (const hosp of hospitalRecords) {
     const id = seedUuid(hosp.record_key);
     const rev = seedUuid(`img:${hosp.record_key}`);
-    const data = await renderCardImage('hospital', hosp.name_en, hosp.pincode);
-    hospitalImages.set(hosp.record_key, { data, rev, url: `/api/v1/public/hospitals/${id}/image?v=${rev}` });
+    const data = await recordImage(hosp.record_key, () =>
+      renderCardImage('hospital', hosp.name_en, hosp.hospital_type),
+    );
+    hospitalImages.set(hosp.record_key, {
+      data,
+      rev,
+      url: `/api/v1/public/hospitals/${id}/image?v=${rev}`,
+    });
   }
   const doctorImages = new Map<string, { data: Buffer; rev: string; url: string }>();
-  for (const doc of jaipurDoctors) {
+  for (const doc of doctorRecords) {
     const id = seedUuid(doc.record_key);
     const rev = seedUuid(`img:${doc.record_key}`);
-    const deptName = jaipurDepartments.find((d) => d.record_key === doc.department_key)?.name_en ?? 'Specialist';
+    const deptName =
+      jaipurDepartments.find((d) => d.record_key === doc.department_key)?.name_en ?? 'Specialist';
     const data = await renderCardImage('doctor', doc.name_en, deptName);
-    doctorImages.set(doc.record_key, { data, rev, url: `/api/v1/public/doctors/${id}/image?v=${rev}` });
+    doctorImages.set(doc.record_key, {
+      data,
+      rev,
+      url: `/api/v1/public/doctors/${id}/image?v=${rev}`,
+    });
   }
   const bankImages = new Map<string, { data: Buffer; rev: string; url: string }>();
-  for (const bb of jaipurBloodBanks) {
+  for (const bb of bankRecords) {
     const id = seedUuid(bb.record_key);
     const rev = seedUuid(`img:${bb.record_key}`);
-    const data = await renderCardImage('blood_bank', bb.name_en, bb.pincode);
-    bankImages.set(bb.record_key, { data, rev, url: `/api/v1/public/blood-banks/${id}/image?v=${rev}` });
+    const data = await recordImage(bb.record_key, () =>
+      renderCardImage('blood_bank', bb.name_en, bb.is_24_7 ? 'Open 24/7' : `Jaipur ${bb.pincode}`),
+    );
+    bankImages.set(bb.record_key, {
+      data,
+      rev,
+      url: `/api/v1/public/blood-banks/${id}/image?v=${rev}`,
+    });
   }
 
   const summary = await db.transaction(async (tx) => {
@@ -1623,7 +1933,7 @@ export async function seedJaipur<
         });
     }
 
-    for (const hosp of jaipurHospitals) {
+    for (const hosp of hospitalRecords) {
       const id = seedUuid(hosp.record_key);
       const img = hospitalImages.get(hosp.record_key)!;
       const fullAddress = `${hosp.address_line1}, ${hosp.address_line2}, Jaipur, Rajasthan ${hosp.pincode}`;
@@ -1651,10 +1961,13 @@ export async function seedJaipur<
             precautions: 'Confirm doctor availability and emergency status directly by phone.',
             latitude: hosp.latitude,
             longitude: hosp.longitude,
+            imageCredit: hosp.image
+              ? `Photo: ${hosp.image.author}, ${hosp.image.license}, via Wikimedia Commons`
+              : '',
           },
           published: true,
           reviewedAt: now,
-          reviewEvidence: hosp.website,
+          reviewEvidence: hosp.sources?.join(' ') || hosp.website,
           updatedAt: now,
         })
         .onConflictDoUpdate({
@@ -1669,7 +1982,7 @@ export async function seedJaipur<
             imageAlt: `${hosp.name_en}, Jaipur`,
             published: true,
             reviewedAt: now,
-            reviewEvidence: hosp.website,
+            reviewEvidence: hosp.sources?.join(' ') || hosp.website,
             updatedAt: now,
           },
         });
@@ -1695,6 +2008,7 @@ export async function seedJaipur<
           country_code_2: hosp.phone_2 ? '+91' : '',
           phone_2: hosp.phone_2,
           website: hosp.website,
+          email: hosp.email ?? null,
           latitude: hosp.latitude,
           longitude: hosp.longitude,
           accepts_ayushman: hosp.accepts_ayushman,
@@ -1729,6 +2043,7 @@ export async function seedJaipur<
             phone_1: hosp.phone_1,
             phone_2: hosp.phone_2,
             website: hosp.website,
+            email: hosp.email ?? null,
             latitude: hosp.latitude,
             longitude: hosp.longitude,
             accepts_ayushman: hosp.accepts_ayushman,
@@ -1751,9 +2066,9 @@ export async function seedJaipur<
         });
     }
 
-    for (const doc of jaipurDoctors) {
+    for (const doc of doctorRecords) {
       const id = seedUuid(doc.record_key);
-      const hosp = jaipurHospitals.find((h) => h.record_key === doc.hospital_key)!;
+      const hosp = hospitalRecords.find((h) => h.record_key === doc.hospital_key)!;
       const hospitalId = seedUuid(hosp.record_key);
       const departmentId = deptIds.get(doc.department_key)!;
       const dept = jaipurDepartments.find((d) => d.record_key === doc.department_key)!;
@@ -1777,7 +2092,7 @@ export async function seedJaipur<
           details: {
             specialties: [dept.name_en],
             qualifications: doc.qualifications.join(', '),
-            registration: 'On file with Rajasthan Medical Council',
+            registration: doc.registration_number ?? '',
             languages: [...doc.languages],
             providerType: dept.name_en,
             summary: doc.summary_en,
@@ -1787,7 +2102,7 @@ export async function seedJaipur<
           },
           published: true,
           reviewedAt: now,
-          reviewEvidence: doc.website,
+          reviewEvidence: doc.sources?.join(' ') || doc.website,
           updatedAt: now,
         })
         .onConflictDoUpdate({
@@ -1801,7 +2116,7 @@ export async function seedJaipur<
             imageAlt: `${doc.name_en}, ${dept.name_en}`,
             published: true,
             reviewedAt: now,
-            reviewEvidence: doc.website,
+            reviewEvidence: doc.sources?.join(' ') || doc.website,
             updatedAt: now,
           },
         });
@@ -1822,9 +2137,12 @@ export async function seedJaipur<
           pincode: hosp.pincode,
           country_code_1: '+91',
           phone_1: hosp.phone_1,
-          website: doc.website,
-          registration_number: 'On file with Rajasthan Medical Council',
-          medical_council: 'Rajasthan Medical Council',
+          website: doc.profile_url ?? doc.website,
+          registration_number: doc.registration_number ?? '',
+          medical_council: doc.medical_council ?? '',
+          experience_years: doc.experience_years ?? null,
+          consultation_fee: doc.consultation_fee ?? null,
+          email: doc.email ?? null,
           latitude: hosp.latitude,
           longitude: hosp.longitude,
           qualifications: [...doc.qualifications],
@@ -1847,9 +2165,12 @@ export async function seedJaipur<
             address_hi: `${hosp.name_hi}, ${hosp.address_hi}`,
             pincode: hosp.pincode,
             phone_1: hosp.phone_1,
-            website: doc.website,
-            registration_number: 'On file with Rajasthan Medical Council',
-            medical_council: 'Rajasthan Medical Council',
+            website: doc.profile_url ?? doc.website,
+            registration_number: doc.registration_number ?? '',
+            medical_council: doc.medical_council ?? '',
+            experience_years: doc.experience_years ?? null,
+            consultation_fee: doc.consultation_fee ?? null,
+            email: doc.email ?? null,
             latitude: hosp.latitude,
             longitude: hosp.longitude,
             qualifications: [...doc.qualifications],
@@ -1893,7 +2214,7 @@ export async function seedJaipur<
         .onConflictDoNothing();
     }
 
-    for (const bb of jaipurBloodBanks) {
+    for (const bb of bankRecords) {
       const id = seedUuid(bb.record_key);
       const img = bankImages.get(bb.record_key)!;
       await tx
@@ -1914,6 +2235,7 @@ export async function seedJaipur<
           emergency_country_code: '+91',
           emergency_phone: bb.emergency_phone,
           website: bb.website,
+          email: bb.email ?? null,
           image_url: img.url,
           image_data: img.data,
           image_revision: img.rev,
@@ -1941,6 +2263,7 @@ export async function seedJaipur<
             phone: bb.phone,
             emergency_phone: bb.emergency_phone,
             website: bb.website,
+            email: bb.email ?? null,
             image_url: img.url,
             image_data: img.data,
             image_revision: img.rev,
@@ -1962,13 +2285,17 @@ export async function seedJaipur<
     return {
       departments: jaipurDepartments.length,
       diseases: jaipurDiseases.length,
-      hospitals: jaipurHospitals.length,
-      doctors: jaipurDoctors.length,
-      bloodBanks: jaipurBloodBanks.length,
+      hospitals: hospitalRecords.length,
+      doctors: doctorRecords.length,
+      bloodBanks: bankRecords.length,
     };
   });
 
-  const wellness = await seedWellness(db, { includeSessions: true, publish: true });
+  const wellness = await seedWellness(db, {
+    includeSessions: true,
+    publish: true,
+    refresh: options.reset,
+  });
   return { ...summary, wellness };
 }
 
@@ -1988,7 +2315,11 @@ async function main() {
 
 async function runPostgres(reset: boolean) {
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is required with --apply.');
-  const pool = new Pool({ connectionString: process.env.DATABASE_URL, max: 1, connectionTimeoutMillis: 10_000 });
+  const pool = new Pool({
+    connectionString: process.env.DATABASE_URL,
+    max: 1,
+    connectionTimeoutMillis: 10_000,
+  });
   try {
     return await seedJaipur(drizzle({ client: pool, schema }), { reset });
   } finally {

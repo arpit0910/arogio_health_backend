@@ -12,6 +12,10 @@
       {
         "include": "modules/administration/public/**/*",
         "watchAssets": true
+      },
+      {
+        "include": "database/seeders/**/*",
+        "watchAssets": true
       }
     ]
   }

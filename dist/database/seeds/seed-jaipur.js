@@ -39,17 +39,15 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.jaipurDoctors = exports.jaipurBloodBanks = exports.jaipurHospitals = exports.jaipurDiseases = exports.jaipurDepartments = void 0;
 exports.seedJaipur = seedJaipur;
 const node_crypto_1 = require("node:crypto");
+const node_fs_1 = require("node:fs");
 const node_path_1 = require("node:path");
 const node_postgres_1 = require("drizzle-orm/node-postgres");
 const pg_1 = require("pg");
 const sharp_1 = __importDefault(require("sharp"));
 const schema = __importStar(require("../schema"));
 const seed_wellness_1 = require("./seed-wellness");
+const seed_details_1 = require("./seed-details");
 const { bloodBankDirectoryEntries, careDirectoryEntries, careProviderAffiliations, doctorDepartments, doctorHospitalAffiliations, doctors, hospitals, medicalDepartments, medicalDiseases, } = schema;
-function initialsFor(name) {
-    const words = name.replace(/^Dr\.?\s+/i, '').split(/\s+/).filter(Boolean);
-    return words.slice(0, 2).map((w) => w[0].toUpperCase()).join('') || 'AR';
-}
 const departmentSvgPaths = {
     stethoscope: {
         bg: '#DCF3EC',
@@ -123,23 +121,75 @@ async function renderDepartmentIconImage(iconKey, name) {
   </svg>`;
     return (0, sharp_1.default)(Buffer.from(svg)).jpeg({ quality: 88 }).toBuffer();
 }
+const cardStyles = {
+    hospital: {
+        from: '#E6F6F0',
+        to: '#B9E6D6',
+        fg: '#087D65',
+        badge: 'HOSPITAL',
+        icon: '<rect x="-38" y="-110" width="76" height="220" rx="14"/><rect x="-110" y="-38" width="220" height="76" rx="14"/>',
+    },
+    blood_bank: {
+        from: '#FDECEA',
+        to: '#F6C4C0',
+        fg: '#B42318',
+        badge: 'BLOOD BANK',
+        icon: '<path d="M0 -120 C40 -60 90 -10 90 40 a90 90 0 0 1 -180 0 C-90 -10 -40 -60 0 -120 z"/>',
+    },
+    doctor: {
+        from: '#E3F7FA',
+        to: '#B5E5EC',
+        fg: '#006973',
+        badge: 'SPECIALIST',
+        icon: '<circle cx="0" cy="-55" r="55"/><path d="M-105 115 a105 95 0 0 1 210 0 z"/>',
+    },
+};
+function escapeSvg(text) {
+    return text.replace(/[<>&'"]/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+function wrapLines(text, width) {
+    const lines = [];
+    for (const word of text.split(/\s+/)) {
+        const last = lines.at(-1);
+        if (last !== undefined && (last + ' ' + word).length <= width)
+            lines[lines.length - 1] = `${last} ${word}`;
+        else
+            lines.push(word);
+    }
+    return lines.length > 2
+        ? [
+            lines[0],
+            `${lines
+                .slice(1)
+                .join(' ')
+                .slice(0, width - 1)}…`,
+        ]
+        : lines;
+}
 async function renderCardImage(kind, name, tag) {
-    const bg = kind === 'blood_bank' ? '#FCE4E2' : kind === 'doctor' ? '#D0F7FB' : '#DCF3EC';
-    const fg = kind === 'blood_bank' ? '#9B2226' : kind === 'doctor' ? '#006973' : '#087D65';
-    const badge = kind === 'blood_bank' ? 'BLOOD BANK' : kind === 'doctor' ? 'SPECIALIST' : 'HOSPITAL';
-    const initials = initialsFor(name);
-    const safeTag = tag.replace(/[<>&'"]/g, '').slice(0, 26);
-    const svg = `<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
-    <rect width="400" height="400" fill="${bg}"/>
-    <circle cx="340" cy="60" r="90" fill="${fg}" fill-opacity="0.10"/>
-    <circle cx="60" cy="350" r="100" fill="${fg}" fill-opacity="0.08"/>
-    <rect x="130" y="96" width="140" height="140" rx="36" fill="#FFFFFF"/>
-    <text x="200" y="182" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="${fg}" text-anchor="middle">${initials}</text>
-    <rect x="115" y="262" width="170" height="32" rx="16" fill="${fg}"/>
-    <text x="200" y="283" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">${badge}</text>
-    <text x="200" y="332" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0A1F1B" text-anchor="middle">${safeTag}</text>
+    const style = cardStyles[kind];
+    const lines = wrapLines(name, 26)
+        .map((line, i) => `<tspan x="400" dy="${i ? 50 : 0}">${escapeSvg(line)}</tspan>`)
+        .join('');
+    const svg = `<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${style.from}"/><stop offset="1" stop-color="${style.to}"/></linearGradient></defs>
+    <rect width="800" height="600" fill="url(#g)"/>
+    <circle cx="700" cy="80" r="180" fill="#FFFFFF" fill-opacity="0.25"/>
+    <circle cx="90" cy="560" r="160" fill="#FFFFFF" fill-opacity="0.2"/>
+    <circle cx="400" cy="200" r="130" fill="#FFFFFF"/>
+    <g transform="translate(400 200) scale(0.62)" fill="${style.fg}">${style.icon}</g>
+    <rect x="300" y="350" width="200" height="40" rx="20" fill="${style.fg}"/>
+    <text x="400" y="377" font-family="Arial, sans-serif" font-size="18" font-weight="bold" letter-spacing="2" fill="#FFFFFF" text-anchor="middle">${style.badge}</text>
+    <text y="450" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#0A1F1B" text-anchor="middle">${lines}</text>
+    <text x="400" y="565" font-family="Arial, sans-serif" font-size="24" fill="${style.fg}" text-anchor="middle">${escapeSvg(tag.slice(0, 40))}</text>
   </svg>`;
     return (0, sharp_1.default)(Buffer.from(svg)).jpeg({ quality: 86 }).toBuffer();
+}
+async function recordImage(recordKey, fallback) {
+    const photo = (0, node_path_1.join)(seed_details_1.seedersDir, 'jaipur', 'images', `${recordKey}.jpg`);
+    return (0, node_fs_1.existsSync)(photo)
+        ? (0, sharp_1.default)(photo).rotate().resize(800, 600, { fit: 'cover' }).jpeg({ quality: 82 }).toBuffer()
+        : fallback();
 }
 function seedUuid(key) {
     const bytes = (0, node_crypto_1.createHash)('sha256').update(`arogio:jaipur:${key}`).digest().subarray(0, 16);
@@ -440,7 +490,15 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-        specialties: ['General Medicine', 'Cardiology', 'Neurology', 'Orthopedics', 'Oncology', 'Pediatrics', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Neurology',
+            'Orthopedics',
+            'Oncology',
+            'Pediatrics',
+            'Emergency',
+        ],
         summary_en: 'Rajasthan’s largest government tertiary referral hospital with 24/7 trauma, emergency, super-specialty OPDs, and blood bank.',
         summary_hi: 'राजस्थान का सबसे बड़ा सरकारी रेफरल अस्पताल, जहां 24/7 ट्रॉमा, आपातकालीन सेवाएं और सभी प्रमुख विशेषज्ञ विभाग उपलब्ध हैं।',
     },
@@ -468,7 +526,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['Cardiology', 'Neurology', 'Orthopedics', 'Oncology', 'Gastroenterology', 'Emergency'],
+        specialties: [
+            'Cardiology',
+            'Neurology',
+            'Orthopedics',
+            'Oncology',
+            'Gastroenterology',
+            'Emergency',
+        ],
         summary_en: 'NABH-accredited multi-specialty tertiary care hospital on JLN Marg with 24/7 cardiac & trauma emergency.',
         summary_hi: 'जेएलएन मार्ग पर एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 हृदय और आपातकालीन देखभाल के साथ।',
     },
@@ -496,7 +561,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['Cardiology', 'Neurology', 'Orthopedics', 'Pulmonology', 'Gastroenterology', 'Emergency'],
+        specialties: [
+            'Cardiology',
+            'Neurology',
+            'Orthopedics',
+            'Pulmonology',
+            'Gastroenterology',
+            'Emergency',
+        ],
         summary_en: 'Tertiary care hospital near Jawahar Circle specializing in cardiac sciences, neurology, orthopedics, and critical care.',
         summary_hi: 'जवाहर सर्किल के पास स्थित मल्टी-स्पेशलिटी अस्पताल, हृदय, न्यूरोलॉजी और क्रिटिकल केयर सेवाओं के लिए प्रसिद्ध।',
     },
@@ -524,7 +596,15 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['General Medicine', 'Cardiology', 'Pediatrics', 'Gynecology & Obstetrics', 'Ophthalmology', 'ENT', 'Oncology'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Ophthalmology',
+            'ENT',
+            'Oncology',
+        ],
         summary_en: 'Trusted charitable multi-specialty hospital near Rambagh Circle with 24/7 emergency and blood bank.',
         summary_hi: 'रामबाग सर्किल के पास विश्वसनीय ट्रस्ट मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और ब्लड बैंक सुविधाओं के साथ।',
     },
@@ -552,7 +632,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['Cardiology', 'Orthopedics', 'Neurology', 'Oncology', 'Gynecology & Obstetrics', 'Pediatrics'],
+        specialties: [
+            'Cardiology',
+            'Orthopedics',
+            'Neurology',
+            'Oncology',
+            'Gynecology & Obstetrics',
+            'Pediatrics',
+        ],
         summary_en: 'NABH-accredited multi-specialty hospital in Pratap Nagar offering 24/7 emergency, cardiac, and surgical care.',
         summary_hi: 'प्रताप नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और हृदय देखभाल के साथ।',
     },
@@ -580,7 +667,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Neurology', 'Dermatology', 'Pulmonology'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Orthopedics',
+            'Neurology',
+            'Dermatology',
+            'Pulmonology',
+        ],
         summary_en: 'Multi-specialty hospital serving North Jaipur (Vidyadhar Nagar / Sikar Road) with 24/7 emergency and ICU care.',
         summary_hi: 'विद्याधर नगर और सीकर रोड क्षेत्र में 24/7 आपातकालीन और आईसीयू सुविधाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
     },
@@ -608,7 +702,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar', 'ESIC'],
-        specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Oncology'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Orthopedics',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Oncology',
+        ],
         summary_en: 'Large medical college teaching hospital in Sitapura providing 24/7 emergency, super-specialty, and transplant care.',
         summary_hi: 'सीतापुरा में स्थित मेडिकल कॉलेज एवं सुपर-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
     },
@@ -636,7 +737,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['Cardiology', 'Orthopedics', 'Gynecology & Obstetrics', 'Pediatrics', 'Neurology', 'ENT'],
+        specialties: [
+            'Cardiology',
+            'Orthopedics',
+            'Gynecology & Obstetrics',
+            'Pediatrics',
+            'Neurology',
+            'ENT',
+        ],
         summary_en: 'NABH-accredited multi-specialty hospital on Gopalpura Bypass with 24/7 emergency and critical care.',
         summary_hi: 'गोपालपुरा बाईपास पर स्थित एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
     },
@@ -664,7 +772,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Oncology', 'Pulmonology', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Orthopedics',
+            'Oncology',
+            'Pulmonology',
+            'Emergency',
+        ],
         summary_en: 'Multi-specialty hospital in Malviya Nagar with 24/7 emergency, ICU, and blood bank.',
         summary_hi: 'मालवीय नगर में स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन, आईसीयू और ब्लड बैंक सुविधाओं के साथ।',
     },
@@ -692,7 +807,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'ESIC', 'Major TPA Insurance'],
-        specialties: ['Cardiology', 'Orthopedics', 'Neurology', 'General Medicine', 'Pulmonology', 'Emergency'],
+        specialties: [
+            'Cardiology',
+            'Orthopedics',
+            'Neurology',
+            'General Medicine',
+            'Pulmonology',
+            'Emergency',
+        ],
         summary_en: 'Multi-specialty heart and critical-care hospital serving Mansarovar with 24/7 emergency services.',
         summary_hi: 'मानसरोवर क्षेत्र में 24/7 आपातकालीन और हृदय देखभाल सेवाओं वाला मल्टी-स्पेशलिटी अस्पताल।',
     },
@@ -720,7 +842,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['General Medicine', 'Pediatrics', 'Gynecology & Obstetrics', 'Orthopedics', 'ENT', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Orthopedics',
+            'ENT',
+            'Emergency',
+        ],
         summary_en: 'Multi-specialty hospital on Calgiri Road, Malviya Nagar with 24/7 emergency and maternal-child care.',
         summary_hi: 'मालवीय नगर में कालगिरी रोड पर 24/7 आपातकालीन और मातृ-शिशु देखभाल वाला अस्पताल।',
     },
@@ -748,7 +877,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['Cardiology', 'General Medicine', 'Orthopedics', 'Neurology', 'Gastroenterology', 'Emergency'],
+        specialties: [
+            'Cardiology',
+            'General Medicine',
+            'Orthopedics',
+            'Neurology',
+            'Gastroenterology',
+            'Emergency',
+        ],
         summary_en: 'Established multi-specialty hospital on JLN Marg with 24/7 emergency, ICU, and surgical care.',
         summary_hi: 'जेएलएन मार्ग पर स्थित प्रमुख मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
     },
@@ -776,7 +912,14 @@ exports.jaipurHospitals = [
         nabh_accredited: false,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-        specialties: ['General Medicine', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Ophthalmology', 'ENT'],
+        specialties: [
+            'General Medicine',
+            'Orthopedics',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Ophthalmology',
+            'ENT',
+        ],
         summary_en: 'Government teaching hospital affiliated with RUHS serving South Jaipur with 24/7 emergency and blood bank.',
         summary_hi: 'आरयूएचएस से संबद्ध सरकारी शिक्षण अस्पताल, दक्षिण जयपुर में 24/7 आपातकालीन और ब्लड बैंक के साथ।',
     },
@@ -832,7 +975,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['Orthopedics', 'Cardiology', 'Neurology', 'Oncology', 'General Medicine', 'Emergency'],
+        specialties: [
+            'Orthopedics',
+            'Cardiology',
+            'Neurology',
+            'Oncology',
+            'General Medicine',
+            'Emergency',
+        ],
         summary_en: 'Multi-specialty hospital in West Jaipur (Vaishali Nagar) known for joint replacement, cardiac, and emergency care.',
         summary_hi: 'वैशाली नगर, पश्चिम जयपुर में स्थित मल्टी-स्पेशलिटी अस्पताल, जॉइंट रिप्लेसमेंट, हृदय और आपातकालीन सेवाओं के लिए प्रसिद्ध।',
     },
@@ -860,7 +1010,14 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'CGHS', 'ESIC'],
-        specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Pediatrics', 'Gynecology & Obstetrics', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Orthopedics',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Emergency',
+        ],
         summary_en: 'Teaching hospital in East Jaipur (Jagatpura) offering 24/7 emergency, ICU, and multi-specialty services.',
         summary_hi: 'जगतपुरा, पूर्वी जयपुर में स्थित मेडिकल कॉलेज अस्पताल, 24/7 आपातकालीन और आईसीयू सुविधाओं के साथ।',
     },
@@ -888,7 +1045,13 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['General Medicine', 'Cardiology', 'Orthopedics', 'Gynecology & Obstetrics', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Cardiology',
+            'Orthopedics',
+            'Gynecology & Obstetrics',
+            'Emergency',
+        ],
         summary_en: 'NABH-accredited multi-specialty hospital in Jawahar Nagar with 24/7 emergency and nephrology/renal care.',
         summary_hi: 'जवाहर नगर में एनएबीएच मान्यता प्राप्त मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन सेवाओं के साथ।',
     },
@@ -916,7 +1079,13 @@ exports.jaipurHospitals = [
         nabh_accredited: true,
         is_24_7: true,
         cashless_schemes: ['RGHS', 'CGHS', 'Major TPA Insurance'],
-        specialties: ['General Medicine', 'Orthopedics', 'Gynecology & Obstetrics', 'Gastroenterology', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Orthopedics',
+            'Gynecology & Obstetrics',
+            'Gastroenterology',
+            'Emergency',
+        ],
         summary_en: 'Multi-specialty surgical and medical hospital on Gopalpura Bypass / Tonk Road with 24/7 emergency.',
         summary_hi: 'गोपालपुरा बाईपास / टोंक रोड पर स्थित मल्टी-स्पेशलिटी अस्पताल, 24/7 आपातकालीन देखभाल के साथ।',
     },
@@ -944,7 +1113,14 @@ exports.jaipurHospitals = [
         nabh_accredited: false,
         is_24_7: true,
         cashless_schemes: ['Ayushman Bharat', 'RGHS', 'Chiranjeevi / Jan Aadhaar'],
-        specialties: ['General Medicine', 'Pediatrics', 'Gynecology & Obstetrics', 'Orthopedics', 'Ophthalmology', 'Emergency'],
+        specialties: [
+            'General Medicine',
+            'Pediatrics',
+            'Gynecology & Obstetrics',
+            'Orthopedics',
+            'Ophthalmology',
+            'Emergency',
+        ],
         summary_en: 'Government hospital serving Shastri Nagar, Vidyadhar Nagar, and Jhotwara with 24/7 emergency.',
         summary_hi: 'शास्त्री नगर, विद्याधर नगर और झोटवाड़ा क्षेत्र की सेवा करने वाला सरकारी अस्पताल, 24/7 आपातकालीन सेवाओं सहित।',
     },
@@ -1507,36 +1683,63 @@ exports.jaipurDoctors = [
         website: 'https://www.mgmch.org',
     },
 ];
+function withDetails(record, detail) {
+    const { corrections = {}, ...facts } = detail ?? {};
+    const fixes = Object.entries(corrections).filter(([key]) => key in record);
+    const known = Object.entries(facts).filter(([, value]) => value != null);
+    return { ...record, ...Object.fromEntries([...fixes, ...known]) };
+}
 async function seedJaipur(db, options = {}) {
     const now = new Date();
+    const facilityDetails = (0, seed_details_1.loadDetails)('jaipur/facility-research.json');
+    const doctorDetails = (0, seed_details_1.loadDetails)('jaipur/doctor-research.json');
+    const hospitalRecords = exports.jaipurHospitals.map((h) => withDetails(h, facilityDetails.hospitals[h.record_key]));
+    const bankRecords = exports.jaipurBloodBanks.map((b) => withDetails(b, facilityDetails.bloodBanks[b.record_key]));
+    const doctorRecords = exports.jaipurDoctors.map((d) => withDetails(d, doctorDetails[d.record_key]));
     const deptImages = new Map();
     for (const dept of exports.jaipurDepartments) {
         const id = seedUuid(dept.record_key);
         const rev = seedUuid(`img:${dept.record_key}`);
         const data = await renderDepartmentIconImage(dept.icon, dept.name_en);
-        deptImages.set(dept.record_key, { data, rev, url: `/api/v1/public/departments/${id}/image?v=${rev}` });
+        deptImages.set(dept.record_key, {
+            data,
+            rev,
+            url: `/api/v1/public/departments/${id}/image?v=${rev}`,
+        });
     }
     const hospitalImages = new Map();
-    for (const hosp of exports.jaipurHospitals) {
+    for (const hosp of hospitalRecords) {
         const id = seedUuid(hosp.record_key);
         const rev = seedUuid(`img:${hosp.record_key}`);
-        const data = await renderCardImage('hospital', hosp.name_en, hosp.pincode);
-        hospitalImages.set(hosp.record_key, { data, rev, url: `/api/v1/public/hospitals/${id}/image?v=${rev}` });
+        const data = await recordImage(hosp.record_key, () => renderCardImage('hospital', hosp.name_en, hosp.hospital_type));
+        hospitalImages.set(hosp.record_key, {
+            data,
+            rev,
+            url: `/api/v1/public/hospitals/${id}/image?v=${rev}`,
+        });
     }
     const doctorImages = new Map();
-    for (const doc of exports.jaipurDoctors) {
+    for (const doc of doctorRecords) {
         const id = seedUuid(doc.record_key);
         const rev = seedUuid(`img:${doc.record_key}`);
         const deptName = exports.jaipurDepartments.find((d) => d.record_key === doc.department_key)?.name_en ?? 'Specialist';
         const data = await renderCardImage('doctor', doc.name_en, deptName);
-        doctorImages.set(doc.record_key, { data, rev, url: `/api/v1/public/doctors/${id}/image?v=${rev}` });
+        doctorImages.set(doc.record_key, {
+            data,
+            rev,
+            url: `/api/v1/public/doctors/${id}/image?v=${rev}`,
+        });
     }
     const bankImages = new Map();
-    for (const bb of exports.jaipurBloodBanks) {
+    for (const bb of bankRecords) {
         const id = seedUuid(bb.record_key);
         const rev = seedUuid(`img:${bb.record_key}`);
-        const data = await renderCardImage('blood_bank', bb.name_en, bb.pincode);
-        bankImages.set(bb.record_key, { data, rev, url: `/api/v1/public/blood-banks/${id}/image?v=${rev}` });
+        const data = await recordImage(bb.record_key, () => renderCardImage('blood_bank', bb.name_en, bb.is_24_7 ? 'Open 24/7' : `Jaipur ${bb.pincode}`));
+        bankImages.set(bb.record_key, {
+            data,
+            rev,
+            url: `/api/v1/public/blood-banks/${id}/image?v=${rev}`,
+        });
     }
     const summary = await db.transaction(async (tx) => {
         if (options.reset) {
@@ -1628,7 +1831,7 @@ async function seedJaipur(db, options = {}) {
                 },
             });
         }
-        for (const hosp of exports.jaipurHospitals) {
+        for (const hosp of hospitalRecords) {
             const id = seedUuid(hosp.record_key);
             const img = hospitalImages.get(hosp.record_key);
             const fullAddress = `${hosp.address_line1}, ${hosp.address_line2}, Jaipur, Rajasthan ${hosp.pincode}`;
@@ -1656,10 +1859,13 @@ async function seedJaipur(db, options = {}) {
                     precautions: 'Confirm doctor availability and emergency status directly by phone.',
                     latitude: hosp.latitude,
                     longitude: hosp.longitude,
+                    imageCredit: hosp.image
+                        ? `Photo: ${hosp.image.author}, ${hosp.image.license}, via Wikimedia Commons`
+                        : '',
                 },
                 published: true,
                 reviewedAt: now,
-                reviewEvidence: hosp.website,
+                reviewEvidence: hosp.sources?.join(' ') || hosp.website,
                 updatedAt: now,
             })
                 .onConflictDoUpdate({
@@ -1674,7 +1880,7 @@ async function seedJaipur(db, options = {}) {
                     imageAlt: `${hosp.name_en}, Jaipur`,
                     published: true,
                     reviewedAt: now,
-                    reviewEvidence: hosp.website,
+                    reviewEvidence: hosp.sources?.join(' ') || hosp.website,
                     updatedAt: now,
                 },
             });
@@ -1699,6 +1905,7 @@ async function seedJaipur(db, options = {}) {
                 country_code_2: hosp.phone_2 ? '+91' : '',
                 phone_2: hosp.phone_2,
                 website: hosp.website,
+                email: hosp.email ?? null,
                 latitude: hosp.latitude,
                 longitude: hosp.longitude,
                 accepts_ayushman: hosp.accepts_ayushman,
@@ -1733,6 +1940,7 @@ async function seedJaipur(db, options = {}) {
                     phone_1: hosp.phone_1,
                     phone_2: hosp.phone_2,
                     website: hosp.website,
+                    email: hosp.email ?? null,
                     latitude: hosp.latitude,
                     longitude: hosp.longitude,
                     accepts_ayushman: hosp.accepts_ayushman,
@@ -1754,9 +1962,9 @@ async function seedJaipur(db, options = {}) {
                 },
             });
         }
-        for (const doc of exports.jaipurDoctors) {
+        for (const doc of doctorRecords) {
             const id = seedUuid(doc.record_key);
-            const hosp = exports.jaipurHospitals.find((h) => h.record_key === doc.hospital_key);
+            const hosp = hospitalRecords.find((h) => h.record_key === doc.hospital_key);
             const hospitalId = seedUuid(hosp.record_key);
             const departmentId = deptIds.get(doc.department_key);
             const dept = exports.jaipurDepartments.find((d) => d.record_key === doc.department_key);
@@ -1779,7 +1987,7 @@ async function seedJaipur(db, options = {}) {
                 details: {
                     specialties: [dept.name_en],
                     qualifications: doc.qualifications.join(', '),
-                    registration: 'On file with Rajasthan Medical Council',
+                    registration: doc.registration_number ?? '',
                     languages: [...doc.languages],
                     providerType: dept.name_en,
                     summary: doc.summary_en,
@@ -1789,7 +1997,7 @@ async function seedJaipur(db, options = {}) {
                 },
                 published: true,
                 reviewedAt: now,
-                reviewEvidence: doc.website,
+                reviewEvidence: doc.sources?.join(' ') || doc.website,
                 updatedAt: now,
             })
                 .onConflictDoUpdate({
@@ -1803,7 +2011,7 @@ async function seedJaipur(db, options = {}) {
                     imageAlt: `${doc.name_en}, ${dept.name_en}`,
                     published: true,
                     reviewedAt: now,
-                    reviewEvidence: doc.website,
+                    reviewEvidence: doc.sources?.join(' ') || doc.website,
                     updatedAt: now,
                 },
             });
@@ -1823,9 +2031,12 @@ async function seedJaipur(db, options = {}) {
                 pincode: hosp.pincode,
                 country_code_1: '+91',
                 phone_1: hosp.phone_1,
-                website: doc.website,
-                registration_number: 'On file with Rajasthan Medical Council',
-                medical_council: 'Rajasthan Medical Council',
+                website: doc.profile_url ?? doc.website,
+                registration_number: doc.registration_number ?? '',
+                medical_council: doc.medical_council ?? '',
+                experience_years: doc.experience_years ?? null,
+                consultation_fee: doc.consultation_fee ?? null,
+                email: doc.email ?? null,
                 latitude: hosp.latitude,
                 longitude: hosp.longitude,
                 qualifications: [...doc.qualifications],
@@ -1848,9 +2059,12 @@ async function seedJaipur(db, options = {}) {
                     address_hi: `${hosp.name_hi}, ${hosp.address_hi}`,
                     pincode: hosp.pincode,
                     phone_1: hosp.phone_1,
-                    website: doc.website,
-                    registration_number: 'On file with Rajasthan Medical Council',
-                    medical_council: 'Rajasthan Medical Council',
+                    website: doc.profile_url ?? doc.website,
+                    registration_number: doc.registration_number ?? '',
+                    medical_council: doc.medical_council ?? '',
+                    experience_years: doc.experience_years ?? null,
+                    consultation_fee: doc.consultation_fee ?? null,
+                    email: doc.email ?? null,
                     latitude: hosp.latitude,
                     longitude: hosp.longitude,
                     qualifications: [...doc.qualifications],
@@ -1892,7 +2106,7 @@ async function seedJaipur(db, options = {}) {
                 .values({ doctorId: id, hospitalId })
                 .onConflictDoNothing();
         }
-        for (const bb of exports.jaipurBloodBanks) {
+        for (const bb of bankRecords) {
             const id = seedUuid(bb.record_key);
             const img = bankImages.get(bb.record_key);
             await tx
@@ -1913,6 +2127,7 @@ async function seedJaipur(db, options = {}) {
                 emergency_country_code: '+91',
                 emergency_phone: bb.emergency_phone,
                 website: bb.website,
+                email: bb.email ?? null,
                 image_url: img.url,
                 image_data: img.data,
                 image_revision: img.rev,
@@ -1940,6 +2155,7 @@ async function seedJaipur(db, options = {}) {
                     phone: bb.phone,
                     emergency_phone: bb.emergency_phone,
                     website: bb.website,
+                    email: bb.email ?? null,
                     image_url: img.url,
                     image_data: img.data,
                     image_revision: img.rev,
@@ -1960,12 +2176,16 @@ async function seedJaipur(db, options = {}) {
         return {
             departments: exports.jaipurDepartments.length,
             diseases: exports.jaipurDiseases.length,
-            hospitals: exports.jaipurHospitals.length,
-            doctors: exports.jaipurDoctors.length,
-            bloodBanks: exports.jaipurBloodBanks.length,
+            hospitals: hospitalRecords.length,
+            doctors: doctorRecords.length,
+            bloodBanks: bankRecords.length,
         };
     });
-    const wellness = await (0, seed_wellness_1.seedWellness)(db, { includeSessions: true, publish: true });
+    const wellness = await (0, seed_wellness_1.seedWellness)(db, {
+        includeSessions: true,
+        publish: true,
+        refresh: options.reset,
+    });
     return { ...summary, wellness };
 }
 async function main() {
@@ -1982,7 +2202,11 @@ async function main() {
 async function runPostgres(reset) {
     if (!process.env.DATABASE_URL)
         throw new Error('DATABASE_URL is required with --apply.');
-    const pool = new pg_1.Pool({ connectionString: process.env.DATABASE_URL, max: 1, connectionTimeoutMillis: 10_000 });
+    const pool = new pg_1.Pool({
+        connectionString: process.env.DATABASE_URL,
+        max: 1,
+        connectionTimeoutMillis: 10_000,
+    });
     try {
         return await seedJaipur((0, node_postgres_1.drizzle)({ client: pool, schema }), { reset });
     }
