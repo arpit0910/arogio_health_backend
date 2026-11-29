@@ -1,0 +1,2808 @@
+{
+  "Chair Mountain": {
+    "title_hi": "कुर्सी पर ताड़ासन",
+    "overview_en": "Chair Mountain is the seated version of Tadasana and the starting point for most chair practice. You sit tall with feet grounded and hands resting on the thighs, finding a steady, upright and relaxed posture.",
+    "overview_hi": "कुर्सी पर ताड़ासन, ताड़ासन का बैठकर किया जाने वाला रूप है और कुर्सी योग के ज़्यादातर अभ्यासों की शुरुआत इसी से होती है। इसमें आप पैरों को ज़मीन पर टिकाकर और हाथ जाँघों पर रखकर सीधे बैठते हैं, जिससे शरीर स्थिर, सीधा और शांत महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Ground the feet",
+        "title_hi": "पैरों को टिकाएँ",
+        "instruction_en": "Press all four corners of each foot gently into the floor. Keep knees roughly above the ankles.",
+        "instruction_hi": "दोनों पैरों के तलवों को हल्के से ज़मीन पर दबाएँ। घुटने लगभग टखनों के ऊपर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the spine",
+        "title_hi": "रीढ़ को लंबा करें",
+        "instruction_en": "Feel both sitting bones on the seat and let the crown of your head rise. Keep a gentle natural curve in the lower back.",
+        "instruction_hi": "दोनों बैठने की हड्डियों को सीट पर महसूस करें और सिर के ऊपरी हिस्से को ऊपर उठने दें। कमर में हल्का प्राकृतिक घुमाव बना रहने दें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Soften the shoulders",
+        "title_hi": "कंधों को ढीला छोड़ें",
+        "instruction_en": "Rest your hands on your thighs and let the shoulders drop away from the ears. Keep the chin level.",
+        "instruction_hi": "हाथों को जाँघों पर रखें और कंधों को कानों से दूर नीचे आने दें। ठुड्डी को सीधा रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally through the nose. Notice your body becoming steady and quiet.",
+        "instruction_hi": "इसी स्थिति में रुकें और नाक से सहज साँस लेते रहें। शरीर को स्थिर और शांत होते महसूस करें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Relax",
+        "title_hi": "आराम करें",
+        "instruction_en": "Let the body soften without slumping. Take one or two easy breaths before your next pose.",
+        "instruction_hi": "शरीर को ढीला छोड़ें, पर झुककर न बैठें। अगले आसन से पहले एक-दो सहज साँसें लें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Encourages an upright sitting posture and body awareness. It can help you notice and ease slouching during long periods of sitting, and it gives a calm, steady base for other chair poses.",
+    "benefits_hi": "यह सीधे बैठने की आदत और शरीर के प्रति जागरूकता को बढ़ावा देता है। लंबे समय तक बैठे रहने पर झुकने की आदत को पहचानने और कम करने में मदद कर सकता है, और दूसरे कुर्सी आसनों के लिए शांत, स्थिर आधार देता है।",
+    "cautions_en": "Suitable for most people. Use a stable chair without wheels. If you have a recent back injury or feel pain while sitting upright, keep the time short and check with your doctor or physiotherapist.",
+    "cautions_hi": "यह ज़्यादातर लोगों के लिए उपयुक्त है। बिना पहियों वाली स्थिर कुर्सी का उपयोग करें। अगर हाल में पीठ में चोट लगी हो या सीधे बैठने पर दर्द हो, तो समय कम रखें और अपने डॉक्टर या फ़िज़ियोथेरेपिस्ट से सलाह लें।",
+    "modifications_en": "If your feet do not reach the floor, place a folded blanket or block under them. A small cushion behind the lower back can help you sit tall without strain.",
+    "modifications_hi": "अगर पैर ज़मीन तक न पहुँचें, तो उनके नीचे मुड़ा हुआ कंबल या ब्लॉक रखें। कमर के पीछे छोटा तकिया रखने से बिना ज़ोर लगाए सीधे बैठना आसान होता है।",
+    "video": {
+      "id": "0CvK7pxHgDc",
+      "title": "Seated Mountain Pose / Tadasana - Chair yoga Tutorial",
+      "author": "GudVibes Yoga",
+      "match": "exact"
+    }
+  },
+  "Chair Upward Salute": {
+    "title_hi": "कुर्सी पर ऊर्ध्व हस्तासन",
+    "overview_en": "Chair Upward Salute is a seated reach in which both arms lift forward and up while the spine stays tall. It feels like a gentle wake-up stretch for the arms, shoulders and sides of the body.",
+    "overview_hi": "कुर्सी पर ऊर्ध्व हस्तासन बैठकर किया जाने वाला खिंचाव है, जिसमें रीढ़ सीधी रखते हुए दोनों हाथ आगे से ऊपर उठाए जाते हैं। यह हाथों, कंधों और शरीर की बगलों के लिए हल्का ताज़गी भरा खिंचाव लगता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Lengthen through the spine and rest your hands on your thighs. Keep your feet grounded.",
+        "instruction_hi": "रीढ़ को लंबा करें और हाथ जाँघों पर रखें। पैरों को ज़मीन पर टिकाए रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the arms",
+        "title_hi": "हाथ ऊपर उठाएँ",
+        "instruction_en": "Raise both arms forward and then upward, only as high as your shoulders comfortably allow. Palms can face each other.",
+        "instruction_hi": "दोनों हाथों को पहले आगे और फिर ऊपर उठाएँ, बस उतना जितना कंधे आराम से अनुमति दें। हथेलियाँ आमने-सामने रह सकती हैं।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align",
+        "title_hi": "संरेखण",
+        "instruction_en": "Keep the ribs relaxed rather than flaring forward. Let the shoulders stay away from the ears.",
+        "instruction_hi": "पसलियों को आगे की ओर उभरने न दें, उन्हें ढीला रखें। कंधों को कानों से दूर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling length along the sides of your body.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और शरीर की बगलों में लंबाई महसूस करें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Lower slowly",
+        "title_hi": "धीरे से नीचे लाएँ",
+        "instruction_en": "Bring the arms down slowly in front of you and rest the hands on the thighs.",
+        "instruction_hi": "हाथों को धीरे-धीरे सामने से नीचे लाएँ और जाँघों पर रखें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently stretches the arms, shoulders and side body and may help you feel more alert after sitting. It also encourages upright posture.",
+    "benefits_hi": "हाथों, कंधों और शरीर की बगलों में हल्का खिंचाव देता है और लंबे समय बैठने के बाद ताज़गी महसूस करा सकता है। यह सीधी मुद्रा को भी बढ़ावा देता है।",
+    "cautions_en": "Take care if you have shoulder pain, a recent shoulder injury or a frozen shoulder; lift only within a pain-free range. People with uncontrolled high blood pressure may prefer to keep the arms at shoulder height.",
+    "cautions_hi": "अगर कंधे में दर्द, हाल की चोट या फ़्रोज़न शोल्डर हो तो सावधानी रखें और केवल बिना दर्द वाली सीमा तक हाथ उठाएँ। अनियंत्रित उच्च रक्तचाप वाले लोग हाथ कंधे की ऊँचाई तक ही रखें।",
+    "modifications_en": "Lift one arm at a time, keep the elbows bent, or raise the arms only to shoulder height. You can also hold a light strap between the hands.",
+    "modifications_hi": "एक बार में एक हाथ उठाएँ, कोहनियाँ मोड़कर रखें या हाथ केवल कंधे की ऊँचाई तक उठाएँ। हाथों के बीच हल्का पट्टा भी पकड़ सकते हैं।",
+    "video": {
+      "id": "cWhB1AjllZk",
+      "title": "Urdhva Hastasana (Upward Salute) | Step-by-Step Yoga Tutorial & Benefits",
+      "author": "Shankara Ashtanga Yoga",
+      "match": "group"
+    }
+  },
+  "Chair Side Bend": {
+    "title_hi": "कुर्सी पर पार्श्व ताड़ासन",
+    "overview_en": "Chair Side Bend is a seated side stretch in which one arm reaches up and over while both sitting bones stay on the seat. It creates a long, open feeling along one side of the waist and ribs.",
+    "overview_hi": "कुर्सी पर पार्श्व ताड़ासन बैठकर बगल का खिंचाव है, जिसमें दोनों बैठने की हड्डियाँ सीट पर रखते हुए एक हाथ ऊपर और बगल की ओर जाता है। इससे कमर और पसलियों की एक ओर लंबा और खुला एहसास होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Anchor the hips",
+        "title_hi": "कूल्हों को टिकाएँ",
+        "instruction_en": "Press both sitting bones evenly into the seat. Rest your left hand on the side of the seat.",
+        "instruction_hi": "दोनों बैठने की हड्डियों को सीट पर बराबर दबाएँ। बायाँ हाथ सीट के किनारे पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach and bend",
+        "title_hi": "हाथ उठाकर झुकें",
+        "instruction_en": "Raise your right arm up, then arc gently to the left. Keep the bend small and the chest facing forward.",
+        "instruction_hi": "दायाँ हाथ ऊपर उठाएँ, फिर धीरे से बाईं ओर झुकें। झुकाव थोड़ा रखें और छाती सामने की ओर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling the stretch along the right side of your body.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और शरीर की दाईं ओर खिंचाव महसूस करें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return to upright and lower the arm. Repeat with the left arm reaching over to the right.",
+        "instruction_hi": "सीधे होकर हाथ नीचे लाएँ। अब बाएँ हाथ को ऊपर उठाकर दाईं ओर झुकें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the side body, waist and shoulders and may make breathing feel more spacious. It offers a simple break from long periods of sitting.",
+    "benefits_hi": "शरीर की बगलों, कमर और कंधों में हल्का खिंचाव देता है और साँस को ज़्यादा खुला महसूस करा सकता है। लंबे समय बैठने के बीच यह आसान विराम देता है।",
+    "cautions_en": "Keep the movement small if you have back pain, a recent spinal or abdominal surgery, or shoulder problems. Stop if you feel pinching in the lower back or dizziness.",
+    "cautions_hi": "अगर पीठ में दर्द हो, हाल में रीढ़ या पेट की सर्जरी हुई हो या कंधे की समस्या हो, तो हलचल कम रखें। कमर में चुभन या चक्कर महसूस हो तो रुक जाएँ।",
+    "modifications_en": "Keep the lifted hand on your head or shoulder instead of overhead, or simply slide one hand down the side of the chair.",
+    "modifications_hi": "उठे हुए हाथ को सिर के ऊपर ले जाने की बजाय सिर या कंधे पर रखें, या केवल एक हाथ को कुर्सी की बगल में नीचे की ओर सरकाएँ।",
+    "video": {
+      "id": "f-7Eeu4xeZc",
+      "title": "Seated Side Bend / Crescent pose. Chair yoga Tutorial",
+      "author": "GudVibes Yoga",
+      "match": "exact"
+    }
+  },
+  "Chair Forward Fold": {
+    "title_hi": "कुर्सी पर उत्तानासन",
+    "overview_en": "Chair Forward Fold is a gentle seated forward bend. With feet wide for balance, you tip forward from the hips and rest your forearms on your thighs, letting the back lengthen and the head relax.",
+    "overview_hi": "कुर्सी पर उत्तानासन बैठकर किया जाने वाला हल्का आगे झुकने का आसन है। संतुलन के लिए पैर चौड़े रखकर आप कूल्हों से आगे झुकते हैं और कोहनियों को जाँघों पर टिकाते हैं, जिससे पीठ लंबी होती है और सिर ढीला होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Widen the feet",
+        "title_hi": "पैरों को चौड़ा करें",
+        "instruction_en": "Step your feet a little wider than your hips so you feel stable.",
+        "instruction_hi": "पैरों को कूल्हों से थोड़ा ज़्यादा चौड़ा रखें ताकि आप स्थिर महसूस करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hinge forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Keeping the back long, tip slightly forward from the hips. Rest your forearms on your thighs.",
+        "instruction_hi": "पीठ को लंबा रखते हुए कूल्हों से थोड़ा आगे झुकें। कोहनियों और बाँहों को जाँघों पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Relax the neck",
+        "title_hi": "गर्दन ढीली छोड़ें",
+        "instruction_en": "Let your head and neck follow the line of the spine without dropping too low.",
+        "instruction_hi": "सिर और गर्दन को रीढ़ की सीध में रहने दें, बहुत नीचे न गिराएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here and breathe naturally, letting the back of the body soften.",
+        "instruction_hi": "यहीं रुकें और सहज साँस लें, शरीर के पिछले हिस्से को ढीला होने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rise slowly",
+        "title_hi": "धीरे से ऊपर आएँ",
+        "instruction_en": "Press your hands into your thighs and slowly walk yourself back up to sitting, lifting the head last.",
+        "instruction_hi": "हाथों को जाँघों पर दबाएँ और धीरे-धीरे बैठने की स्थिति में लौटें, सिर सबसे अंत में उठाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the back and the backs of the legs and may feel calming. It is an accessible alternative to a standing forward fold.",
+    "benefits_hi": "पीठ और पैरों के पिछले हिस्से में हल्का खिंचाव देता है और मन को शांत महसूस करा सकता है। खड़े होकर आगे झुकने का यह आसान विकल्प है।",
+    "cautions_en": "Avoid or keep very shallow if you have glaucoma, recent eye surgery, uncontrolled high blood pressure, a disc problem, or feel dizzy when the head is low. Pregnant women should keep the feet wide and the fold small.",
+    "cautions_hi": "ग्लूकोमा, हाल की आँख की सर्जरी, अनियंत्रित उच्च रक्तचाप, डिस्क की समस्या हो या सिर नीचे करने पर चक्कर आते हों, तो इससे बचें या बहुत कम झुकें। गर्भवती महिलाएँ पैर चौड़े रखें और कम झुकें।",
+    "modifications_en": "Keep your hands on your knees and lean only slightly. You can rest your forearms on a pillow on your lap or on a table in front of you.",
+    "modifications_hi": "हाथ घुटनों पर रखकर बस थोड़ा झुकें। गोद में तकिया रखकर या सामने मेज़ पर कोहनियाँ टिका सकते हैं।",
+    "video": {
+      "id": "5n35h75wtug",
+      "title": "Chair Yoga Uttanasana / Forward Fold Pose modifications and tutorial",
+      "author": "Jai Bhakti Yoga",
+      "match": "exact"
+    }
+  },
+  "Chair Seated Twist": {
+    "title_hi": "कुर्सी पर भारद्वाजासन",
+    "overview_en": "Chair Seated Twist is a gentle rotation of the spine done sitting tall on a chair. You turn the chest toward one side, keeping the hips steady, and feel a soft wringing through the middle and upper back.",
+    "overview_hi": "कुर्सी पर भारद्वाजासन कुर्सी पर सीधे बैठकर रीढ़ को हल्का घुमाने वाला आसन है। कूल्हों को स्थिर रखते हुए आप छाती को एक ओर मोड़ते हैं और पीठ के बीच और ऊपरी हिस्से में हल्का मरोड़ महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen first",
+        "title_hi": "पहले लंबा करें",
+        "instruction_en": "Sit tall and lift through the crown of the head. Keep knees pointing forward.",
+        "instruction_hi": "सीधे बैठें और सिर के ऊपरी हिस्से से ऊपर उठें। घुटने सामने की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn to the right",
+        "title_hi": "दाईं ओर मुड़ें",
+        "instruction_en": "Place your left hand on your right knee and your right hand on the seat beside you. Turn your chest a little to the right without pulling on the chair.",
+        "instruction_hi": "बायाँ हाथ दाएँ घुटने पर और दायाँ हाथ बगल में सीट पर रखें। कुर्सी को खींचे बिना छाती को थोड़ा दाईं ओर मोड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep both hips level and breathe naturally. Let the head follow the chest gently.",
+        "instruction_hi": "दोनों कूल्हे बराबर रखें और सहज साँस लें। सिर को धीरे से छाती के साथ मुड़ने दें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Unwind slowly to the centre, then repeat the twist to the left.",
+        "instruction_hi": "धीरे-धीरे बीच में लौटें, फिर बाईं ओर यही मोड़ दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently mobilises the spine and may ease stiffness in the back and shoulders from long sitting. Many people find it refreshing and calming.",
+    "benefits_hi": "रीढ़ को हल्की गतिशीलता देता है और लंबे समय बैठने से पीठ और कंधों की जकड़न कम करने में मदद कर सकता है। बहुत से लोगों को यह ताज़गी भरा और शांतिदायक लगता है।",
+    "cautions_en": "Keep the twist small or skip it if you have a disc problem, recent back or abdominal surgery, osteoporosis of the spine, or are pregnant (twist only from the upper back, never compress the belly). Stop if you feel sharp pain.",
+    "cautions_hi": "डिस्क की समस्या, हाल की पीठ या पेट की सर्जरी, रीढ़ में ऑस्टियोपोरोसिस या गर्भावस्था में मोड़ कम रखें या न करें (गर्भावस्था में केवल ऊपरी पीठ से मुड़ें, पेट को न दबाएँ)। तेज़ दर्द हो तो रुक जाएँ।",
+    "modifications_en": "Keep both hands on your thighs and turn only the shoulders and head. You can also sit sideways on the chair and hold the backrest lightly for guidance.",
+    "modifications_hi": "दोनों हाथ जाँघों पर रखकर केवल कंधे और सिर मोड़ें। कुर्सी पर तिरछा बैठकर पीठ के सहारे को हल्के से पकड़कर भी कर सकते हैं।",
+    "video": {
+      "id": "UwzukV3Y0vU",
+      "title": "3 Minute Yoga Pose - Chair Twist",
+      "author": "Floating Yoga School",
+      "match": "exact"
+    }
+  },
+  "Chair Cat": {
+    "title_hi": "कुर्सी पर मार्जरी आसन",
+    "overview_en": "Chair Cat is the seated version of the cat stretch. With hands on the thighs, you round the middle back a little and lower the gaze, feeling a gentle opening across the upper back.",
+    "overview_hi": "कुर्सी पर मार्जरी आसन, बिल्ली मुद्रा का बैठकर किया जाने वाला रूप है। हाथ जाँघों पर रखकर आप पीठ के बीच के हिस्से को थोड़ा गोल करते हैं और नज़र नीचे करते हैं, जिससे ऊपरी पीठ में हल्का खुलापन महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hands on thighs",
+        "title_hi": "हाथ जाँघों पर",
+        "instruction_en": "Rest your palms on your thighs or knees and sit tall.",
+        "instruction_hi": "हथेलियाँ जाँघों या घुटनों पर रखें और सीधे बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Round the back",
+        "title_hi": "पीठ गोल करें",
+        "instruction_en": "Gently draw the belly in and let the middle back round backward. Let your gaze lower toward your lap.",
+        "instruction_hi": "पेट को हल्का अंदर खींचें और पीठ के बीच के हिस्से को पीछे की ओर गोल होने दें। नज़र गोद की ओर नीचे करें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Widen the shoulders",
+        "title_hi": "कंधे फैलाएँ",
+        "instruction_en": "Let the shoulder blades spread apart, feeling the upper back open.",
+        "instruction_hi": "कंधे की हड्डियों को एक-दूसरे से दूर फैलने दें और ऊपरी पीठ खुलती महसूस करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, or move slowly in and out of the shape with your breath.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें, या साँस के साथ धीरे-धीरे इस मुद्रा में आते-जाते रहें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Return upright",
+        "title_hi": "सीधे लौटें",
+        "instruction_en": "Slowly rebuild a tall spine, stacking from the lower back up to the head.",
+        "instruction_hi": "धीरे-धीरे कमर से सिर तक रीढ़ को फिर से सीधा करें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently mobilises the spine and stretches the upper back and shoulders. It is often paired with Chair Cow as a simple warm-up for the back.",
+    "benefits_hi": "रीढ़ को हल्की गतिशीलता देता है और ऊपरी पीठ व कंधों में खिंचाव लाता है। पीठ को गर्म करने के लिए इसे अक्सर कुर्सी पर बितिलासन के साथ किया जाता है।",
+    "cautions_en": "Move gently if you have a neck injury, disc problem or osteoporosis; keep the rounding small and avoid forcing the head down. Stop if movement causes pain.",
+    "cautions_hi": "गर्दन की चोट, डिस्क की समस्या या ऑस्टियोपोरोसिस हो तो धीरे से करें, पीठ कम गोल करें और सिर को ज़बरदस्ती नीचे न करें। दर्द हो तो रुक जाएँ।",
+    "modifications_en": "Keep the head level and round only the upper back slightly. You can hold a cushion against your belly for a gentler shape.",
+    "modifications_hi": "सिर सीधा रखें और केवल ऊपरी पीठ को थोड़ा गोल करें। हल्के अभ्यास के लिए पेट के सामने तकिया पकड़ सकते हैं।",
+    "video": {
+      "id": "M8c9LByNEtY",
+      "title": "Chair Yoga: How to do Cat & Cow Poses",
+      "author": "Yoga with Zelinda",
+      "match": "exact"
+    }
+  },
+  "Chair Cow": {
+    "title_hi": "कुर्सी पर बितिलासन",
+    "overview_en": "Chair Cow is the seated version of the cow stretch. With hands on the thighs, you gently lift the chest forward and up while keeping the head level, creating a soft opening across the front of the body.",
+    "overview_hi": "कुर्सी पर बितिलासन, गाय मुद्रा का बैठकर किया जाने वाला रूप है। हाथ जाँघों पर रखकर आप सिर को सीधा रखते हुए छाती को हल्का आगे और ऊपर उठाते हैं, जिससे शरीर के सामने वाले हिस्से में खुलापन आता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hands on thighs",
+        "title_hi": "हाथ जाँघों पर",
+        "instruction_en": "Rest your palms on your thighs and sit near the front half of the seat.",
+        "instruction_hi": "हथेलियाँ जाँघों पर रखें और सीट के आगे वाले हिस्से में बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the chest",
+        "title_hi": "छाती उठाएँ",
+        "instruction_en": "Gently draw the chest forward and up, letting the lower back curve slightly. Keep the head level.",
+        "instruction_hi": "छाती को धीरे से आगे और ऊपर उठाएँ और कमर को हल्का घुमाव लेने दें। सिर सीधा रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Draw shoulders back",
+        "title_hi": "कंधे पीछे लें",
+        "instruction_en": "Let the shoulder blades move gently toward each other and down the back.",
+        "instruction_hi": "कंधे की हड्डियों को धीरे से एक-दूसरे की ओर और नीचे जाने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, or flow slowly between Cow and Cat with your breath.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें, या साँस के साथ धीरे-धीरे गाय और बिल्ली मुद्रा के बीच आते-जाते रहें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Return to neutral",
+        "title_hi": "सामान्य स्थिति में लौटें",
+        "instruction_en": "Relax back to a tall, neutral spine with hands resting.",
+        "instruction_hi": "हाथ टिकाए हुए सीधी, सामान्य रीढ़ की स्थिति में लौटें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently opens the chest and front of the shoulders and counters a slouched sitting posture. It warms up the spine together with Chair Cat.",
+    "benefits_hi": "छाती और कंधों के आगे के हिस्से को हल्का खोलता है और झुककर बैठने की आदत के उलट काम करता है। कुर्सी पर मार्जरी आसन के साथ यह रीढ़ को गर्म करता है।",
+    "cautions_en": "Keep the arch small if you have lower back pain, spondylolisthesis or a neck injury. Avoid tipping the head back.",
+    "cautions_hi": "कमर दर्द, स्पॉन्डिलोलिस्थेसिस या गर्दन की चोट हो तो कमर का घुमाव कम रखें। सिर को पीछे न झुकाएँ।",
+    "modifications_en": "Lift the chest only slightly and keep the back supported by the chair. Hold the sides of the seat if you want more stability.",
+    "modifications_hi": "छाती को केवल थोड़ा उठाएँ और पीठ को कुर्सी का सहारा रहने दें। ज़्यादा स्थिरता के लिए सीट के किनारे पकड़ें।",
+    "video": {
+      "id": "M8c9LByNEtY",
+      "title": "Chair Yoga: How to do Cat & Cow Poses",
+      "author": "Yoga with Zelinda",
+      "match": "exact"
+    }
+  },
+  "Chair Tree": {
+    "title_hi": "कुर्सी पर वृक्षासन",
+    "overview_en": "Chair Tree is a seated, supported take on Tree Pose. Holding the chair for balance, you turn one knee outward with the toes touching the floor, creating a light hip opening and a sense of steadiness.",
+    "overview_hi": "कुर्सी पर वृक्षासन, वृक्षासन का बैठकर और सहारे से किया जाने वाला रूप है। संतुलन के लिए कुर्सी पकड़कर आप एक घुटने को बाहर की ओर घुमाते हैं और पंजे ज़मीन पर रखते हैं, जिससे कूल्हे में हल्का खुलापन और स्थिरता का एहसास होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold the chair",
+        "title_hi": "कुर्सी पकड़ें",
+        "instruction_en": "Hold the sides of the seat lightly with both hands and sit tall.",
+        "instruction_hi": "दोनों हाथों से सीट के किनारों को हल्के से पकड़ें और सीधे बैठें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Turn the right knee out",
+        "title_hi": "दायाँ घुटना बाहर घुमाएँ",
+        "instruction_en": "Slide your right heel toward the left ankle and let the right knee open outward. Keep the right toes touching the floor.",
+        "instruction_hi": "दाईं एड़ी को बाएँ टखने की ओर सरकाएँ और दाएँ घुटने को बाहर की ओर खुलने दें। दाएँ पंजे ज़मीन को छूते रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the spine tall and breathe naturally. If steady, bring the palms together at the chest.",
+        "instruction_hi": "रीढ़ सीधी रखें और सहज साँस लें। स्थिर महसूस हो तो हथेलियाँ छाती के सामने जोड़ लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return the right foot to the floor, then repeat with the left knee turning out.",
+        "instruction_hi": "दायाँ पैर वापस ज़मीन पर रखें, फिर बाएँ घुटने को बाहर घुमाकर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Offers a gentle hip opening and practises focus and steadiness without the challenge of standing balance.",
+    "benefits_hi": "कूल्हों में हल्का खुलापन देता है और खड़े होकर संतुलन की चुनौती के बिना ध्यान और स्थिरता का अभ्यास कराता है।",
+    "cautions_en": "Take care with knee or hip pain, recent hip replacement (follow your surgeon's movement limits) or groin strain. Keep the knee opening small and pain-free.",
+    "cautions_hi": "घुटने या कूल्हे में दर्द, हाल ही में कूल्हा बदलवाने (सर्जन द्वारा बताई गई सीमा मानें) या जाँघ के अंदरूनी हिस्से में खिंचाव होने पर सावधानी रखें। घुटने को कम और बिना दर्द के खोलें।",
+    "modifications_en": "Keep both hands on the chair the whole time, and open the knee only a little. A standing version can be done later with one hand on the chair back.",
+    "modifications_hi": "पूरे समय दोनों हाथ कुर्सी पर रखें और घुटने को केवल थोड़ा खोलें। बाद में कुर्सी की पीठ पर एक हाथ रखकर खड़े होकर भी किया जा सकता है।",
+    "video": {
+      "id": "NhzWnw1D15M",
+      "title": "Chair Yoga | Tree Pose for Core and Balance, Vrksasana",
+      "author": "Move with Marcia",
+      "match": "exact"
+    }
+  },
+  "Chair Warrior I": {
+    "title_hi": "कुर्सी पर वीरभद्रासन १",
+    "overview_en": "Chair Warrior I is a seated version of the classic lunge-like warrior. Sitting sideways, one leg stays bent in front while the other reaches back, giving a stretch to the front of the back hip with the chair carrying your weight.",
+    "overview_hi": "कुर्सी पर वीरभद्रासन १, प्रसिद्ध योद्धा मुद्रा का बैठकर किया जाने वाला रूप है। कुर्सी पर तिरछा बैठकर एक पैर आगे मुड़ा रहता है और दूसरा पीछे जाता है, जिससे पीछे वाले कूल्हे के आगे के हिस्से में खिंचाव आता है और वज़न कुर्सी पर रहता है।",
+    "steps": [
+      {
+        "title_en": "Sit sideways",
+        "title_hi": "तिरछा बैठें",
+        "instruction_en": "Sit on a sturdy chair turned so that your right thigh rests on the seat and the left hip is near the edge.",
+        "instruction_hi": "मज़बूत कुर्सी पर इस तरह तिरछा बैठें कि दाईं जाँघ सीट पर रहे और बायाँ कूल्हा किनारे के पास हो।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Set the legs",
+        "title_hi": "पैरों की स्थिति",
+        "instruction_en": "Keep your right foot firm with the knee over the ankle. Slide your left leg back and rest on the ball of the foot.",
+        "instruction_hi": "दायाँ पैर मज़बूती से टिकाएँ और घुटना टखने के ऊपर रखें। बायाँ पैर पीछे सरकाएँ और पंजे के आगे के हिस्से पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Square the chest",
+        "title_hi": "छाती सामने करें",
+        "instruction_en": "Bring both hands to your waist and face your chest forward over the front leg. Lengthen the spine.",
+        "instruction_hi": "दोनों हाथ कमर पर रखें और छाती को आगे वाले पैर की दिशा में सामने करें। रीढ़ को लंबा करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths. If steady, raise your arms forward and up.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें। स्थिर महसूस हो तो हाथ आगे से ऊपर उठाएँ।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the arms, bring the back leg forward, turn to face the other way and repeat.",
+        "instruction_hi": "हाथ नीचे लाएँ, पिछला पैर आगे लाएँ, दूसरी दिशा में मुड़ें और दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Builds leg strength and stretches the front of the hips in a supported way. It brings the shape of Warrior I to people who cannot comfortably lunge while standing.",
+    "benefits_hi": "सहारे के साथ पैरों की ताक़त बढ़ाता है और कूल्हों के आगे के हिस्से को खींचता है। जो लोग खड़े होकर लंज नहीं कर पाते, उन्हें वीरभद्रासन १ की मुद्रा का अनुभव कराता है।",
+    "cautions_en": "Take care with knee, hip or ankle problems, and keep the back leg short if the hip feels strained. Make sure the chair cannot slide.",
+    "cautions_hi": "घुटने, कूल्हे या टखने की समस्या में सावधानी रखें और कूल्हे में ज़ोर लगे तो पिछला पैर कम पीछे ले जाएँ। ध्यान रखें कि कुर्सी फिसले नहीं।",
+    "modifications_en": "Keep the back knee bent and the hands on the chair or thighs. Simply turning the chest and lifting the arms while sitting forward also works.",
+    "modifications_hi": "पिछला घुटना मुड़ा रहने दें और हाथ कुर्सी या जाँघों पर रखें। सामान्य रूप से आगे बैठकर केवल छाती मोड़कर हाथ उठाना भी ठीक है।",
+    "video": {
+      "id": "ost5GmowW2g",
+      "title": "Chair Yoga | Warrior One Pose",
+      "author": "Move with Marcia",
+      "match": "exact"
+    }
+  },
+  "Chair Warrior II": {
+    "title_hi": "कुर्सी पर वीरभद्रासन २",
+    "overview_en": "Chair Warrior II brings the wide, open shape of Warrior II onto a chair. With the hips supported, you face along a bent front leg, extend the back leg and, if steady, open your arms to the sides.",
+    "overview_hi": "कुर्सी पर वीरभद्रासन २, वीरभद्रासन २ की चौड़ी और खुली मुद्रा को कुर्सी पर लाता है। कूल्हों को सहारा देकर आप मुड़े हुए अगले पैर की दिशा में देखते हैं, पिछला पैर फैलाते हैं और स्थिर हों तो हाथों को दोनों ओर खोलते हैं।",
+    "steps": [
+      {
+        "title_en": "Sit sideways",
+        "title_hi": "तिरछा बैठें",
+        "instruction_en": "Sit with your right thigh on the seat and your right knee pointing over your right toes.",
+        "instruction_hi": "दाईं जाँघ सीट पर रखकर बैठें और दायाँ घुटना दाएँ पंजों की दिशा में रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Extend the back leg",
+        "title_hi": "पिछला पैर फैलाएँ",
+        "instruction_en": "Stretch your left leg out to the side and behind, with the left foot flat and toes turned slightly in.",
+        "instruction_hi": "बाएँ पैर को बगल और पीछे की ओर फैलाएँ, बायाँ तलवा ज़मीन पर रखें और पंजे थोड़े अंदर की ओर।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Open the arms",
+        "title_hi": "हाथ खोलें",
+        "instruction_en": "Only if you feel steady, open your arms to shoulder height, front arm over the front leg.",
+        "instruction_hi": "केवल स्थिर महसूस होने पर हाथों को कंधे की ऊँचाई तक खोलें, आगे वाला हाथ आगे वाले पैर के ऊपर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the torso upright over the hips and gaze over the front hand. Breathe naturally.",
+        "instruction_hi": "धड़ को कूल्हों के ऊपर सीधा रखें और आगे वाले हाथ के ऊपर देखें। सहज साँस लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the arms, return to centre, then set up and repeat facing the left side.",
+        "instruction_hi": "हाथ नीचे लाएँ, बीच में लौटें, फिर बाईं ओर मुँह करके दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the legs, opens the hips and chest, and builds stamina with the chair taking most of the body weight.",
+    "benefits_hi": "पैरों को मज़बूत करता है, कूल्हों और छाती को खोलता है, और वज़न का ज़्यादातर हिस्सा कुर्सी पर रहने से सहनशक्ति बढ़ाता है।",
+    "cautions_en": "Take care with knee or hip pain and recent hip surgery. Lower the arms if your shoulders tire or you have high blood pressure. Use a non-slip chair.",
+    "cautions_hi": "घुटने या कूल्हे में दर्द और हाल की कूल्हे की सर्जरी में सावधानी रखें। कंधे थकें या उच्च रक्तचाप हो तो हाथ नीचे रखें। न फिसलने वाली कुर्सी का उपयोग करें।",
+    "modifications_en": "Keep the hands on the waist or the chair seat, and shorten the back leg. You may simply sit forward and open the arms.",
+    "modifications_hi": "हाथ कमर या सीट पर रखें और पिछला पैर कम फैलाएँ। चाहें तो सामान्य रूप से आगे बैठकर केवल हाथ खोलें।",
+    "video": {
+      "id": "flxNw-xXeME",
+      "title": "Chair Yoga: Warrior 1 & Warrior 2",
+      "author": "Donna Freeman",
+      "match": "exact"
+    }
+  },
+  "Chair Reverse Warrior": {
+    "title_hi": "कुर्सी पर विपरीत वीरभद्रासन",
+    "overview_en": "Chair Reverse Warrior starts from supported Warrior II on a chair. The back hand stays low while the front hand reaches up and slightly back, giving a gentle side stretch along the front-leg side of the body.",
+    "overview_hi": "कुर्सी पर विपरीत वीरभद्रासन, कुर्सी पर सहारे वाले वीरभद्रासन २ से शुरू होता है। पिछला हाथ नीचे रहता है और अगला हाथ ऊपर व थोड़ा पीछे जाता है, जिससे अगले पैर वाली ओर शरीर में हल्का बगल का खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Start in Chair Warrior II",
+        "title_hi": "कुर्सी वीरभद्रासन २ से शुरू करें",
+        "instruction_en": "Set up Chair Warrior II facing right, with the right knee bent and the left leg extended.",
+        "instruction_hi": "दाईं ओर मुँह करके कुर्सी पर वीरभद्रासन २ बनाएँ, दायाँ घुटना मुड़ा और बायाँ पैर फैला हुआ।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Lower the back hand",
+        "title_hi": "पिछला हाथ नीचे करें",
+        "instruction_en": "Rest your left hand lightly on your left thigh or the seat.",
+        "instruction_hi": "बायाँ हाथ हल्के से बाईं जाँघ या सीट पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach up",
+        "title_hi": "ऊपर खिंचें",
+        "instruction_en": "Lift your right arm up and arc it gently back. Keep the front knee steady.",
+        "instruction_hi": "दायाँ हाथ ऊपर उठाएँ और धीरे से पीछे की ओर झुकाएँ। अगला घुटना स्थिर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, feeling length in the right side of the body.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें और शरीर की दाईं ओर लंबाई महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return to Warrior II, come to centre, and repeat facing the left.",
+        "instruction_hi": "वीरभद्रासन २ में लौटें, बीच में आएँ और बाईं ओर मुँह करके दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the side body and shoulders while the legs stay engaged. It can feel energising and opening.",
+    "benefits_hi": "पैरों को सक्रिय रखते हुए शरीर की बगलों और कंधों को खींचता है। यह ऊर्जा देने वाला और खुला महसूस करा सकता है।",
+    "cautions_en": "Keep the reach small if you have shoulder injuries, lower back pain or neck problems (keep the gaze forward). Take care with knee or hip pain.",
+    "cautions_hi": "कंधे की चोट, कमर दर्द या गर्दन की समस्या हो तो कम खिंचें (नज़र सामने रखें)। घुटने या कूल्हे के दर्द में सावधानी रखें।",
+    "modifications_en": "Rest the lifted hand on your head or keep it at shoulder height. Keep both feet close to the chair.",
+    "modifications_hi": "उठे हुए हाथ को सिर पर रखें या कंधे की ऊँचाई तक रखें। दोनों पैर कुर्सी के पास रखें।",
+    "video": {
+      "id": "38z5F2oEGiU",
+      "title": "Chair Yoga Reverse Warrior | Gentle Side Stretch for Seniors & Beginners",
+      "author": "Yoga ETC with Tina",
+      "match": "exact"
+    }
+  },
+  "Chair Side Angle": {
+    "title_hi": "कुर्सी पर उत्थित पार्श्वकोणासन",
+    "overview_en": "Chair Side Angle comes from supported Warrior II on a chair. The near forearm rests on the front thigh while the chest widens and the top arm reaches, giving a long stretch from the back foot to the fingertips.",
+    "overview_hi": "कुर्सी पर उत्थित पार्श्वकोणासन, कुर्सी पर सहारे वाले वीरभद्रासन २ से बनता है। पास वाली कोहनी आगे की जाँघ पर टिकती है, छाती खुलती है और ऊपर वाला हाथ फैलता है, जिससे पिछले पैर से उँगलियों तक लंबा खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Start in Chair Warrior II",
+        "title_hi": "कुर्सी वीरभद्रासन २ से शुरू करें",
+        "instruction_en": "Set up Chair Warrior II facing right, with the right thigh supported on the seat.",
+        "instruction_hi": "दाईं ओर मुँह करके कुर्सी पर वीरभद्रासन २ बनाएँ, दाईं जाँघ सीट पर टिकी रहे।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Rest the forearm",
+        "title_hi": "कोहनी टिकाएँ",
+        "instruction_en": "Lean to the right and rest your right forearm on your right thigh.",
+        "instruction_hi": "दाईं ओर झुकें और दाईं बाँह को दाईं जाँघ पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Widen the chest",
+        "title_hi": "छाती खोलें",
+        "instruction_en": "Turn the chest slightly toward the ceiling. Reach your left arm up or over your ear.",
+        "instruction_hi": "छाती को थोड़ा ऊपर की ओर घुमाएँ। बायाँ हाथ ऊपर या कान के ऊपर से आगे फैलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths with the back leg active and the neck relaxed.",
+        "instruction_hi": "पिछले पैर को सक्रिय और गर्दन को ढीला रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Press into the thigh to come up, return to centre and repeat facing left.",
+        "instruction_hi": "जाँघ पर दबाव देकर ऊपर आएँ, बीच में लौटें और बाईं ओर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the side body, hips and legs and builds leg strength with full support from the chair.",
+    "benefits_hi": "कुर्सी के पूरे सहारे के साथ शरीर की बगलों, कूल्हों और पैरों को खींचता है और पैरों की ताक़त बढ़ाता है।",
+    "cautions_en": "Take care with shoulder, neck, hip or knee problems. Keep the gaze down or forward if turning the head strains the neck.",
+    "cautions_hi": "कंधे, गर्दन, कूल्हे या घुटने की समस्या में सावधानी रखें। सिर घुमाने से गर्दन पर ज़ोर पड़े तो नज़र नीचे या सामने रखें।",
+    "modifications_en": "Keep the top hand on the waist, and shorten the back leg. You can place a pillow on the thigh to rest the forearm.",
+    "modifications_hi": "ऊपर वाला हाथ कमर पर रखें और पिछला पैर कम फैलाएँ। कोहनी टिकाने के लिए जाँघ पर तकिया रख सकते हैं।",
+    "video": {
+      "id": "sHfe_eVvfkc",
+      "title": "Chair Extended Side Angle (Utthita Parsvakonasana)",
+      "author": "Yogaia - Online Workouts, Yoga & Meditation",
+      "match": "exact"
+    }
+  },
+  "Chair Figure Four": {
+    "title_hi": "कुर्सी पर फ़िगर फ़ोर खिंचाव",
+    "overview_en": "Chair Figure Four is a seated hip stretch in which one ankle rests across the opposite thigh, forming the shape of the number four. It creates a gentle stretch in the outer hip and buttock.",
+    "overview_hi": "कुर्सी पर फ़िगर फ़ोर खिंचाव, बैठकर किया जाने वाला कूल्हे का खिंचाव है, जिसमें एक टखना दूसरी जाँघ के ऊपर रखा जाता है और पैर अंग्रेज़ी के चार अंक जैसा आकार बनाते हैं। इससे कूल्हे के बाहरी हिस्से और नितंब में हल्का खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Cross the ankle",
+        "title_hi": "टखना रखें",
+        "instruction_en": "Lift your right foot and rest the right ankle across your left thigh, just above the knee, only if comfortable.",
+        "instruction_hi": "दायाँ पैर उठाएँ और दाएँ टखने को बाएँ घुटने के ठीक ऊपर जाँघ पर रखें, केवल तभी जब आरामदायक हो।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Settle the hands",
+        "title_hi": "हाथ टिकाएँ",
+        "instruction_en": "Leave your hands beside your hips on the seat. Keep the right foot flexed to protect the knee.",
+        "instruction_hi": "हाथ कूल्हों के बगल में सीट पर रखें। घुटने की सुरक्षा के लिए दाएँ पंजे को ऊपर की ओर मोड़े रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Sit tall and breathe naturally. For more stretch, lean forward slightly with a long back.",
+        "instruction_hi": "सीधे बैठें और सहज साँस लें। ज़्यादा खिंचाव के लिए पीठ लंबी रखकर थोड़ा आगे झुकें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Uncross slowly, place both feet down, then repeat with the left ankle on the right thigh.",
+        "instruction_hi": "धीरे से पैर हटाएँ, दोनों पैर नीचे रखें, फिर बाएँ टखने को दाईं जाँघ पर रखकर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the outer hips and buttocks, which can feel tight after long sitting or walking.",
+    "benefits_hi": "कूल्हों के बाहरी हिस्से और नितंबों को हल्का खींचता है, जो लंबे समय बैठने या चलने के बाद जकड़े महसूस हो सकते हैं।",
+    "cautions_en": "Skip or modify if you have knee pain, a knee or hip replacement (check your surgeon's limits on crossing the legs) or sharp pain in the hip. Never press down on the knee.",
+    "cautions_hi": "घुटने में दर्द, घुटना या कूल्हा बदलवाने (पैर क्रॉस करने के बारे में सर्जन की सलाह लें) या कूल्हे में तेज़ दर्द हो तो न करें या बदलाव करें। घुटने पर कभी दबाव न डालें।",
+    "modifications_en": "Rest the ankle on the shin or knee instead of the thigh, or simply let the knee open out with the foot on the floor.",
+    "modifications_hi": "टखने को जाँघ की बजाय पिंडली या घुटने पर रखें, या पैर ज़मीन पर रखकर केवल घुटने को बाहर खुलने दें।",
+    "video": {
+      "id": "w-ktVNGHTuo",
+      "title": "Seated Figure Four Stretch",
+      "author": "Body Within, Inc",
+      "match": "exact"
+    }
+  },
+  "Chair Eagle Arms": {
+    "title_hi": "कुर्सी पर गरुड़ासन भुजा",
+    "overview_en": "Chair Eagle Arms uses the arm position of Garudasana while sitting. The upper arms cross into a loose self-hug, gently stretching the space between the shoulder blades.",
+    "overview_hi": "कुर्सी पर गरुड़ासन भुजा में बैठकर गरुड़ासन वाली हाथों की स्थिति बनाई जाती है। ऊपरी बाँहें एक-दूसरे पर क्रॉस होकर ढीला-सा खुद को गले लगाने जैसा आकार बनाती हैं, जिससे कंधे की हड्डियों के बीच हल्का खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Cross the arms",
+        "title_hi": "बाँहें क्रॉस करें",
+        "instruction_en": "Reach your arms forward and cross the right upper arm over the left.",
+        "instruction_hi": "हाथों को आगे फैलाएँ और दाईं ऊपरी बाँह को बाईं के ऊपर क्रॉस करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Self-hug",
+        "title_hi": "खुद को गले लगाएँ",
+        "instruction_en": "Bend the elbows and hold your opposite shoulders, or bring the backs of the hands together if easy.",
+        "instruction_hi": "कोहनियाँ मोड़कर विपरीत कंधों को पकड़ें, या आसान लगे तो हथेलियों के पिछले हिस्से मिलाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Let the shoulders drop away from the ears. Lift the elbows slightly and breathe naturally into the upper back.",
+        "instruction_hi": "कंधों को कानों से दूर नीचे आने दें। कोहनियाँ थोड़ी उठाएँ और ऊपरी पीठ में सहज साँस महसूस करें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Unwind the arms, shake them out gently, then cross with the left arm on top.",
+        "instruction_hi": "बाँहें खोलें, हल्के से झटकें, फिर बाईं बाँह ऊपर रखकर क्रॉस करें।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the upper back and the back of the shoulders and may ease tension from desk work.",
+    "benefits_hi": "ऊपरी पीठ और कंधों के पिछले हिस्से को खींचता है और डेस्क पर काम करने से हुए तनाव को कम करने में मदद कर सकता है।",
+    "cautions_en": "Take care with shoulder injuries, rotator cuff problems or a frozen shoulder. Keep the cross loose and stop if you feel pinching or tingling.",
+    "cautions_hi": "कंधे की चोट, रोटेटर कफ़ की समस्या या फ़्रोज़न शोल्डर में सावधानी रखें। क्रॉस ढीला रखें और चुभन या झुनझुनी हो तो रुक जाएँ।",
+    "modifications_en": "Simply hug yourself with hands on opposite shoulders, or hold a strap between the hands in front of you.",
+    "modifications_hi": "केवल हाथों को विपरीत कंधों पर रखकर खुद को गले लगाएँ, या सामने हाथों के बीच पट्टा पकड़ें।",
+    "video": {
+      "id": "4FfTFSwU0G0",
+      "title": "Adaptive (Chair) Yoga - Eagle Pose Arm Variations",
+      "author": "Jana Bozeman",
+      "match": "exact"
+    }
+  },
+  "Chair Leg Extension": {
+    "title_hi": "कुर्सी पर पैर फैलाना",
+    "overview_en": "Chair Leg Extension is a simple seated movement in which one knee slowly straightens partway and then returns. It gently works the front of the thigh and moves the knee joint.",
+    "overview_hi": "कुर्सी पर पैर फैलाना एक सरल बैठकर किया जाने वाला अभ्यास है, जिसमें एक घुटना धीरे-धीरे आंशिक रूप से सीधा होता है और फिर वापस आता है। यह जाँघ के आगे के हिस्से को हल्का काम देता है और घुटने को गति देता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit upright",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Sit tall and hold the sides of the seat lightly.",
+        "instruction_hi": "सीधे बैठें और सीट के किनारे हल्के से पकड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Straighten the right knee",
+        "title_hi": "दायाँ घुटना सीधा करें",
+        "instruction_en": "Slowly lift your right foot and straighten the knee partway, keeping the thigh on the seat.",
+        "instruction_hi": "धीरे-धीरे दायाँ पैर उठाएँ और घुटने को आंशिक रूप से सीधा करें, जाँघ सीट पर टिकी रहे।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and lower",
+        "title_hi": "रुकें और नीचे करें",
+        "instruction_en": "Pause briefly while breathing naturally, then lower the foot slowly to the floor. Repeat a few times.",
+        "instruction_hi": "सहज साँस लेते हुए थोड़ा रुकें, फिर पैर धीरे से ज़मीन पर रखें। कुछ बार दोहराएँ।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Repeat the same slow movement with the left leg.",
+        "instruction_hi": "बाएँ पैर से यही धीमी गति दोहराएँ।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently strengthens the front thigh muscles and keeps the knees moving, which supports everyday activities like standing up.",
+    "benefits_hi": "जाँघ के आगे की मांसपेशियों को हल्का मज़बूत करता है और घुटनों को गतिशील रखता है, जो उठने-बैठने जैसे रोज़ाना के कामों में मदद करता है।",
+    "cautions_en": "Take care with knee pain, recent knee surgery or a knee replacement; follow your physiotherapist's advice. Avoid locking the knee or swinging the leg.",
+    "cautions_hi": "घुटने में दर्द, हाल की घुटने की सर्जरी या घुटना बदलवाने पर फ़िज़ियोथेरेपिस्ट की सलाह मानें। घुटने को झटके से लॉक न करें और पैर को न झुलाएँ।",
+    "modifications_en": "Straighten only a little, or slide the heel forward along the floor instead of lifting it.",
+    "modifications_hi": "घुटने को बस थोड़ा सीधा करें, या पैर उठाने की बजाय एड़ी को ज़मीन पर आगे सरकाएँ।",
+    "video": {
+      "id": "Vi9zpUvNNLk",
+      "title": "Seated Knee Extensions | Chair Yoga For Seniors and Beginners #chairyoga",
+      "author": "Chair Yoga Fitness Tips For Seniors and Beginners",
+      "match": "exact"
+    }
+  },
+  "Chair Shoulder Opener": {
+    "title_hi": "कुर्सी पर कंधा खोलने का आसन",
+    "overview_en": "Chair Shoulder Opener is a seated chest and shoulder stretch. With hands at the sides of the seat, you draw the shoulders gently back and widen the collarbones while keeping the chin level.",
+    "overview_hi": "कुर्सी पर कंधा खोलने का आसन बैठकर छाती और कंधों का खिंचाव है। हाथ सीट के किनारों पर रखकर आप कंधों को धीरे से पीछे खींचते हैं और ठुड्डी सीधी रखते हुए कॉलरबोन को चौड़ा करते हैं।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold the seat",
+        "title_hi": "सीट पकड़ें",
+        "instruction_en": "Place your hands at the sides of the seat, slightly behind your hips.",
+        "instruction_hi": "हाथों को सीट के किनारों पर, कूल्हों से थोड़ा पीछे रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Draw the shoulders back",
+        "title_hi": "कंधे पीछे लें",
+        "instruction_en": "Gently roll the shoulders back and down and let the chest widen.",
+        "instruction_hi": "कंधों को धीरे से पीछे और नीचे घुमाएँ और छाती को फैलने दें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Keep the head level",
+        "title_hi": "सिर सीधा रखें",
+        "instruction_en": "Keep the chin level and the back of the neck long. Avoid arching the lower back.",
+        "instruction_hi": "ठुड्डी सीधी और गर्दन का पिछला हिस्सा लंबा रखें। कमर को ज़्यादा न मोड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for several natural breaths, feeling the front of the shoulders open.",
+        "instruction_hi": "कई सहज साँसों तक रुकें और कंधों के आगे के हिस्से को खुलता महसूस करें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Opens the chest and front of the shoulders and counters rounded posture from screens and desk work.",
+    "benefits_hi": "छाती और कंधों के आगे के हिस्से को खोलता है और स्क्रीन व डेस्क के काम से आए झुके कंधों के उलट काम करता है।",
+    "cautions_en": "Take care with shoulder dislocation history, rotator cuff injury or wrist pain. Keep the stretch mild and pain-free.",
+    "cautions_hi": "कंधा खिसकने का इतिहास, रोटेटर कफ़ की चोट या कलाई में दर्द हो तो सावधानी रखें। खिंचाव हल्का और बिना दर्द के रखें।",
+    "modifications_en": "Rest the hands on the thighs and simply roll the shoulders back. You can also clasp a strap behind you instead of holding the seat.",
+    "modifications_hi": "हाथ जाँघों पर रखकर केवल कंधे पीछे घुमाएँ। सीट पकड़ने की बजाय पीछे पट्टा भी पकड़ सकते हैं।",
+    "video": {
+      "id": "8klIPFpymdc",
+      "title": "At-Home Upper Body Reset – Seated Chest Opener Stretch",
+      "author": "StretchLab",
+      "match": "group"
+    }
+  },
+  "Chair Hamstring Stretch": {
+    "title_hi": "कुर्सी पर हैमस्ट्रिंग खिंचाव",
+    "overview_en": "Chair Hamstring Stretch is a seated stretch for the back of the leg. One heel slides forward and stays planted while you lean forward a little from the hips with a long back.",
+    "overview_hi": "कुर्सी पर हैमस्ट्रिंग खिंचाव पैर के पिछले हिस्से का बैठकर किया जाने वाला खिंचाव है। एक एड़ी आगे सरककर ज़मीन पर टिकी रहती है और आप पीठ लंबी रखकर कूल्हों से थोड़ा आगे झुकते हैं।",
+    "steps": [
+      {
+        "title_en": "Sit near the front",
+        "title_hi": "आगे की ओर बैठें",
+        "instruction_en": "Sit toward the front of a sturdy chair with both feet flat.",
+        "instruction_hi": "मज़बूत कुर्सी के आगे वाले हिस्से में दोनों पैर ज़मीन पर रखकर बैठें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Extend the right leg",
+        "title_hi": "दायाँ पैर फैलाएँ",
+        "instruction_en": "Slide your right heel forward with the toes pointing up. Keep the heel planted and the knee soft.",
+        "instruction_hi": "दाईं एड़ी को आगे सरकाएँ, पंजे ऊपर की ओर रहें। एड़ी ज़मीन पर टिकी रहे और घुटना थोड़ा ढीला।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hinge forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Place hands on the left thigh and lean forward a little from the hips, keeping the back long.",
+        "instruction_hi": "हाथ बाईं जाँघ पर रखें और पीठ लंबी रखते हुए कूल्हों से थोड़ा आगे झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold a mild stretch behind the right thigh and breathe naturally.",
+        "instruction_hi": "दाईं जाँघ के पीछे हल्का खिंचाव महसूस करते हुए रुकें और सहज साँस लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Sit up, draw the right foot back, and repeat with the left heel forward.",
+        "instruction_hi": "सीधे बैठें, दायाँ पैर वापस लाएँ और बाईं एड़ी आगे करके दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the hamstrings and calves, which often feel tight after long sitting.",
+    "benefits_hi": "हैमस्ट्रिंग और पिंडलियों को हल्का खींचता है, जो लंबे समय बैठने के बाद अक्सर जकड़ी लगती हैं।",
+    "cautions_en": "Take care with sciatica, a disc problem or a recent hamstring injury; keep the lean small and stop if pain or tingling travels down the leg.",
+    "cautions_hi": "साइटिका, डिस्क की समस्या या हाल की हैमस्ट्रिंग चोट में सावधानी रखें, कम झुकें और दर्द या झुनझुनी पैर में नीचे जाए तो रुक जाएँ।",
+    "modifications_en": "Sit upright without leaning, or bend the extended knee more. You can loop a towel around the foot for gentle support.",
+    "modifications_hi": "बिना झुके सीधे बैठें, या फैले घुटने को ज़्यादा मोड़ें। हल्के सहारे के लिए पंजे पर तौलिया लपेट सकते हैं।",
+    "video": {
+      "id": "u9RQwKIWY6o",
+      "title": "Seated Hamstring Stretch",
+      "author": "Indigo Movement",
+      "match": "exact"
+    }
+  },
+  "Chair Seated Pigeon Twist": {
+    "title_hi": "कुर्सी पर कपोतासन मोड़",
+    "overview_en": "Chair Seated Pigeon Twist combines a seated figure-four hip stretch with a gentle spinal twist. With one ankle comfortably crossed, you turn the chest slightly toward the crossed leg without pressing on the knee.",
+    "overview_hi": "कुर्सी पर कपोतासन मोड़, बैठकर किए जाने वाले कूल्हे के खिंचाव को रीढ़ के हल्के मोड़ के साथ जोड़ता है। एक टखना आराम से क्रॉस करके आप घुटने पर दबाव डाले बिना छाती को क्रॉस वाले पैर की ओर थोड़ा मोड़ते हैं।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Cross the ankle",
+        "title_hi": "टखना रखें",
+        "instruction_en": "Rest your right ankle across your left thigh if it is comfortable, with the right foot flexed.",
+        "instruction_hi": "आरामदायक हो तो दाएँ टखने को बाईं जाँघ पर रखें और दाएँ पंजे को ऊपर की ओर मोड़े रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall and turn",
+        "title_hi": "सीधे बैठकर मुड़ें",
+        "instruction_en": "Lengthen the spine, then turn your chest slightly to the right. Rest your hands on the seat or your left thigh, not on the knee.",
+        "instruction_hi": "रीढ़ लंबी करें, फिर छाती को थोड़ा दाईं ओर मोड़ें। हाथ सीट या बाईं जाँघ पर रखें, घुटने पर नहीं।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, keeping both sitting bones on the seat.",
+        "instruction_hi": "दोनों बैठने की हड्डियाँ सीट पर रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Unwind, uncross the leg, and repeat with the left ankle crossed and a turn to the left.",
+        "instruction_hi": "मोड़ खोलें, पैर हटाएँ और बाएँ टखने को क्रॉस करके बाईं ओर मुड़ते हुए दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the outer hip and mobilises the spine in one simple seated shape.",
+    "benefits_hi": "एक सरल बैठी मुद्रा में कूल्हे के बाहरी हिस्से को खींचता है और रीढ़ को गतिशील बनाता है।",
+    "cautions_en": "Avoid if crossing the leg hurts the knee or hip, or after a hip or knee replacement unless your surgeon allows it. Keep the twist mild with disc problems, osteoporosis or pregnancy.",
+    "cautions_hi": "अगर पैर क्रॉस करने से घुटने या कूल्हे में दर्द हो, या कूल्हा/घुटना बदलवाने के बाद सर्जन की अनुमति न हो, तो न करें। डिस्क की समस्या, ऑस्टियोपोरोसिस या गर्भावस्था में मोड़ हल्का रखें।",
+    "modifications_en": "Keep both feet on the floor and do only the twist, or rest the ankle on the shin instead of the thigh.",
+    "modifications_hi": "दोनों पैर ज़मीन पर रखकर केवल मोड़ करें, या टखने को जाँघ की बजाय पिंडली पर रखें।",
+    "video": {
+      "id": "cBNyJznptCQ",
+      "title": "Tight hips & low back? Try this chair yoga version of Pigeon Pose!",
+      "author": "Sarah Starr (HappyYogaTV)",
+      "match": "group"
+    }
+  },
+  "Chair Side-Body Reach With Hands Clasped": {
+    "title_hi": "कुर्सी पर परिघासन (हाथ जोड़कर)",
+    "overview_en": "This seated side reach is inspired by Parighasana. You clasp your hands at chest level and guide them gently toward one side while both feet stay planted, feeling a soft stretch across the opposite side of the body.",
+    "overview_hi": "यह बैठकर किया जाने वाला बगल का खिंचाव परिघासन से प्रेरित है। आप हाथों को छाती की ऊँचाई पर जोड़ते हैं और दोनों पैर ज़मीन पर रखते हुए उन्हें धीरे से एक ओर ले जाते हैं, जिससे शरीर की दूसरी ओर हल्का खिंचाव महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Clasp the hands",
+        "title_hi": "हाथ जोड़ें",
+        "instruction_en": "Interlace your fingers and hold the hands at chest level, elbows soft.",
+        "instruction_hi": "उँगलियाँ आपस में फँसाएँ और हाथों को छाती की ऊँचाई पर रखें, कोहनियाँ ढीली।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Guide to the right",
+        "title_hi": "दाईं ओर ले जाएँ",
+        "instruction_en": "Keeping both feet planted and hips steady, move the clasped hands gently toward the right.",
+        "instruction_hi": "दोनों पैर टिकाए और कूल्हे स्थिर रखते हुए जुड़े हाथों को धीरे से दाईं ओर ले जाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Feel the stretch along the left side of your body and breathe naturally.",
+        "instruction_hi": "शरीर की बाईं ओर खिंचाव महसूस करें और सहज साँस लें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return to centre, then guide the hands toward the left.",
+        "instruction_hi": "बीच में लौटें, फिर हाथों को बाईं ओर ले जाएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Come back to centre",
+        "title_hi": "वापस बीच में आएँ",
+        "instruction_en": "Slowly return to upright sitting with hands on your thighs. Take a few easy breaths before moving on.",
+        "instruction_hi": "धीरे-धीरे सीधे बैठने की स्थिति में लौटें और हाथ जाँघों पर रखें। आगे बढ़ने से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Gently stretches the side body and upper back and may make breathing feel freer.",
+    "benefits_hi": "शरीर की बगलों और ऊपरी पीठ को हल्का खींचता है और साँस को ज़्यादा खुला महसूस करा सकता है।",
+    "cautions_en": "Keep the movement small with back pain, recent abdominal or spinal surgery, or shoulder problems. Stop if you feel dizzy.",
+    "cautions_hi": "पीठ दर्द, हाल की पेट या रीढ़ की सर्जरी, या कंधे की समस्या में हलचल कम रखें। चक्कर आए तो रुक जाएँ।",
+    "modifications_en": "Keep the hands lower, near the waist, or rest one hand on the seat while the other reaches.",
+    "modifications_hi": "हाथों को नीचे, कमर के पास रखें, या एक हाथ सीट पर रखकर दूसरे से खिंचाव लें।",
+    "video": {
+      "id": "f-7Eeu4xeZc",
+      "title": "Seated Side Bend / Crescent pose. Chair yoga Tutorial",
+      "author": "GudVibes Yoga",
+      "match": "group"
+    }
+  },
+  "Chair Half Sun Salute Forward Reach": {
+    "title_hi": "कुर्सी पर अर्ध सूर्य नमस्कार (आगे की ओर खिंचाव)",
+    "overview_en": "This seated movement takes the forward-reaching part of a half sun salutation to the chair. From tall sitting, you tip forward a little and reach your hands ahead at chest height, then return upright.",
+    "overview_hi": "यह बैठकर किया जाने वाला अभ्यास अर्ध सूर्य नमस्कार के आगे खिंचने वाले भाग को कुर्सी पर लाता है। सीधे बैठकर आप थोड़ा आगे झुकते हैं और हाथों को छाती की ऊँचाई पर आगे फैलाते हैं, फिर सीधे लौट आते हैं।",
+    "steps": [
+      {
+        "title_en": "Set up the chair",
+        "title_hi": "कुर्सी तैयार करें",
+        "instruction_en": "Place a sturdy chair without wheels on a flat floor. Sit near the middle of the seat with both feet flat and hip-width apart.",
+        "instruction_hi": "बिना पहियों वाली मज़बूत कुर्सी को समतल फ़र्श पर रखें। सीट के बीच में बैठें और दोनों पैर कूल्हों की चौड़ाई पर ज़मीन पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Sit tall",
+        "title_hi": "सीधे बैठें",
+        "instruction_en": "Lengthen the spine with hands resting on the thighs.",
+        "instruction_hi": "हाथ जाँघों पर रखकर रीढ़ को लंबा करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach forward",
+        "title_hi": "आगे फैलाएँ",
+        "instruction_en": "Tip forward a little from the hips and reach both hands ahead at chest height, palms facing each other.",
+        "instruction_hi": "कूल्हों से थोड़ा आगे झुकें और दोनों हाथों को छाती की ऊँचाई पर आगे फैलाएँ, हथेलियाँ आमने-सामने।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Keep the back long",
+        "title_hi": "पीठ लंबी रखें",
+        "instruction_en": "Keep the neck in line with the spine and the shoulders relaxed.",
+        "instruction_hi": "गर्दन को रीढ़ की सीध में और कंधों को ढीला रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths, or move slowly forward and back several times.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें, या कई बार धीरे-धीरे आगे-पीछे आएँ-जाएँ।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Return upright",
+        "title_hi": "सीधे लौटें",
+        "instruction_en": "Bring the hands back to the thighs and sit tall again.",
+        "instruction_hi": "हाथ वापस जाँघों पर लाएँ और फिर से सीधे बैठें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Gently warms up the back, shoulders and hips and can be a calm way to begin a chair practice.",
+    "benefits_hi": "पीठ, कंधों और कूल्हों को हल्का गर्म करता है और कुर्सी योग शुरू करने का शांत तरीका हो सकता है।",
+    "cautions_en": "Keep the lean small if you have lower back pain, a disc problem or shoulder injury. Make sure the chair is stable and will not tip forward.",
+    "cautions_hi": "कमर दर्द, डिस्क की समस्या या कंधे की चोट हो तो कम झुकें। सुनिश्चित करें कि कुर्सी स्थिर हो और आगे न झुके।",
+    "modifications_en": "Keep the arms lower or rest the hands on a table in front of you. You can reach with one arm at a time.",
+    "modifications_hi": "हाथों को नीचे रखें या सामने मेज़ पर टिकाएँ। एक बार में एक हाथ से भी कर सकते हैं।",
+    "video": {
+      "id": "XDfEk9oX73g",
+      "title": "Chair Yoga Sun Salutations: Two Ways",
+      "author": "Donna Freeman",
+      "match": "group"
+    }
+  },
+  "Mountain Pose": {
+    "title_hi": "ताड़ासन",
+    "overview_en": "Mountain Pose is the foundational standing posture of yoga. You stand with feet comfortably apart, weight settled evenly and arms hanging naturally, finding a steady, balanced and quietly alert stance.",
+    "overview_hi": "ताड़ासन योग की मूल खड़ी मुद्रा है। इसमें पैर आराम से थोड़ा अलग रखकर, वज़न बराबर बाँटकर और हाथ स्वाभाविक रूप से लटकाकर खड़े होते हैं, जिससे स्थिर, संतुलित और शांत रूप से सजग अवस्था मिलती है।",
+    "steps": [
+      {
+        "title_en": "Set the feet",
+        "title_hi": "पैर रखें",
+        "instruction_en": "Stand with feet hip-width apart or slightly closer, toes pointing forward.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर या थोड़ा पास रखकर खड़े हों, पंजे सामने की ओर।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Balance the weight",
+        "title_hi": "वज़न संतुलित करें",
+        "instruction_en": "Rock gently forward and back, then settle with weight even across heels and the balls of the feet.",
+        "instruction_hi": "धीरे से आगे-पीछे झूलें, फिर एड़ियों और पंजों पर बराबर वज़न रखकर स्थिर हों।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Stack the body",
+        "title_hi": "शरीर को सीध में रखें",
+        "instruction_en": "Keep the knees soft, the pelvis neutral and the ribs relaxed above the hips. Let the crown of the head rise.",
+        "instruction_hi": "घुटने थोड़े ढीले, श्रोणि सामान्य और पसलियाँ कूल्हों के ऊपर ढीली रखें। सिर के ऊपरी हिस्से को ऊपर उठने दें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Relax the arms",
+        "title_hi": "हाथ ढीले छोड़ें",
+        "instruction_en": "Let the arms hang naturally with the palms facing the thighs or forward. Soften the shoulders.",
+        "instruction_hi": "हाथों को स्वाभाविक रूप से लटकने दें, हथेलियाँ जाँघों या सामने की ओर। कंधे ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay here with a soft gaze ahead and breathe naturally.",
+        "instruction_hi": "सामने हल्की नज़र रखकर यहीं रुकें और सहज साँस लें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "छोड़ें",
+        "instruction_en": "Let the body soften, shift your weight easily, and move on when ready.",
+        "instruction_hi": "शरीर को ढीला छोड़ें, वज़न सहज रूप से बदलें और तैयार होने पर आगे बढ़ें।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Builds awareness of posture and balance and gives a steady base for all standing poses. Many people find it grounding and calming.",
+    "benefits_hi": "मुद्रा और संतुलन के प्रति जागरूकता बढ़ाता है और सभी खड़े आसनों के लिए स्थिर आधार देता है। बहुत से लोगों को यह स्थिरता और शांति देने वाला लगता है।",
+    "cautions_en": "Suitable for most people. If you feel dizzy, have low blood pressure or balance problems, stand near a wall or chair. Avoid locking the knees.",
+    "cautions_hi": "यह ज़्यादातर लोगों के लिए उपयुक्त है। चक्कर आते हों, निम्न रक्तचाप या संतुलन की समस्या हो तो दीवार या कुर्सी के पास खड़े हों। घुटनों को लॉक न करें।",
+    "modifications_en": "Stand with feet wider for more stability, or with your back lightly against a wall. It can also be practised sitting on a chair.",
+    "modifications_hi": "ज़्यादा स्थिरता के लिए पैर चौड़े रखें, या पीठ को हल्के से दीवार से सटाकर खड़े हों। इसे कुर्सी पर बैठकर भी किया जा सकता है।",
+    "video": {
+      "id": "l9dW5Nn8XjU",
+      "title": "Mountain Pose - Yoga Journal Poses",
+      "author": "Yoga Journal",
+      "match": "exact"
+    }
+  },
+  "Standing Prayer Pose": {
+    "title_hi": "प्रणामासन",
+    "overview_en": "Standing Prayer Pose is a simple centring posture, often used to open Sun Salutation. You stand tall and bring the palms together at chest height, with the shoulders soft and attention on the breath.",
+    "overview_hi": "प्रणामासन एक सरल केंद्रित करने वाली मुद्रा है, जिससे अक्सर सूर्य नमस्कार शुरू होता है। इसमें आप सीधे खड़े होकर हथेलियों को छाती के सामने जोड़ते हैं, कंधे ढीले रहते हैं और ध्यान साँस पर रहता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Join the palms",
+        "title_hi": "हथेलियाँ जोड़ें",
+        "instruction_en": "Bring your palms together in front of the chest, thumbs lightly touching the breastbone.",
+        "instruction_hi": "हथेलियों को छाती के सामने जोड़ें, अँगूठे हल्के से छाती की हड्डी को छुएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Soften the shoulders",
+        "title_hi": "कंधे ढीले करें",
+        "instruction_en": "Let the elbows rest slightly down and the shoulders drop away from the ears.",
+        "instruction_hi": "कोहनियों को थोड़ा नीचे और कंधों को कानों से दूर आने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Close the eyes or keep a soft gaze. Breathe naturally and let the body become still.",
+        "instruction_hi": "आँखें बंद करें या हल्की नज़र रखें। सहज साँस लें और शरीर को स्थिर होने दें।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "छोड़ें",
+        "instruction_en": "Open the eyes and lower the hands slowly to your sides.",
+        "instruction_hi": "आँखें खोलें और हाथों को धीरे से बगल में नीचे लाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Encourages calm, focus and an upright posture. It is a gentle way to pause and settle before or after practice.",
+    "benefits_hi": "शांति, एकाग्रता और सीधी मुद्रा को बढ़ावा देता है। अभ्यास से पहले या बाद में रुककर स्थिर होने का यह सौम्य तरीका है।",
+    "cautions_en": "Suitable for most people. Keep the eyes open and stand near support if you have balance problems, vertigo or low blood pressure.",
+    "cautions_hi": "यह ज़्यादातर लोगों के लिए उपयुक्त है। संतुलन की समस्या, वर्टिगो या निम्न रक्तचाप हो तो आँखें खुली रखें और सहारे के पास खड़े हों।",
+    "modifications_en": "Practise sitting on a chair, or keep the hands resting on the chest without pressing the palms together.",
+    "modifications_hi": "कुर्सी पर बैठकर करें, या हथेलियाँ दबाए बिना हाथ छाती पर रखें।",
+    "video": {
+      "id": "i6WMc217EnU",
+      "title": "The Prayer Pose - Pranam Asana",
+      "author": "sangayoga",
+      "match": "exact"
+    }
+  },
+  "Upward Salute": {
+    "title_hi": "ऊर्ध्व हस्तासन",
+    "overview_en": "Upward Salute is a standing reach in which the arms lift forward and up overhead. It creates length from the feet through the fingertips and feels like a full-body morning stretch.",
+    "overview_hi": "ऊर्ध्व हस्तासन खड़े होकर किया जाने वाला खिंचाव है, जिसमें हाथ आगे से सिर के ऊपर उठते हैं। इससे पैरों से उँगलियों तक लंबाई आती है और यह सुबह के पूरे शरीर के खिंचाव जैसा लगता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the arms",
+        "title_hi": "हाथ उठाएँ",
+        "instruction_en": "Raise both arms forward and then up, as far as is comfortable. Palms can face each other.",
+        "instruction_hi": "दोनों हाथ पहले आगे और फिर ऊपर उठाएँ, जितना आरामदायक हो। हथेलियाँ आमने-सामने रह सकती हैं।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Keep the ribs soft",
+        "title_hi": "पसलियाँ ढीली रखें",
+        "instruction_en": "Keep the lower ribs relaxed rather than flaring forward, and keep the shoulders away from the ears.",
+        "instruction_hi": "निचली पसलियों को आगे उभरने न दें, ढीला रखें, और कंधे कानों से दूर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay for a few natural breaths with the feet grounded and the gaze ahead or slightly up.",
+        "instruction_hi": "पैरों को टिकाए और नज़र सामने या थोड़ी ऊपर रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Lower slowly",
+        "title_hi": "धीरे से नीचे लाएँ",
+        "instruction_en": "Bring the arms down slowly in front of you to your sides.",
+        "instruction_hi": "हाथों को धीरे-धीरे सामने से बगल में नीचे लाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the shoulders, arms and side body and encourages tall, open posture. It may help you feel more awake.",
+    "benefits_hi": "कंधों, हाथों और शरीर की बगलों को खींचता है और सीधी, खुली मुद्रा को बढ़ावा देता है। इससे ताज़गी महसूस हो सकती है।",
+    "cautions_en": "Take care with shoulder injuries or frozen shoulder, and lift only within a pain-free range. Keep the gaze forward if you have neck problems, and arms lower if you have uncontrolled high blood pressure.",
+    "cautions_hi": "कंधे की चोट या फ़्रोज़न शोल्डर में सावधानी रखें और केवल बिना दर्द की सीमा तक हाथ उठाएँ। गर्दन की समस्या हो तो नज़र सामने रखें, और अनियंत्रित उच्च रक्तचाप हो तो हाथ नीचे रखें।",
+    "modifications_en": "Keep the arms shoulder-width or wider, bend the elbows, or lift only to shoulder height. It can be done seated.",
+    "modifications_hi": "हाथ कंधों की चौड़ाई या ज़्यादा दूर रखें, कोहनियाँ मोड़ें, या केवल कंधे की ऊँचाई तक उठाएँ। इसे बैठकर भी कर सकते हैं।",
+    "video": {
+      "id": "cWhB1AjllZk",
+      "title": "Urdhva Hastasana (Upward Salute) | Step-by-Step Yoga Tutorial & Benefits",
+      "author": "Shankara Ashtanga Yoga",
+      "match": "exact"
+    }
+  },
+  "Standing Crescent": {
+    "title_hi": "पार्श्व ताड़ासन",
+    "overview_en": "Standing Crescent is a standing side bend. One arm lifts and the body arcs gently to the opposite side while both feet stay grounded, making a crescent-moon shape and a long stretch along one side.",
+    "overview_hi": "पार्श्व ताड़ासन खड़े होकर बगल में झुकने का आसन है। एक हाथ ऊपर उठता है और दोनों पैर ज़मीन पर टिकाए रखते हुए शरीर धीरे से विपरीत दिशा में झुकता है, जिससे अर्धचंद्र जैसा आकार और एक ओर लंबा खिंचाव बनता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the right arm",
+        "title_hi": "दायाँ हाथ उठाएँ",
+        "instruction_en": "Raise your right arm up beside the ear. Rest the left hand on your left thigh.",
+        "instruction_hi": "दायाँ हाथ कान के पास ऊपर उठाएँ। बायाँ हाथ बाईं जाँघ पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Arc to the left",
+        "title_hi": "बाईं ओर झुकें",
+        "instruction_en": "Keeping both feet grounded and hips steady, arc gently to the left. Keep the chest facing forward.",
+        "instruction_hi": "दोनों पैर टिकाए और कूल्हे स्थिर रखते हुए धीरे से बाईं ओर झुकें। छाती सामने की ओर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Breathe naturally, feeling the stretch along the right side.",
+        "instruction_hi": "सहज साँस लें और दाईं ओर खिंचाव महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return to centre, lower the arm, and repeat with the left arm arcing to the right.",
+        "instruction_hi": "बीच में लौटें, हाथ नीचे करें और बाएँ हाथ से दाईं ओर झुककर दोहराएँ।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the side body, waist and shoulders and may make breathing feel more spacious.",
+    "benefits_hi": "शरीर की बगलों, कमर और कंधों को खींचता है और साँस को ज़्यादा खुला महसूस करा सकता है।",
+    "cautions_en": "Keep the bend small with back pain, recent abdominal or spinal surgery, or shoulder problems. Stand near support if balance is uncertain.",
+    "cautions_hi": "पीठ दर्द, हाल की पेट या रीढ़ की सर्जरी, या कंधे की समस्या में कम झुकें। संतुलन अनिश्चित हो तो सहारे के पास खड़े हों।",
+    "modifications_en": "Keep the lifted hand on the head or waist, widen the feet, or practise sitting on a chair.",
+    "modifications_hi": "उठे हुए हाथ को सिर या कमर पर रखें, पैर चौड़े करें, या कुर्सी पर बैठकर करें।",
+    "video": {
+      "id": "f-7Eeu4xeZc",
+      "title": "Seated Side Bend / Crescent pose. Chair yoga Tutorial",
+      "author": "GudVibes Yoga",
+      "match": "group"
+    }
+  },
+  "Chair Pose": {
+    "title_hi": "उत्कटासन",
+    "overview_en": "Chair Pose is a standing squat-like posture. You bend the knees and send the hips back as though reaching for a seat, which warms the legs and builds steady strength.",
+    "overview_hi": "उत्कटासन खड़े होकर किया जाने वाला बैठने जैसा आसन है। आप घुटने मोड़ते हैं और कूल्हों को ऐसे पीछे ले जाते हैं जैसे किसी सीट पर बैठ रहे हों, जिससे पैर गर्म होते हैं और स्थिर ताक़त बनती है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Bend and sit back",
+        "title_hi": "घुटने मोड़कर पीछे बैठें",
+        "instruction_en": "Bend the knees a little and send the hips back as if reaching toward a seat. Keep weight in the heels.",
+        "instruction_hi": "घुटने थोड़े मोड़ें और कूल्हों को ऐसे पीछे ले जाएँ जैसे सीट पर बैठ रहे हों। वज़न एड़ियों पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the arms",
+        "title_hi": "हाथ उठाएँ",
+        "instruction_en": "Raise the arms forward or overhead, keeping the shoulders relaxed.",
+        "instruction_hi": "हाथों को आगे या सिर के ऊपर उठाएँ, कंधे ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Align",
+        "title_hi": "संरेखण",
+        "instruction_en": "Keep the knees in line with the toes and the chest lifted. Avoid letting the knees move far past the toes.",
+        "instruction_hi": "घुटने पंजों की सीध में और छाती उठी रखें। घुटनों को पंजों से बहुत आगे न जाने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths, keeping the bend shallow enough to stay steady.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें, घुटनों का मोड़ इतना रखें कि स्थिर रह सकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Come up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Press through the feet to straighten the legs and lower the arms.",
+        "instruction_hi": "पैरों से ज़मीन दबाकर पैरों को सीधा करें और हाथ नीचे लाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the thighs, buttocks and core and builds stamina. It also helps practise good form for everyday sitting and standing.",
+    "benefits_hi": "जाँघों, नितंबों और पेट की मांसपेशियों को मज़बूत करता है और सहनशक्ति बढ़ाता है। रोज़ाना बैठने-उठने की सही आदत का अभ्यास भी कराता है।",
+    "cautions_en": "Take care with knee pain, recent knee surgery, low back pain or low blood pressure. Keep the bend shallow and arms lower if you have shoulder problems or high blood pressure.",
+    "cautions_hi": "घुटने के दर्द, हाल की घुटने की सर्जरी, कमर दर्द या निम्न रक्तचाप में सावधानी रखें। कंधे की समस्या या उच्च रक्तचाप हो तो कम मोड़ें और हाथ नीचे रखें।",
+    "modifications_en": "Practise with your back against a wall, hold a chair in front, or keep the hands on the thighs. Bend only a little.",
+    "modifications_hi": "पीठ दीवार से सटाकर करें, सामने कुर्सी पकड़ें, या हाथ जाँघों पर रखें। बस थोड़ा मोड़ें।",
+    "video": {
+      "id": "ySafTekJ3Ls",
+      "title": "Chair Pose | Utkatasana",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Goddess Pose": {
+    "title_hi": "उत्कट कोणासन",
+    "overview_en": "Goddess Pose is a wide-legged standing squat. With the toes turned slightly out, you bend the knees in the direction of the toes, opening the hips while the legs work strongly.",
+    "overview_hi": "उत्कट कोणासन पैर चौड़े करके खड़े होकर किया जाने वाला बैठने जैसा आसन है। पंजे थोड़े बाहर की ओर घुमाकर आप घुटनों को पंजों की दिशा में मोड़ते हैं, जिससे कूल्हे खुलते हैं और पैर मज़बूती से काम करते हैं।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Turn the toes out",
+        "title_hi": "पंजे बाहर घुमाएँ",
+        "instruction_en": "Turn the toes slightly out and the heels slightly in.",
+        "instruction_hi": "पंजों को थोड़ा बाहर और एड़ियों को थोड़ा अंदर की ओर घुमाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bend the knees",
+        "title_hi": "घुटने मोड़ें",
+        "instruction_en": "Bend the knees a little, keeping them moving in the same direction as the toes. Keep the spine upright.",
+        "instruction_hi": "घुटनों को थोड़ा मोड़ें और उन्हें पंजों की दिशा में ही रखें। रीढ़ सीधी रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the arms",
+        "title_hi": "हाथ रखें",
+        "instruction_en": "Rest the hands on the thighs, or bend the elbows with palms facing forward at shoulder height.",
+        "instruction_hi": "हाथ जाँघों पर रखें, या कोहनियाँ मोड़कर हथेलियाँ कंधे की ऊँचाई पर सामने की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths with the weight even across both feet.",
+        "instruction_hi": "दोनों पैरों पर बराबर वज़न रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Come up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Straighten the legs, turn the feet parallel and step them together.",
+        "instruction_hi": "पैर सीधे करें, पंजे समानांतर करें और पैरों को पास लाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the legs and buttocks and opens the hips and inner thighs. It can feel grounding and energising.",
+    "benefits_hi": "पैरों और नितंबों को मज़बूत करता है और कूल्हों व जाँघों के अंदरूनी हिस्से को खोलता है। यह स्थिरता और ऊर्जा देने वाला लग सकता है।",
+    "cautions_en": "Take care with knee pain, groin strain or hip problems; keep the bend shallow and the knees tracking over the toes. Pregnant women can use a wall or chair for support.",
+    "cautions_hi": "घुटने का दर्द, जाँघ के अंदरूनी हिस्से में खिंचाव या कूल्हे की समस्या में सावधानी रखें, कम मोड़ें और घुटने पंजों की सीध में रखें। गर्भवती महिलाएँ दीवार या कुर्सी का सहारा ले सकती हैं।",
+    "modifications_en": "Bend only slightly, hold a chair back for balance, or practise sitting on the front edge of a chair with knees wide.",
+    "modifications_hi": "बस थोड़ा मोड़ें, संतुलन के लिए कुर्सी की पीठ पकड़ें, या घुटने चौड़े करके कुर्सी के आगे वाले किनारे पर बैठकर करें।",
+    "video": {
+      "id": "wgXefCprLm0",
+      "title": "Goddess Pose - Foundations of Yoga",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Five-Pointed Star Pose": {
+    "title_hi": "उत्थित ताड़ासन",
+    "overview_en": "Five-Pointed Star Pose is a wide, open standing posture. With feet wide and arms reaching out to the sides, the head, hands and feet form the five points of a star.",
+    "overview_hi": "उत्थित ताड़ासन एक चौड़ी और खुली खड़ी मुद्रा है। पैर चौड़े करके और हाथ दोनों ओर फैलाकर सिर, दोनों हाथ और दोनों पैर तारे के पाँच कोने बनाते हैं।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Reach the arms out",
+        "title_hi": "हाथ फैलाएँ",
+        "instruction_en": "Lift the arms out to the sides at shoulder height, palms facing down.",
+        "instruction_hi": "हाथों को कंधे की ऊँचाई पर दोनों ओर फैलाएँ, हथेलियाँ नीचे की ओर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Spread wide",
+        "title_hi": "चौड़ा फैलें",
+        "instruction_en": "Reach through the fingertips and press evenly through both feet. Keep the knees soft.",
+        "instruction_hi": "उँगलियों तक खिंचें और दोनों पैरों से बराबर दबाव दें। घुटने थोड़े ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold the broad star shape and breathe naturally with the chest open.",
+        "instruction_hi": "चौड़े तारे के आकार में रुकें और छाती खुली रखते हुए सहज साँस लें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Release",
+        "title_hi": "छोड़ें",
+        "instruction_en": "Lower the arms and step the feet back together.",
+        "instruction_hi": "हाथ नीचे लाएँ और पैरों को वापस पास लाएँ।",
+        "seconds": 10
+      }
+    ],
+    "benefits_en": "Strengthens the legs and shoulders, opens the chest and encourages an expansive, upright posture.",
+    "benefits_hi": "पैरों और कंधों को मज़बूत करता है, छाती को खोलता है और फैली हुई, सीधी मुद्रा को बढ़ावा देता है।",
+    "cautions_en": "Take care with shoulder injuries, and lower the arms if they tire. Use a narrower stance if you have hip or groin problems or balance concerns.",
+    "cautions_hi": "कंधे की चोट में सावधानी रखें और हाथ थकें तो नीचे करें। कूल्हे या जाँघ के अंदरूनी हिस्से की समस्या या संतुलन की चिंता हो तो पैर कम चौड़े रखें।",
+    "modifications_en": "Keep the hands on the hips, take a narrower stance, or practise seated with the arms out.",
+    "modifications_hi": "हाथ कमर पर रखें, पैर कम चौड़े रखें, या बैठकर हाथ फैलाकर करें।",
+    "video": {
+      "id": "59eY20RgaxI",
+      "title": "Five-Pointed Star Pose",
+      "author": "Custom Pilates and Yoga",
+      "match": "exact"
+    }
+  },
+  "Standing Forward Fold": {
+    "title_hi": "उत्तानासन",
+    "overview_en": "Standing Forward Fold is a gentle bend forward from the hips. With soft knees and the hands resting on blocks or a steady chair, the back body lengthens and the head relaxes downward.",
+    "overview_hi": "उत्तानासन कूल्हों से आगे की ओर हल्का झुकने का आसन है। घुटने थोड़े ढीले रखकर और हाथ ब्लॉक या स्थिर कुर्सी पर टिकाकर शरीर का पिछला हिस्सा लंबा होता है और सिर नीचे की ओर ढीला होता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Set your support",
+        "title_hi": "सहारा रखें",
+        "instruction_en": "Place two blocks or a steady chair in front of your feet.",
+        "instruction_hi": "पैरों के सामने दो ब्लॉक या एक स्थिर कुर्सी रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hinge from the hips",
+        "title_hi": "कूल्हों से झुकें",
+        "instruction_en": "With knees soft, tip forward from the hips and rest the hands on the blocks or chair.",
+        "instruction_hi": "घुटने ढीले रखते हुए कूल्हों से आगे झुकें और हाथ ब्लॉक या कुर्सी पर टिकाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Relax the head",
+        "title_hi": "सिर ढीला करें",
+        "instruction_en": "Let the head and neck hang gently. Keep the weight slightly toward the balls of the feet.",
+        "instruction_hi": "सिर और गर्दन को हल्के से लटकने दें। वज़न थोड़ा पंजों के आगे वाले हिस्से की ओर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Stay and breathe naturally, letting the back of the legs soften.",
+        "instruction_hi": "रुकें और सहज साँस लें, पैरों के पिछले हिस्से को ढीला होने दें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rise slowly",
+        "title_hi": "धीरे से उठें",
+        "instruction_en": "Bend the knees more, place hands on the thighs and slowly roll up, lifting the head last.",
+        "instruction_hi": "घुटने ज़्यादा मोड़ें, हाथ जाँघों पर रखें और धीरे-धीरे ऊपर आएँ, सिर सबसे अंत में उठाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings, calves and back and may feel calming. It is a common transition in many sequences.",
+    "benefits_hi": "हैमस्ट्रिंग, पिंडलियों और पीठ को खींचता है और शांत महसूस करा सकता है। बहुत से अभ्यास क्रमों में यह एक आम कड़ी है।",
+    "cautions_en": "Avoid or keep shallow with glaucoma, recent eye surgery, uncontrolled high blood pressure, disc problems, low blood pressure or dizziness. Pregnant women should keep the feet wide and use support.",
+    "cautions_hi": "ग्लूकोमा, हाल की आँख की सर्जरी, अनियंत्रित उच्च रक्तचाप, डिस्क की समस्या, निम्न रक्तचाप या चक्कर में इससे बचें या कम झुकें। गर्भवती महिलाएँ पैर चौड़े रखें और सहारा लें।",
+    "modifications_en": "Bend the knees generously, rest the hands on a chair seat or wall, or practise a seated forward fold on a chair.",
+    "modifications_hi": "घुटने अच्छे से मोड़ें, हाथ कुर्सी की सीट या दीवार पर रखें, या कुर्सी पर बैठकर आगे झुकें।",
+    "video": {
+      "id": "g7Uhp5tphAs",
+      "title": "Forward Fold Yoga Pose - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Standing Half Forward Fold": {
+    "title_hi": "अर्ध उत्तानासन",
+    "overview_en": "Standing Half Forward Fold is a halfway lift in which the back lengthens forward with the hands resting above the knees or on blocks. The spine stays long and the neck stays in line rather than lifting the chin.",
+    "overview_hi": "अर्ध उत्तानासन आधा झुकने का आसन है, जिसमें हाथ घुटनों के ऊपर या ब्लॉक पर टिकाकर पीठ आगे की ओर लंबी होती है। रीढ़ लंबी रहती है और ठुड्डी उठाने की बजाय गर्दन सीध में रहती है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hinge forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Bend the knees slightly and hinge forward from the hips.",
+        "instruction_hi": "घुटने थोड़े मोड़ें और कूल्हों से आगे झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Place the hands",
+        "title_hi": "हाथ रखें",
+        "instruction_en": "Rest the hands just above the knees or on blocks under the shoulders.",
+        "instruction_hi": "हाथ घुटनों के ठीक ऊपर या कंधों के नीचे रखे ब्लॉक पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lengthen the back",
+        "title_hi": "पीठ लंबी करें",
+        "instruction_en": "Draw the crown of the head forward and the hips back so the back becomes long. Keep the chin neutral.",
+        "instruction_hi": "सिर को आगे और कूल्हों को पीछे खींचें ताकि पीठ लंबी हो। ठुड्डी सामान्य रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths with the shoulders relaxed.",
+        "instruction_hi": "कंधे ढीले रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Come up",
+        "title_hi": "ऊपर आएँ",
+        "instruction_en": "Press into the hands and feet, and rise slowly with a long back to standing.",
+        "instruction_hi": "हाथों और पैरों से दबाव देकर पीठ लंबी रखते हुए धीरे से खड़े हों।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Lengthens the spine and stretches the backs of the legs. It teaches the hip hinge used in many daily movements.",
+    "benefits_hi": "रीढ़ को लंबा करता है और पैरों के पिछले हिस्से को खींचता है। यह कूल्हों से झुकने का तरीका सिखाता है, जो रोज़ के कई कामों में काम आता है।",
+    "cautions_en": "Take care with lower back pain, disc problems or recent back surgery. Keep the knees bent and the range small if hamstrings are tight.",
+    "cautions_hi": "कमर दर्द, डिस्क की समस्या या हाल की पीठ की सर्जरी में सावधानी रखें। हैमस्ट्रिंग जकड़ी हो तो घुटने मोड़कर रखें और कम झुकें।",
+    "modifications_en": "Place the hands on a chair seat or wall at hip height instead of the knees.",
+    "modifications_hi": "हाथ घुटनों की बजाय कुर्सी की सीट या कूल्हे की ऊँचाई पर दीवार पर रखें।",
+    "video": {
+      "id": "exWa7WM3rVY",
+      "title": "Standing Half Forward Bend (Ardha Uttanasana) Tutorial",
+      "author": "One Yoga",
+      "match": "exact"
+    }
+  },
+  "Wide-Legged Forward Fold I": {
+    "title_hi": "प्रसारित पादोत्तानासन १",
+    "overview_en": "Wide-Legged Forward Fold I is a forward bend from a wide stance. You hinge from the hips and place the hands on sturdy blocks beneath the shoulders, letting the spine lengthen and the inner legs stretch.",
+    "overview_hi": "प्रसारित पादोत्तानासन १ पैर चौड़े करके आगे झुकने का आसन है। आप कूल्हों से झुकते हैं और हाथों को कंधों के नीचे मज़बूत ब्लॉक पर रखते हैं, जिससे रीढ़ लंबी होती है और पैरों के अंदरूनी हिस्से में खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hands on hips",
+        "title_hi": "हाथ कमर पर",
+        "instruction_en": "Place the hands on the hips and lengthen the spine.",
+        "instruction_hi": "हाथ कमर पर रखें और रीढ़ को लंबा करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hinge forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "With a long back, hinge from the hips and place the hands on sturdy blocks beneath the shoulders.",
+        "instruction_hi": "पीठ लंबी रखते हुए कूल्हों से झुकें और हाथ कंधों के नीचे मज़बूत ब्लॉक पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align",
+        "title_hi": "संरेखण",
+        "instruction_en": "Keep the knees soft and the weight slightly forward over the balls of the feet. Let the neck relax.",
+        "instruction_hi": "घुटने थोड़े ढीले रखें और वज़न थोड़ा पंजों के आगे वाले हिस्से पर रखें। गर्दन ढीली रहने दें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for several natural breaths.",
+        "instruction_hi": "कई सहज साँसों तक रुकें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Rise slowly",
+        "title_hi": "धीरे से उठें",
+        "instruction_en": "Bring the hands to the hips, bend the knees slightly, and rise with a long back. Step the feet together.",
+        "instruction_hi": "हाथ कमर पर लाएँ, घुटने थोड़े मोड़ें और पीठ लंबी रखते हुए उठें। पैरों को पास लाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings, inner thighs and back and may feel calming.",
+    "benefits_hi": "हैमस्ट्रिंग, जाँघों के अंदरूनी हिस्से और पीठ को खींचता है और शांत महसूस करा सकता है।",
+    "cautions_en": "Avoid or keep shallow with glaucoma, uncontrolled high blood pressure, disc problems, dizziness or low blood pressure. Rise slowly to avoid light-headedness.",
+    "cautions_hi": "ग्लूकोमा, अनियंत्रित उच्च रक्तचाप, डिस्क की समस्या, चक्कर या निम्न रक्तचाप में इससे बचें या कम झुकें। सिर हल्का न लगे, इसलिए धीरे उठें।",
+    "modifications_en": "Use higher blocks or a chair seat for the hands, narrow the stance and bend the knees.",
+    "modifications_hi": "हाथों के लिए ऊँचे ब्लॉक या कुर्सी की सीट का उपयोग करें, पैर कम चौड़े करें और घुटने मोड़ें।",
+    "video": {
+      "id": "F7you4Sw1o0",
+      "title": "Standing Wide-Legged Forward Fold  |  Prasarita Padottanasana",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Pyramid Pose": {
+    "title_hi": "पार्श्वोत्तानासन",
+    "overview_en": "Pyramid Pose is a standing forward bend over one straight front leg. With a shortened stance and hands on blocks, you tip forward slightly and feel a strong stretch along the back of the front leg.",
+    "overview_hi": "पार्श्वोत्तानासन एक सीधे अगले पैर के ऊपर आगे झुकने वाला खड़ा आसन है। पैरों के बीच कम दूरी रखकर और हाथ ब्लॉक पर टिकाकर आप थोड़ा आगे झुकते हैं और अगले पैर के पिछले हिस्से में अच्छा खिंचाव महसूस करते हैं।",
+    "steps": [
+      {
+        "title_en": "Set the stance",
+        "title_hi": "पैरों की स्थिति",
+        "instruction_en": "Step the left foot back about half a leg-length, turning it slightly out. Keep the right foot forward and the hips facing front.",
+        "instruction_hi": "बायाँ पैर लगभग आधे पैर की लंबाई पीछे रखें और थोड़ा बाहर घुमाएँ। दायाँ पैर आगे और कूल्हे सामने रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place blocks",
+        "title_hi": "ब्लॉक रखें",
+        "instruction_en": "Put a block on each side of the front foot.",
+        "instruction_hi": "अगले पैर के दोनों ओर एक-एक ब्लॉक रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hinge forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "With a long spine, tip forward slightly over the front leg and rest your hands on the blocks. Keep the front knee soft.",
+        "instruction_hi": "रीढ़ लंबी रखते हुए अगले पैर के ऊपर थोड़ा आगे झुकें और हाथ ब्लॉक पर टिकाएँ। अगला घुटना थोड़ा ढीला रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths with both legs active.",
+        "instruction_hi": "दोनों पैरों को सक्रिय रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Rise with a long back, switch feet, and repeat with the left foot forward.",
+        "instruction_hi": "पीठ लंबी रखते हुए उठें, पैर बदलें और बायाँ पैर आगे रखकर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the hamstrings and calves, encourages a long spine and builds balance in the legs.",
+    "benefits_hi": "हैमस्ट्रिंग और पिंडलियों को खींचता है, रीढ़ को लंबा रखने को बढ़ावा देता है और पैरों में संतुलन बनाता है।",
+    "cautions_en": "Take care with hamstring injuries, sciatica, lower back pain, uncontrolled high blood pressure or glaucoma. Keep the fold small and the front knee bent.",
+    "cautions_hi": "हैमस्ट्रिंग की चोट, साइटिका, कमर दर्द, अनियंत्रित उच्च रक्तचाप या ग्लूकोमा में सावधानी रखें। कम झुकें और अगला घुटना मोड़कर रखें।",
+    "modifications_en": "Shorten the stance further, use a chair seat for the hands, or stay upright with hands on the hips.",
+    "modifications_hi": "पैरों के बीच दूरी और कम करें, हाथों के लिए कुर्सी की सीट का उपयोग करें, या हाथ कमर पर रखकर सीधे रहें।",
+    "video": {
+      "id": "LTe3CO7Vtxs",
+      "title": "Pyramid Pose - Parsvottanasana - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Warrior I": {
+    "title_hi": "वीरभद्रासन १",
+    "overview_en": "Warrior I is a strong standing lunge with the chest facing forward. The front knee bends gently over the ankle while the back leg stays long, giving strength to the legs and a stretch to the front of the back hip.",
+    "overview_hi": "वीरभद्रासन १ छाती को सामने रखकर किया जाने वाला मज़बूत खड़ा लंज आसन है। अगला घुटना टखने के ऊपर धीरे से मुड़ता है और पिछला पैर लंबा रहता है, जिससे पैरों में ताक़त और पिछले कूल्हे के आगे के हिस्से में खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Step back",
+        "title_hi": "पैर पीछे करें",
+        "instruction_en": "From standing, step the left foot back a comfortable distance and turn it slightly out with the heel down.",
+        "instruction_hi": "खड़े होकर बायाँ पैर आराम से पीछे रखें और एड़ी ज़मीन पर रखते हुए थोड़ा बाहर घुमाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Square the hips",
+        "title_hi": "कूल्हे सामने करें",
+        "instruction_en": "Keep the feet a little apart widthwise for balance and face the hips and chest forward.",
+        "instruction_hi": "संतुलन के लिए पैरों को चौड़ाई में थोड़ा अलग रखें और कूल्हे व छाती सामने करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bend the front knee",
+        "title_hi": "अगला घुटना मोड़ें",
+        "instruction_en": "Bend the right knee gently, keeping it over the ankle.",
+        "instruction_hi": "दाएँ घुटने को धीरे से मोड़ें और उसे टखने के ऊपर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the arms",
+        "title_hi": "हाथ उठाएँ",
+        "instruction_en": "Raise the arms forward and up, shoulders relaxed.",
+        "instruction_hi": "हाथ आगे से ऊपर उठाएँ, कंधे ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths with the back leg strong.",
+        "instruction_hi": "पिछले पैर को मज़बूत रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the arms, step forward to standing, and repeat with the right foot back.",
+        "instruction_hi": "हाथ नीचे लाएँ, आगे आकर खड़े हों और दायाँ पैर पीछे रखकर दोहराएँ।",
+        "seconds": 50
+      }
+    ],
+    "benefits_en": "Strengthens the legs and buttocks, stretches the hip flexors and calves, and builds stamina and focus.",
+    "benefits_hi": "पैरों और नितंबों को मज़बूत करता है, कूल्हे के आगे की मांसपेशियों और पिंडलियों को खींचता है, और सहनशक्ति व एकाग्रता बढ़ाता है।",
+    "cautions_en": "Take care with knee, hip or ankle problems, and keep the bend shallow. Keep the arms lower with shoulder injuries or high blood pressure, and the gaze forward with neck problems.",
+    "cautions_hi": "घुटने, कूल्हे या टखने की समस्या में सावधानी रखें और कम मोड़ें। कंधे की चोट या उच्च रक्तचाप में हाथ नीचे रखें, और गर्दन की समस्या में नज़र सामने रखें।",
+    "modifications_en": "Shorten the stance, keep hands on the hips, lift the back heel, or practise the chair version.",
+    "modifications_hi": "पैरों के बीच दूरी कम करें, हाथ कमर पर रखें, पिछली एड़ी उठाएँ, या कुर्सी वाला रूप करें।",
+    "video": {
+      "id": "5rT--p_cLOc",
+      "title": "Warrior One Yoga Pose - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Warrior II": {
+    "title_hi": "वीरभद्रासन २",
+    "overview_en": "Warrior II is a wide standing pose with the front knee bent toward the toes and the arms reaching out to the sides. It feels strong, steady and open across the hips and chest.",
+    "overview_hi": "वीरभद्रासन २ पैर चौड़े करके खड़े होकर किया जाने वाला आसन है, जिसमें अगला घुटना पंजों की ओर मुड़ता है और हाथ दोनों ओर फैलते हैं। यह कूल्हों और छाती में मज़बूत, स्थिर और खुला महसूस होता है।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Turn the front foot",
+        "title_hi": "अगला पैर घुमाएँ",
+        "instruction_en": "Turn the right foot out to point to the front of the mat and the left toes slightly in.",
+        "instruction_hi": "दाएँ पैर को मैट के आगे की ओर घुमाएँ और बाएँ पंजों को थोड़ा अंदर करें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Open the arms",
+        "title_hi": "हाथ खोलें",
+        "instruction_en": "Lift the arms out to the sides at shoulder height, palms down.",
+        "instruction_hi": "हाथों को कंधे की ऊँचाई पर दोनों ओर उठाएँ, हथेलियाँ नीचे।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bend the front knee",
+        "title_hi": "अगला घुटना मोड़ें",
+        "instruction_en": "Bend the right knee toward the right toes, keeping the torso upright between the legs.",
+        "instruction_hi": "दाएँ घुटने को दाएँ पंजों की ओर मोड़ें और धड़ को पैरों के बीच सीधा रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Gaze over the front hand and breathe naturally.",
+        "instruction_hi": "आगे वाले हाथ के ऊपर देखें और सहज साँस लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Straighten the leg, turn the feet to face the other way and repeat to the left.",
+        "instruction_hi": "पैर सीधा करें, पंजों को दूसरी ओर घुमाएँ और बाईं ओर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the legs, opens the hips and chest, and builds stamina and concentration.",
+    "benefits_hi": "पैरों को मज़बूत करता है, कूल्हों और छाती को खोलता है, और सहनशक्ति व एकाग्रता बढ़ाता है।",
+    "cautions_en": "Take care with knee, hip or groin problems; keep the knee over the ankle, never past the toes. Lower the arms with shoulder pain or high blood pressure, and look forward with neck problems.",
+    "cautions_hi": "घुटने, कूल्हे या जाँघ के अंदरूनी हिस्से की समस्या में सावधानी रखें, घुटना टखने के ऊपर रखें, पंजों से आगे नहीं। कंधे में दर्द या उच्च रक्तचाप में हाथ नीचे रखें, और गर्दन की समस्या में सामने देखें।",
+    "modifications_en": "Shorten the stance, bend the knee less, keep the hands on the hips, or use the chair version.",
+    "modifications_hi": "पैरों के बीच दूरी कम करें, घुटना कम मोड़ें, हाथ कमर पर रखें, या कुर्सी वाला रूप करें।",
+    "video": {
+      "id": "4Ejz7IgODlU",
+      "title": "Warrior 2 Yoga Pose - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Reverse Warrior": {
+    "title_hi": "विपरीत वीरभद्रासन",
+    "overview_en": "Reverse Warrior is a side-bending variation of Warrior II. From a shallow Warrior II, the front arm reaches up and back while the back hand rests lightly on the rear thigh, opening the whole side of the body.",
+    "overview_hi": "विपरीत वीरभद्रासन, वीरभद्रासन २ का बगल में झुकने वाला रूप है। हल्के वीरभद्रासन २ से अगला हाथ ऊपर और पीछे जाता है और पिछला हाथ पिछली जाँघ पर हल्का टिकता है, जिससे शरीर की पूरी एक ओर खुलती है।",
+    "steps": [
+      {
+        "title_en": "Start in Warrior II",
+        "title_hi": "वीरभद्रासन २ से शुरू करें",
+        "instruction_en": "Set up a shallow Warrior II with the right knee bent.",
+        "instruction_hi": "दायाँ घुटना मोड़कर हल्का वीरभद्रासन २ बनाएँ।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Lower the back hand",
+        "title_hi": "पिछला हाथ नीचे करें",
+        "instruction_en": "Rest the left hand lightly on the back of the left thigh. Do not lean on it.",
+        "instruction_hi": "बायाँ हाथ हल्के से बाईं जाँघ के पीछे रखें। उस पर वज़न न डालें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach up and back",
+        "title_hi": "ऊपर और पीछे खिंचें",
+        "instruction_en": "Lift the right arm up and arc gently back, keeping the front knee steady.",
+        "instruction_hi": "दायाँ हाथ ऊपर उठाएँ और धीरे से पीछे की ओर झुकें, अगला घुटना स्थिर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Breathe naturally, feeling length along the right side.",
+        "instruction_hi": "सहज साँस लें और दाईं ओर लंबाई महसूस करें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Return to Warrior II, straighten the legs, and repeat on the left side.",
+        "instruction_hi": "वीरभद्रासन २ में लौटें, पैर सीधे करें और बाईं ओर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the side body and shoulders while strengthening the legs. Many people find it energising.",
+    "benefits_hi": "पैरों को मज़बूत करते हुए शरीर की बगलों और कंधों को खींचता है। बहुत से लोगों को यह ऊर्जा देने वाला लगता है।",
+    "cautions_en": "Keep the arc small with lower back pain, shoulder injuries or neck problems (keep the gaze forward). Take care with knee or hip pain.",
+    "cautions_hi": "कमर दर्द, कंधे की चोट या गर्दन की समस्या में कम झुकें (नज़र सामने रखें)। घुटने या कूल्हे के दर्द में सावधानी रखें।",
+    "modifications_en": "Keep the top hand on the head or hip, shorten the stance, or practise the chair version.",
+    "modifications_hi": "ऊपर वाला हाथ सिर या कमर पर रखें, पैरों के बीच दूरी कम करें, या कुर्सी वाला रूप करें।",
+    "video": {
+      "id": "uYNNllDJsO8",
+      "title": "How To Do Reverse Warrior Tutorial - Viparita Virabhadrasana | MoreYoga",
+      "author": "MoreYoga",
+      "match": "exact"
+    }
+  },
+  "Humble Warrior": {
+    "title_hi": "बद्ध वीरभद्रासन",
+    "overview_en": "Humble Warrior is a bowing variation of Warrior I. With hands clasped behind you, you tip the chest a small amount forward and down over the front leg, opening the shoulders while the legs stay strong.",
+    "overview_hi": "बद्ध वीरभद्रासन, वीरभद्रासन १ का झुककर प्रणाम करने जैसा रूप है। पीछे हाथ जोड़कर आप छाती को अगले पैर के ऊपर थोड़ा आगे और नीचे झुकाते हैं, जिससे पैरों को मज़बूत रखते हुए कंधे खुलते हैं।",
+    "steps": [
+      {
+        "title_en": "Start in Warrior I",
+        "title_hi": "वीरभद्रासन १ से शुरू करें",
+        "instruction_en": "Set up a stable Warrior I with the right foot forward and the feet a little apart widthwise.",
+        "instruction_hi": "दायाँ पैर आगे और पैर चौड़ाई में थोड़े अलग रखकर स्थिर वीरभद्रासन १ बनाएँ।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Clasp the hands",
+        "title_hi": "हाथ पीछे जोड़ें",
+        "instruction_en": "Bring the hands behind your back and interlace the fingers, or hold a strap.",
+        "instruction_hi": "हाथ पीठ के पीछे लाएँ और उँगलियाँ फँसाएँ, या पट्टा पकड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bow forward",
+        "title_hi": "आगे झुकें",
+        "instruction_en": "Open the chest, then tip forward a small amount over the front leg, keeping the neck long.",
+        "instruction_hi": "छाती खोलें, फिर गर्दन लंबी रखते हुए अगले पैर के ऊपर थोड़ा आगे झुकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths with the legs firm.",
+        "instruction_hi": "पैरों को मज़बूत रखते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Rise slowly to upright, release the hands, step forward and repeat with the left foot forward.",
+        "instruction_hi": "धीरे से सीधे हों, हाथ छोड़ें, आगे आएँ और बायाँ पैर आगे रखकर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Opens the chest and shoulders, stretches the hips and builds leg strength and balance.",
+    "benefits_hi": "छाती और कंधों को खोलता है, कूल्हों को खींचता है और पैरों में ताक़त व संतुलन बनाता है।",
+    "cautions_en": "Skip or keep upright with glaucoma, uncontrolled high blood pressure, dizziness, shoulder injury or low back problems. Rise slowly from the bow.",
+    "cautions_hi": "ग्लूकोमा, अनियंत्रित उच्च रक्तचाप, चक्कर, कंधे की चोट या कमर की समस्या में न करें या सीधे रहें। झुकने के बाद धीरे से उठें।",
+    "modifications_en": "Hold a strap instead of clasping, stay upright without bowing, or shorten the stance.",
+    "modifications_hi": "हाथ जोड़ने की बजाय पट्टा पकड़ें, झुके बिना सीधे रहें, या पैरों के बीच दूरी कम करें।",
+    "video": {
+      "id": "m39bVCSwz9I",
+      "title": "How to do Humble Warrior Yoga Pose Step-By-Step, Plus Modifications and Variations for Beginners",
+      "author": "Di Hickman",
+      "match": "exact"
+    }
+  },
+  "Extended Triangle": {
+    "title_hi": "उत्थित त्रिकोणासन",
+    "overview_en": "Extended Triangle is a wide-legged standing pose in which the torso tilts over a long front leg. With the lower hand on a high block and the chest open, the body forms clear triangles and stretches along both sides.",
+    "overview_hi": "उत्थित त्रिकोणासन पैर चौड़े करके खड़े होकर किया जाने वाला आसन है, जिसमें धड़ लंबे अगले पैर के ऊपर झुकता है। नीचे वाला हाथ ऊँचे ब्लॉक पर और छाती खुली रहने से शरीर त्रिकोण आकार बनाता है और दोनों ओर खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Turn the front foot",
+        "title_hi": "अगला पैर घुमाएँ",
+        "instruction_en": "Turn the right foot out and the left toes slightly in. Place a high block outside the right foot.",
+        "instruction_hi": "दाएँ पैर को बाहर घुमाएँ और बाएँ पंजों को थोड़ा अंदर करें। दाएँ पैर के बाहर ऊँचा ब्लॉक रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach and tilt",
+        "title_hi": "खिंचें और झुकें",
+        "instruction_en": "With arms at shoulder height, reach forward over the right leg, then tilt the torso down and rest the right hand on the block.",
+        "instruction_hi": "हाथ कंधे की ऊँचाई पर रखकर दाएँ पैर के ऊपर आगे खिंचें, फिर धड़ को झुकाकर दायाँ हाथ ब्लॉक पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Open the chest",
+        "title_hi": "छाती खोलें",
+        "instruction_en": "Keep the front knee soft and lift the left arm up, turning the chest slightly upward.",
+        "instruction_hi": "अगला घुटना थोड़ा ढीला रखें और बायाँ हाथ ऊपर उठाकर छाती को थोड़ा ऊपर की ओर घुमाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Breathe naturally with the neck relaxed; look forward or down if that feels better.",
+        "instruction_hi": "गर्दन ढीली रखते हुए सहज साँस लें; बेहतर लगे तो सामने या नीचे देखें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Press into the feet to rise, turn the feet, and repeat on the left side.",
+        "instruction_hi": "पैरों से दबाव देकर उठें, पंजे घुमाएँ और बाईं ओर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the legs, hips and side body, opens the chest and builds steadiness in the legs.",
+    "benefits_hi": "पैरों, कूल्हों और शरीर की बगलों को खींचता है, छाती खोलता है और पैरों में स्थिरता बनाता है।",
+    "cautions_en": "Take care with low blood pressure, dizziness, neck problems (keep the gaze down), hamstring injury or knee hyperextension. Avoid locking the front knee.",
+    "cautions_hi": "निम्न रक्तचाप, चक्कर, गर्दन की समस्या (नज़र नीचे रखें), हैमस्ट्रिंग की चोट या घुटने के ज़्यादा पीछे मुड़ने में सावधानी रखें। अगले घुटने को लॉक न करें।",
+    "modifications_en": "Use a higher block or chair seat, keep the top hand on the hip, or practise with your back against a wall.",
+    "modifications_hi": "ऊँचे ब्लॉक या कुर्सी की सीट का उपयोग करें, ऊपर वाला हाथ कमर पर रखें, या पीठ दीवार से सटाकर करें।",
+    "video": {
+      "id": "upFYlxZHif0",
+      "title": "Triangle Pose  |  Trikonasana  |  Foundations of Yoga",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Extended Side Angle": {
+    "title_hi": "उत्थित पार्श्वकोणासन",
+    "overview_en": "Extended Side Angle is a deep side stretch from a bent-knee lunge. The lower forearm rests on the front thigh while the top arm reaches, creating one long line from the back foot to the fingertips.",
+    "overview_hi": "उत्थित पार्श्वकोणासन मुड़े घुटने वाले लंज से किया जाने वाला गहरा बगल का खिंचाव है। नीचे वाली बाँह अगली जाँघ पर टिकती है और ऊपर वाला हाथ फैलता है, जिससे पिछले पैर से उँगलियों तक एक लंबी रेखा बनती है।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Bend the front knee",
+        "title_hi": "अगला घुटना मोड़ें",
+        "instruction_en": "Turn the right foot out and bend the right knee into a short lunge, knee over ankle.",
+        "instruction_hi": "दाएँ पैर को बाहर घुमाएँ और दाएँ घुटने को मोड़कर छोटा लंज बनाएँ, घुटना टखने के ऊपर।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Rest the forearm",
+        "title_hi": "बाँह टिकाएँ",
+        "instruction_en": "Lean to the right and rest the right forearm on the right thigh.",
+        "instruction_hi": "दाईं ओर झुकें और दाईं बाँह को दाईं जाँघ पर टिकाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach the top arm",
+        "title_hi": "ऊपर वाला हाथ फैलाएँ",
+        "instruction_en": "Lift the left arm up or over the ear, turning the chest slightly upward.",
+        "instruction_hi": "बायाँ हाथ ऊपर या कान के ऊपर से आगे फैलाएँ और छाती को थोड़ा ऊपर घुमाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths, pressing into the outer edge of the back foot.",
+        "instruction_hi": "पिछले पैर के बाहरी किनारे से दबाव देते हुए कुछ सहज साँसों तक रुकें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Press up through the legs, turn the feet and repeat on the left side.",
+        "instruction_hi": "पैरों से दबाव देकर ऊपर आएँ, पंजे घुमाएँ और बाईं ओर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the legs and stretches the side body, hips and groin, building stamina.",
+    "benefits_hi": "पैरों को मज़बूत करता है और शरीर की बगलों, कूल्हों और जाँघ के अंदरूनी हिस्से को खींचता है, जिससे सहनशक्ति बढ़ती है।",
+    "cautions_en": "Take care with knee, hip or shoulder injuries and neck problems (keep the gaze down). Avoid with dizziness or very low blood pressure.",
+    "cautions_hi": "घुटने, कूल्हे या कंधे की चोट और गर्दन की समस्या में सावधानी रखें (नज़र नीचे रखें)। चक्कर या बहुत कम रक्तचाप में न करें।",
+    "modifications_en": "Keep the top hand on the hip, shorten the stance, or practise the chair version.",
+    "modifications_hi": "ऊपर वाला हाथ कमर पर रखें, पैरों के बीच दूरी कम करें, या कुर्सी वाला रूप करें।",
+    "video": {
+      "id": "qXlFNjzLIWA",
+      "title": "How to do EXTENDED SIDE ANGLE POSE (Utthita Parsvakonasana) | step by step | Iyengar Yoga",
+      "author": "Heather Kitchen Yoga",
+      "match": "exact"
+    }
+  },
+  "High Lunge": {
+    "title_hi": "अष्ट चंद्रासन",
+    "overview_en": "High Lunge is a standing lunge with the back heel lifted. With the front knee bent a little and hands at the hips, the legs work strongly while the front of the back hip lengthens.",
+    "overview_hi": "अष्ट चंद्रासन पिछली एड़ी उठाकर किया जाने वाला खड़ा लंज है। अगला घुटना थोड़ा मोड़कर और हाथ कमर पर रखकर पैर मज़बूती से काम करते हैं और पिछले कूल्हे का आगे का हिस्सा लंबा होता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Step back",
+        "title_hi": "पैर पीछे करें",
+        "instruction_en": "Step the left foot back and stay on the ball of the foot with the heel raised.",
+        "instruction_hi": "बायाँ पैर पीछे रखें और एड़ी उठाकर पंजे के आगे वाले हिस्से पर टिकें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Bend the front knee",
+        "title_hi": "अगला घुटना मोड़ें",
+        "instruction_en": "Bend the right knee a little, keeping it over the ankle. Hands rest at the hips.",
+        "instruction_hi": "दाएँ घुटने को थोड़ा मोड़ें और टखने के ऊपर रखें। हाथ कमर पर रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen",
+        "title_hi": "लंबा करें",
+        "instruction_en": "Lift the chest and keep the back leg long and active.",
+        "instruction_hi": "छाती उठाएँ और पिछले पैर को लंबा और सक्रिय रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths. Raise the arms only if you feel steady.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें। स्थिर महसूस हो तभी हाथ ऊपर उठाएँ।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Step forward to standing and repeat with the right foot back.",
+        "instruction_hi": "आगे आकर खड़े हों और दायाँ पैर पीछे रखकर दोहराएँ।",
+        "seconds": 45
+      }
+    ],
+    "benefits_en": "Strengthens the legs and core, stretches the hip flexors and builds balance.",
+    "benefits_hi": "पैरों और पेट की मांसपेशियों को मज़बूत करता है, कूल्हे के आगे की मांसपेशियों को खींचता है और संतुलन बनाता है।",
+    "cautions_en": "Take care with knee or ankle problems, balance difficulties or high blood pressure (keep the hands on the hips). Avoid letting the front knee move past the toes.",
+    "cautions_hi": "घुटने या टखने की समस्या, संतुलन की कठिनाई या उच्च रक्तचाप में सावधानी रखें (हाथ कमर पर रखें)। अगले घुटने को पंजों से आगे न जाने दें।",
+    "modifications_en": "Lower the back knee to a folded blanket, hold a chair or wall for balance, or shorten the stance.",
+    "modifications_hi": "पिछला घुटना मुड़े कंबल पर टिकाएँ, संतुलन के लिए कुर्सी या दीवार पकड़ें, या पैरों के बीच दूरी कम करें।",
+    "video": {
+      "id": "04Jhr0SNQas",
+      "title": "Yoga Poses: High Lunge | Kristin Olson | YogaUOnline",
+      "author": "YogaUOnline",
+      "match": "exact"
+    }
+  },
+  "Skandasana Side Lunge": {
+    "title_hi": "स्कंदासन",
+    "overview_en": "Skandasana Side Lunge is a wide-stance lunge to one side. You shift toward one bent knee while the other leg stays long, opening the inner thigh of the straight leg.",
+    "overview_hi": "स्कंदासन पैर चौड़े करके एक ओर किया जाने वाला लंज है। आप एक मुड़े घुटने की ओर खिसकते हैं और दूसरा पैर लंबा रहता है, जिससे सीधे पैर की जाँघ का अंदरूनी हिस्सा खुलता है।",
+    "steps": [
+      {
+        "title_en": "Take a wide stance",
+        "title_hi": "पैर चौड़े करें",
+        "instruction_en": "From standing, step your feet about one leg-length apart, keeping the feet parallel and the weight even.",
+        "instruction_hi": "खड़े होकर पैरों को लगभग एक पैर की लंबाई जितना दूर रखें, पैर समानांतर और वज़न बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Turn the toes out",
+        "title_hi": "पंजे बाहर घुमाएँ",
+        "instruction_en": "Turn both feet slightly out and place your hands on your thighs or together at the chest.",
+        "instruction_hi": "दोनों पंजे थोड़े बाहर घुमाएँ और हाथ जाँघों पर या छाती के सामने जोड़कर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Shift to the right",
+        "title_hi": "दाईं ओर खिसकें",
+        "instruction_en": "Bend the right knee and shift your weight toward it while the left leg stays long. Keep the bend shallow.",
+        "instruction_hi": "दायाँ घुटना मोड़ें और वज़न उसकी ओर ले जाएँ, बायाँ पैर लंबा रहे। मोड़ कम रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the chest lifted and the right knee over the toes. Breathe naturally.",
+        "instruction_hi": "छाती उठी रखें और दायाँ घुटना पंजों की सीध में रखें। सहज साँस लें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Press back to centre and shift to the left.",
+        "instruction_hi": "दबाव देकर बीच में लौटें और बाईं ओर खिसकें।",
+        "seconds": 35
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to centre and step the feet together.",
+        "instruction_hi": "बीच में लौटें और पैरों को पास लाएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the inner thighs and hips and strengthens the legs.",
+    "benefits_hi": "जाँघों के अंदरूनी हिस्से और कूल्हों को खींचता है और पैरों को मज़बूत करता है।",
+    "cautions_en": "Take care with knee, hip or groin problems, and keep the lunge shallow. Stand near support if balance is uncertain.",
+    "cautions_hi": "घुटने, कूल्हे या जाँघ के अंदरूनी हिस्से की समस्या में सावधानी रखें और कम झुकें। संतुलन अनिश्चित हो तो सहारे के पास खड़े हों।",
+    "modifications_en": "Rest the hands on blocks or a chair in front, keep the heel of the bent leg down, and shorten the stance.",
+    "modifications_hi": "हाथ सामने ब्लॉक या कुर्सी पर रखें, मुड़े पैर की एड़ी ज़मीन पर रखें, और पैरों के बीच दूरी कम करें।",
+    "video": {
+      "id": "FI73pG20Xh0",
+      "title": "How To: Side Lunge (Skandasana) Modifications & Tips",
+      "author": "Black Yogi Nico Marie",
+      "match": "exact"
+    }
+  },
+  "Gentle Standing Backbend": {
+    "title_hi": "अनुवित्तासन",
+    "overview_en": "Gentle Standing Backbend is a small, supported backward lift. With the hands supporting the back of the hips, the chest lifts slightly while the gaze stays ahead, opening the front of the body.",
+    "overview_hi": "अनुवित्तासन सहारे के साथ पीछे की ओर हल्का झुकने का आसन है। हाथों से कूल्हों के पीछे सहारा देकर छाती थोड़ी ऊपर उठती है और नज़र सामने रहती है, जिससे शरीर का आगे का हिस्सा खुलता है।",
+    "steps": [
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे खड़े हों",
+        "instruction_en": "Stand at the front of your mat with feet hip-width apart and weight even on both feet. Let the arms rest by your sides.",
+        "instruction_hi": "मैट के आगे वाले हिस्से में पैर कूल्हों की चौड़ाई पर रखकर खड़े हों और वज़न दोनों पैरों पर बराबर रखें। हाथ बगल में ढीले रहें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Support the hips",
+        "title_hi": "कूल्हों को सहारा दें",
+        "instruction_en": "Place your palms on the back of your hips or lower back, fingers pointing down.",
+        "instruction_hi": "हथेलियाँ कूल्हों के पीछे या कमर पर रखें, उँगलियाँ नीचे की ओर।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Lift the chest",
+        "title_hi": "छाती उठाएँ",
+        "instruction_en": "Draw the elbows gently toward each other and lift the chest slightly up. Keep the gaze ahead.",
+        "instruction_hi": "कोहनियों को धीरे से पास लाएँ और छाती को थोड़ा ऊपर उठाएँ। नज़र सामने रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Keep the legs steady and the neck long. Breathe naturally.",
+        "instruction_hi": "पैर स्थिर और गर्दन लंबी रखें। सहज साँस लें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Return upright",
+        "title_hi": "सीधे लौटें",
+        "instruction_en": "Slowly come back to upright and release the hands.",
+        "instruction_hi": "धीरे से सीधे हों और हाथ छोड़ें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Opens the chest and front of the body and counters forward slouching.",
+    "benefits_hi": "छाती और शरीर के आगे के हिस्से को खोलता है और आगे झुकने की आदत के उलट काम करता है।",
+    "cautions_en": "Avoid or keep very small with lower back pain, spondylolisthesis, neck injury, dizziness, recent abdominal surgery or uncontrolled blood pressure. Do not drop the head back.",
+    "cautions_hi": "कमर दर्द, स्पॉन्डिलोलिस्थेसिस, गर्दन की चोट, चक्कर, हाल की पेट की सर्जरी या अनियंत्रित रक्तचाप में न करें या बहुत कम करें। सिर को पीछे न गिराएँ।",
+    "modifications_en": "Stand facing a wall with hands on it and lift the chest slightly, or simply roll the shoulders back.",
+    "modifications_hi": "दीवार की ओर मुँह करके हाथ दीवार पर रखें और छाती को थोड़ा उठाएँ, या बस कंधे पीछे घुमाएँ।",
+    "video": {
+      "id": "Sl3OLAA1SZs",
+      "title": "Pose of the Week - Standing Back Bend - Modifications and Wall Assist",
+      "author": "Warrior ONE Yoga & Fitness Studios",
+      "match": "exact"
+    }
+  },
+  "Garland Squat": {
+    "title_hi": "मालासन",
+    "overview_en": "Garland Squat is a supported deep squat with the feet a little wide. You lower the hips only as far as comfortable, using a stable support, and feel the hips and ankles gently open.",
+    "overview_hi": "मालासन पैर थोड़े चौड़े रखकर सहारे के साथ किया जाने वाला गहरा बैठने का आसन है। आप स्थिर सहारे का उपयोग करते हुए कूल्हों को केवल उतना नीचे लाते हैं जितना आरामदायक हो, और कूल्हे व टखने धीरे से खुलते हैं।",
+    "steps": [
+      {
+        "title_en": "Set the feet",
+        "title_hi": "पैर रखें",
+        "instruction_en": "Stand with feet a little wider than hips, toes slightly out, facing a stable chair or holding a fixed support.",
+        "instruction_hi": "स्थिर कुर्सी के सामने या किसी स्थिर सहारे को पकड़कर पैर कूल्हों से थोड़े चौड़े और पंजे थोड़े बाहर रखकर खड़े हों।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lower the hips",
+        "title_hi": "कूल्हे नीचे लाएँ",
+        "instruction_en": "Holding the support, bend the knees and lower the hips only as far as comfortable.",
+        "instruction_hi": "सहारा पकड़े हुए घुटने मोड़ें और कूल्हों को केवल उतना नीचे लाएँ जितना आरामदायक हो।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align",
+        "title_hi": "संरेखण",
+        "instruction_en": "Keep the knees in line with the toes and the chest lifted. Heels can rest on a folded blanket.",
+        "instruction_hi": "घुटने पंजों की सीध में और छाती उठी रखें। एड़ियाँ मुड़े कंबल पर टिका सकते हैं।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths, palms together at the chest if steady.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें, स्थिर हों तो हथेलियाँ छाती के सामने जोड़ें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Rise slowly",
+        "title_hi": "धीरे से उठें",
+        "instruction_en": "Hold the support and press through the feet to come up slowly.",
+        "instruction_hi": "सहारा पकड़कर पैरों से दबाव देते हुए धीरे से ऊपर आएँ।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Opens the hips and ankles, stretches the lower back and strengthens the legs.",
+    "benefits_hi": "कूल्हों और टखनों को खोलता है, कमर को खींचता है और पैरों को मज़बूत करता है।",
+    "cautions_en": "Avoid or use a high seat if you have knee injuries, recent knee or hip surgery, or ankle problems. Pregnant women should only squat with support and guidance.",
+    "cautions_hi": "घुटने की चोट, हाल की घुटने या कूल्हे की सर्जरी, या टखने की समस्या हो तो न करें या ऊँची सीट का उपयोग करें। गर्भवती महिलाएँ केवल सहारे और मार्गदर्शन के साथ बैठें।",
+    "modifications_en": "Sit on a block or low stool between the feet, place a rolled blanket under the heels, or keep the squat shallow.",
+    "modifications_hi": "पैरों के बीच ब्लॉक या छोटे स्टूल पर बैठें, एड़ियों के नीचे लिपटा कंबल रखें, या कम नीचे बैठें।",
+    "video": {
+      "id": "IXpJEqssze8",
+      "title": "Garland Pose - Foundations of Yoga",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Wall Half Forward Fold": {
+    "title_hi": "दीवार के सहारे अर्ध उत्तानासन",
+    "overview_en": "Wall Half Forward Fold is a supported version of Ardha Uttanasana. With the palms on a wall, you step back to hinge at the hips with a long back, making an L-shape that stretches the back, shoulders and backs of the legs.",
+    "overview_hi": "दीवार के सहारे अर्ध उत्तानासन, अर्ध उत्तानासन का सहारे वाला रूप है। हथेलियाँ दीवार पर रखकर आप पीछे हटते हैं और पीठ लंबी रखकर कूल्हों से झुकते हैं, जिससे अंग्रेज़ी के L जैसा आकार बनता है और पीठ, कंधों व पैरों के पिछले हिस्से में खिंचाव आता है।",
+    "steps": [
+      {
+        "title_en": "Face the wall",
+        "title_hi": "दीवार की ओर खड़े हों",
+        "instruction_en": "Stand facing a wall and place the palms on it at about hip or chest height.",
+        "instruction_hi": "दीवार की ओर मुँह करके खड़े हों और हथेलियाँ लगभग कूल्हे या छाती की ऊँचाई पर दीवार पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Step back",
+        "title_hi": "पीछे हटें",
+        "instruction_en": "Walk the feet back until the arms are straight and you can hinge at the hips.",
+        "instruction_hi": "पैरों को पीछे ले जाएँ जब तक हाथ सीधे न हो जाएँ और आप कूल्हों से झुक न सकें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lengthen the back",
+        "title_hi": "पीठ लंबी करें",
+        "instruction_en": "Keep the back long and the head between the arms. Keep the knees soft.",
+        "instruction_hi": "पीठ लंबी और सिर दोनों हाथों के बीच रखें। घुटने थोड़े ढीले रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold and breathe naturally, feeling the shoulders and back lengthen.",
+        "instruction_hi": "रुकें और सहज साँस लें, कंधों और पीठ को लंबा होते महसूस करें।",
+        "seconds": 30
+      },
+      {
+        "title_en": "Walk in",
+        "title_hi": "वापस आएँ",
+        "instruction_en": "Walk the feet back toward the wall and come up to standing.",
+        "instruction_hi": "पैरों को दीवार की ओर वापस लाएँ और खड़े हों।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the shoulders, back and hamstrings with the support of a wall, making it accessible for many people.",
+    "benefits_hi": "दीवार के सहारे कंधों, पीठ और हैमस्ट्रिंग को खींचता है, जिससे यह बहुत से लोगों के लिए आसान हो जाता है।",
+    "cautions_en": "Take care with shoulder injuries, lower back pain or tight hamstrings; bend the knees and keep the hands higher if needed.",
+    "cautions_hi": "कंधे की चोट, कमर दर्द या जकड़ी हैमस्ट्रिंग में सावधानी रखें; ज़रूरत हो तो घुटने मोड़ें और हाथ ऊँचे रखें।",
+    "modifications_en": "Place the hands higher on the wall, or use the back of a sturdy chair or a kitchen counter.",
+    "modifications_hi": "हाथ दीवार पर ऊँचे रखें, या मज़बूत कुर्सी की पीठ या रसोई के काउंटर का उपयोग करें।",
+    "video": {
+      "id": "exWa7WM3rVY",
+      "title": "Standing Half Forward Bend (Ardha Uttanasana) Tutorial",
+      "author": "One Yoga",
+      "match": "group"
+    }
+  },
+  "Standing Hand-to-Big-Toe Prep": {
+    "title_hi": "उत्थित हस्त पादांगुष्ठासन (तैयारी)",
+    "overview_en": "This preparation for Utthita Hasta Padangusthasana is a supported standing balance. Holding a fixed support, you lift one bent knee a little and build steadiness on the standing leg.",
+    "overview_hi": "उत्थित हस्त पादांगुष्ठासन की यह तैयारी सहारे के साथ खड़े होकर संतुलन का अभ्यास है। किसी स्थिर सहारे को पकड़कर आप एक मुड़ा हुआ घुटना थोड़ा उठाते हैं और खड़े पैर पर स्थिरता बनाते हैं।",
+    "steps": [
+      {
+        "title_en": "Stand by support",
+        "title_hi": "सहारे के पास खड़े हों",
+        "instruction_en": "Stand beside a wall, counter or sturdy chair and hold it with your left hand.",
+        "instruction_hi": "दीवार, काउंटर या मज़बूत कुर्सी के बगल में खड़े हों और बाएँ हाथ से उसे पकड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Lift the right knee",
+        "title_hi": "दायाँ घुटना उठाएँ",
+        "instruction_en": "Shift weight to the left leg and lift the right knee a little, keeping it bent.",
+        "instruction_hi": "वज़न बाएँ पैर पर ले जाएँ और दाएँ घुटने को मोड़े हुए थोड़ा ऊपर उठाएँ।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Stand tall",
+        "title_hi": "सीधे रहें",
+        "instruction_en": "Keep the standing knee soft and the hips level. Rest the right hand on the right thigh.",
+        "instruction_hi": "खड़े पैर का घुटना थोड़ा ढीला और कूल्हे बराबर रखें। दायाँ हाथ दाईं जाँघ पर रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold for a few natural breaths. Set the foot down any time you feel unsteady.",
+        "instruction_hi": "कुछ सहज साँसों तक रुकें। अस्थिर लगे तो किसी भी समय पैर नीचे रखें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the foot, turn around, hold the support with the right hand and lift the left knee.",
+        "instruction_hi": "पैर नीचे रखें, घूमें, दाएँ हाथ से सहारा पकड़ें और बायाँ घुटना उठाएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Builds balance, strengthens the standing leg and gently works the hip of the lifted leg.",
+    "benefits_hi": "संतुलन बनाता है, खड़े पैर को मज़बूत करता है और उठे पैर के कूल्हे को हल्का काम देता है।",
+    "cautions_en": "Always use support if you have balance problems, dizziness or a history of falls. Take care with hip, knee or ankle injuries and lower back pain.",
+    "cautions_hi": "संतुलन की समस्या, चक्कर या गिरने का इतिहास हो तो हमेशा सहारा लें। कूल्हे, घुटने या टखने की चोट और कमर दर्द में सावधानी रखें।",
+    "modifications_en": "Lift only the heel, keep the toes on the floor, or practise the knee lift seated on a chair.",
+    "modifications_hi": "केवल एड़ी उठाएँ, पंजे ज़मीन पर रखें, या कुर्सी पर बैठकर घुटना उठाने का अभ्यास करें।",
+    "video": {
+      "id": "i6OVVvB-L54",
+      "title": "Yoga for beginners. Balance pose - hand to big toe / Utthita Hasta Padangusthasana #yogaforbeginners",
+      "author": "Yogafter40",
+      "match": "exact"
+    }
+  },
+  "Supported Standing Quad Stretch": {
+    "title_hi": "सहारे के साथ खड़े होकर जाँघ का खिंचाव",
+    "overview_en": "Supported Standing Quad Stretch is a standing stretch for the front of the thigh. Holding a fixed support, you bend one knee behind you and hold the foot or a strap, keeping the thigh below the hip.",
+    "overview_hi": "सहारे के साथ खड़े होकर जाँघ का खिंचाव, जाँघ के आगे के हिस्से का खड़े होकर किया जाने वाला खिंचाव है। किसी स्थिर सहारे को पकड़कर आप एक घुटना पीछे मोड़ते हैं और पैर या पट्टा पकड़ते हैं, जाँघ कूल्हे से नीचे रहती है।",
+    "steps": [
+      {
+        "title_en": "Stand by support",
+        "title_hi": "सहारे के पास खड़े हों",
+        "instruction_en": "Stand beside a wall or sturdy chair and hold it with your left hand.",
+        "instruction_hi": "दीवार या मज़बूत कुर्सी के बगल में खड़े हों और बाएँ हाथ से उसे पकड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Bend the right knee",
+        "title_hi": "दायाँ घुटना मोड़ें",
+        "instruction_en": "Bend the right knee and bring the heel toward the buttock. Hold the ankle or a strap looped around it.",
+        "instruction_hi": "दायाँ घुटना मोड़ें और एड़ी को नितंब की ओर लाएँ। टखना पकड़ें या उस पर लपेटा पट्टा पकड़ें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Align",
+        "title_hi": "संरेखण",
+        "instruction_en": "Keep the knees close together, the thigh below the hip and the pelvis level. Stand tall.",
+        "instruction_hi": "घुटने पास-पास, जाँघ कूल्हे से नीचे और श्रोणि बराबर रखें। सीधे खड़े रहें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Hold a gentle stretch at the front of the thigh and breathe naturally.",
+        "instruction_hi": "जाँघ के आगे हल्का खिंचाव महसूस करते हुए रुकें और सहज साँस लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the foot slowly, turn around and repeat with the left leg.",
+        "instruction_hi": "पैर धीरे से नीचे रखें, घूमें और बाएँ पैर से दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Stretches the front of the thigh and hip and builds balance with support.",
+    "benefits_hi": "जाँघ और कूल्हे के आगे के हिस्से को खींचता है और सहारे के साथ संतुलन बनाता है।",
+    "cautions_en": "Take care with knee injuries, knee replacement or kneecap pain; do not force the heel toward the buttock. Always use support if your balance is uncertain.",
+    "cautions_hi": "घुटने की चोट, घुटना बदलवाने या घुटने की टोपी में दर्द हो तो सावधानी रखें; एड़ी को ज़बरदस्ती नितंब की ओर न खींचें। संतुलन अनिश्चित हो तो हमेशा सहारा लें।",
+    "modifications_en": "Use a strap or towel around the ankle, or rest the shin on a chair seat behind you. It can also be done lying on your side.",
+    "modifications_hi": "टखने पर पट्टा या तौलिया लपेटें, या पीछे रखी कुर्सी की सीट पर पिंडली टिकाएँ। इसे करवट लेकर लेटकर भी किया जा सकता है।",
+    "video": {
+      "id": "KmIAjsFQn2k",
+      "title": "2-Minute Modified Standing Quad Stretch",
+      "author": "Robby M",
+      "match": "exact"
+    }
+  },
+  "Tree Pose": {
+    "title_hi": "वृक्षासन",
+    "overview_en": "Tree Pose is a classic standing balance. Standing near a fixed support, you bring one foot to the opposite ankle or calf, keeping it away from the knee, and grow tall and steady like a tree.",
+    "overview_hi": "वृक्षासन एक प्रसिद्ध खड़े होकर संतुलन का आसन है। किसी स्थिर सहारे के पास खड़े होकर आप एक पैर को दूसरे पैर के टखने या पिंडली पर रखते हैं, घुटने से दूर, और पेड़ की तरह सीधे और स्थिर होते हैं।",
+    "steps": [
+      {
+        "title_en": "Stand by support",
+        "title_hi": "सहारे के पास खड़े हों",
+        "instruction_en": "Stand near a wall or chair and shift your weight onto the left foot.",
+        "instruction_hi": "दीवार या कुर्सी के पास खड़े हों और वज़न बाएँ पैर पर ले जाएँ।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Place the foot",
+        "title_hi": "पैर रखें",
+        "instruction_en": "Turn the right knee out and place the right foot on the left ankle or calf, never on the knee.",
+        "instruction_hi": "दाएँ घुटने को बाहर घुमाएँ और दायाँ पैर बाएँ टखने या पिंडली पर रखें, घुटने पर कभी नहीं।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Find balance",
+        "title_hi": "संतुलन पाएँ",
+        "instruction_en": "Fix the gaze on a still point. Keep the hips level and the standing knee soft.",
+        "instruction_hi": "नज़र एक स्थिर बिंदु पर टिकाएँ। कूल्हे बराबर और खड़े पैर का घुटना थोड़ा ढीला रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Bring the palms together at the chest or keep one hand on the support. Breathe naturally.",
+        "instruction_hi": "हथेलियाँ छाती के सामने जोड़ें या एक हाथ सहारे पर रखें। सहज साँस लें।",
+        "seconds": 25
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the foot slowly and repeat standing on the right leg.",
+        "instruction_hi": "पैर धीरे से नीचे रखें और दाएँ पैर पर खड़े होकर दोहराएँ।",
+        "seconds": 45
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Builds balance, focus and strength in the standing leg and gently opens the hip of the lifted leg.",
+    "benefits_hi": "संतुलन, एकाग्रता और खड़े पैर की ताक़त बढ़ाता है और उठे पैर के कूल्हे को हल्का खोलता है।",
+    "cautions_en": "Use support if you have balance problems, vertigo, low blood pressure or a history of falls. Take care with knee, hip or ankle injuries. Never press the foot into the side of the knee.",
+    "cautions_hi": "संतुलन की समस्या, वर्टिगो, निम्न रक्तचाप या गिरने का इतिहास हो तो सहारा लें। घुटने, कूल्हे या टखने की चोट में सावधानी रखें। पैर को कभी घुटने की बगल में न दबाएँ।",
+    "modifications_en": "Keep the toes of the lifted foot on the floor with the heel on the ankle (kickstand), keep a hand on the wall, or practise Chair Tree.",
+    "modifications_hi": "उठे पैर के पंजे ज़मीन पर और एड़ी टखने पर रखें, एक हाथ दीवार पर रखें, या कुर्सी पर वृक्षासन करें।",
+    "video": {
+      "id": "yVE4XXFFO70",
+      "title": "Tree Pose - Vrksasana - Yoga With Adriene",
+      "author": "Yoga With Adriene",
+      "match": "exact"
+    }
+  },
+  "Warrior III With Wall": {
+    "title_hi": "दीवार के सहारे वीरभद्रासन ३",
+    "overview_en": "Warrior III With Wall is a supported version of the challenging Warrior III balance. With hands on a wall, you hinge forward a little as one leg reaches back low, building strength and balance safely.",
+    "overview_hi": "दीवार के सहारे वीरभद्रासन ३, कठिन वीरभद्रासन ३ संतुलन का सहारे वाला रूप है। हाथ दीवार पर रखकर आप थोड़ा आगे झुकते हैं और एक पैर नीचे की ओर पीछे फैलाते हैं, जिससे सुरक्षित रूप से ताक़त और संतुलन बनता है।",
+    "steps": [
+      {
+        "title_en": "Face the wall",
+        "title_hi": "दीवार की ओर खड़े हों",
+        "instruction_en": "Stand about an arm's length from a wall and place the palms on it at chest height.",
+        "instruction_hi": "दीवार से लगभग एक हाथ की दूरी पर खड़े हों और हथेलियाँ छाती की ऊँचाई पर दीवार पर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Shift the weight",
+        "title_hi": "वज़न बदलें",
+        "instruction_en": "Shift your weight onto the left foot with the knee soft.",
+        "instruction_hi": "वज़न बाएँ पैर पर ले जाएँ, घुटना थोड़ा ढीला रखें।",
+        "seconds": 10
+      },
+      {
+        "title_en": "Reach back",
+        "title_hi": "पीछे फैलाएँ",
+        "instruction_en": "Hinge forward a little from the hips as the right foot reaches back. Keep the lifted leg low and the hips level.",
+        "instruction_hi": "कूल्हों से थोड़ा आगे झुकें और दायाँ पैर पीछे फैलाएँ। उठा पैर नीचा और कूल्हे बराबर रखें।",
+        "seconds": 15
+      },
+      {
+        "title_en": "Hold and breathe",
+        "title_hi": "रुकें और साँस लें",
+        "instruction_en": "Press gently into the wall and breathe naturally.",
+        "instruction_hi": "दीवार पर हल्का दबाव दें और सहज साँस लें।",
+        "seconds": 20
+      },
+      {
+        "title_en": "Change sides",
+        "title_hi": "दूसरी ओर करें",
+        "instruction_en": "Lower the right foot, rise to standing, and repeat lifting the left leg.",
+        "instruction_hi": "दायाँ पैर नीचे रखें, सीधे खड़े हों, और बायाँ पैर उठाकर दोहराएँ।",
+        "seconds": 40
+      },
+      {
+        "title_en": "Return to standing",
+        "title_hi": "वापस खड़े हों",
+        "instruction_en": "Come back to Mountain Pose with feet hip-width apart. Take a few easy breaths before the next pose.",
+        "instruction_hi": "पैर कूल्हों की चौड़ाई पर रखकर ताड़ासन में लौटें। अगले आसन से पहले कुछ सहज साँसें लें।",
+        "seconds": 15
+      }
+    ],
+    "benefits_en": "Strengthens the standing leg, buttocks and back and develops balance and focus with support.",
+    "benefits_hi": "खड़े पैर, नितंबों और पीठ को मज़बूत करता है और सहारे के साथ संतुलन व एकाग्रता बढ़ाता है।",
+    "cautions_en": "Take care with balance problems, high blood pressure, ankle or knee injuries, or lower back pain. Keep the leg low and stop if the lower back feels strained.",
+    "cautions_hi": "संतुलन की समस्या, उच्च रक्तचाप, टखने या घुटने की चोट, या कमर दर्द में सावधानी रखें। पैर नीचा रखें और कमर पर ज़ोर लगे तो रुक जाएँ।",
+    "modifications_en": "Keep the toes of the back foot on the floor, or hold the back of a sturdy chair instead of the wall.",
+    "modifications_hi": "पिछले पैर के पंजे ज़मीन पर रखें, या दीवार की बजाय मज़बूत कुर्सी की पीठ पकड़ें।",
+    "video": {
+      "id": "4k1KcH6IGIw",
+      "title": "Virabhadrasana III Warrior III at the wall",
+      "author": "Todd Wilson",
+      "match": "exact"
+    }
+  }
+}

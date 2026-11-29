@@ -1,0 +1,231 @@
+{
+  "hospitals": {
+    "hosp-sms-jaipur": {
+      "email": null,
+      "image": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+        "author": "Rakesh k swami",
+        "license": "CC BY-SA 4.0"
+      },
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg"
+      ]
+    },
+    "hosp-fortis-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-ehcc-jaipur": {
+      "email": "info@eternalhospital.com",
+      "image": null,
+      "sources": [
+        "https://www.eternalhospital.com/contact-us.php"
+      ]
+    },
+    "hosp-sdmh-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-narayana-jaipur": {
+      "email": "info.jpr@narayanahealth.org",
+      "corrections": {
+        "website": "https://www.narayanahealth.org/hospitals/jaipur/narayana-multispeciality-hospital-jaipur"
+      },
+      "image": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Narayana_Multispeciality_Hospital%2C_Jaipur.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg",
+        "author": "GeorgeWilliams21",
+        "license": "CC BY-SA 4.0"
+      },
+      "sources": [
+        "https://www.narayanahealth.org/hospitals/jaipur/narayana-multispeciality-hospital-jaipur",
+        "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg"
+      ]
+    },
+    "hosp-manipal-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": [
+        "https://www.manipalhospitals.com/jaipur/"
+      ]
+    },
+    "hosp-mgmch-sitapura": {
+      "email": "guestrelations@mgumst.org",
+      "image": null,
+      "sources": [
+        "https://www.mgmch.org/"
+      ]
+    },
+    "hosp-ck-birla-jaipur": {
+      "email": "infomedical.rbh@ckbirlahospitals.com",
+      "image": null,
+      "sources": [
+        "https://ckbirlahospitals.com/rbh/contact-us"
+      ]
+    },
+    "hosp-apex-jaipur": {
+      "email": "care@apexhospitals.com",
+      "image": null,
+      "sources": [
+        "https://apexhospitals.com/"
+      ]
+    },
+    "hosp-metro-mas-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-rungta-jaipur": {
+      "email": "relationship@rungtahospital.com",
+      "image": null,
+      "sources": [
+        "https://rungtahospital.com/"
+      ]
+    },
+    "hosp-soni-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": [
+        "https://www.sonihospitals.com/"
+      ]
+    },
+    "hosp-jaipuria-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-jklon-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-shalby-jaipur": {
+      "email": "info@shalby.org",
+      "image": null,
+      "sources": [
+        "https://www.shalby.org/hospitals/jaipur-shalby/"
+      ]
+    },
+    "hosp-jnu-jaipur": {
+      "email": "enquiry@jnuhealthcare.com",
+      "image": null,
+      "sources": [
+        "https://www.jnuhealthcare.com/"
+      ]
+    },
+    "hosp-monilek-jaipur": {
+      "email": "monilek.jpr@gmail.com",
+      "image": null,
+      "sources": [
+        "https://monilekhospital.com/"
+      ]
+    },
+    "hosp-bhandari-jaipur": {
+      "email": "contact@bhandarihospital.net",
+      "image": null,
+      "sources": [
+        "https://www.bhandarihospital.net/"
+      ]
+    },
+    "hosp-kanwatia-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "hosp-zanana-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    }
+  },
+  "bloodBanks": {
+    "bb-sms-jaipur": {
+      "email": null,
+      "image": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+        "author": "Rakesh k swami",
+        "license": "CC BY-SA 4.0"
+      },
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg"
+      ]
+    },
+    "bb-sdmh-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-swasthya-kalyan-milap": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-agrasen-swasthya-kalyan": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-apex-swasthya-kalyan": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-bmchrc-jaipur": {
+      "email": "info@bmchrc.org",
+      "image": null,
+      "sources": [
+        "https://bmchrc.org/",
+        "https://commons.wikimedia.org/wiki/File:BMCHRC_pic.jpg"
+      ]
+    },
+    "bb-red-cross-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-mgmch-sitapura": {
+      "email": "guestrelations@mgumst.org",
+      "image": null,
+      "sources": [
+        "https://www.mgmch.org/"
+      ]
+    },
+    "bb-fortis-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-jaipuria-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": []
+    },
+    "bb-narayana-jaipur": {
+      "email": "info.jpr@narayanahealth.org",
+      "corrections": {
+        "website": "https://www.narayanahealth.org/hospitals/jaipur/narayana-multispeciality-hospital-jaipur"
+      },
+      "image": {
+        "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Narayana_Multispeciality_Hospital%2C_Jaipur.jpg",
+        "page_url": "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg",
+        "author": "GeorgeWilliams21",
+        "license": "CC BY-SA 4.0"
+      },
+      "sources": [
+        "https://www.narayanahealth.org/hospitals/jaipur/narayana-multispeciality-hospital-jaipur",
+        "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg"
+      ]
+    },
+    "bb-manipal-jaipur": {
+      "email": null,
+      "image": null,
+      "sources": [
+        "https://www.manipalhospitals.com/jaipur/"
+      ]
+    }
+  }
+}

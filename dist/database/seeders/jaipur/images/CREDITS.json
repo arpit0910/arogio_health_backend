@@ -1,0 +1,26 @@
+{
+  "hosp-sms-jaipur": {
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+    "author": "Rakesh k swami",
+    "license": "CC BY-SA 4.0"
+  },
+  "hosp-narayana-jaipur": {
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Narayana_Multispeciality_Hospital%2C_Jaipur.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg",
+    "author": "GeorgeWilliams21",
+    "license": "CC BY-SA 4.0"
+  },
+  "bb-sms-jaipur": {
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B8%E0%A4%B5%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BE%E0%A4%B2.jpg",
+    "author": "Rakesh k swami",
+    "license": "CC BY-SA 4.0"
+  },
+  "bb-narayana-jaipur": {
+    "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Narayana_Multispeciality_Hospital%2C_Jaipur.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Narayana_Multispeciality_Hospital,_Jaipur.jpg",
+    "author": "GeorgeWilliams21",
+    "license": "CC BY-SA 4.0"
+  }
+}
