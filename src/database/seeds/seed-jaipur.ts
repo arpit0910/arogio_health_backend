@@ -7,6 +7,7 @@ import { Pool } from 'pg';
 import sharp from 'sharp';
 import * as schema from '../schema';
 import { seedWellness } from './seed-wellness';
+import { seedJaipurExtra } from './seed-jaipur-extra';
 import { seedersDir, loadDetails, type DoctorDetail, type FacilityDetail } from './seed-details';
 
 const {
@@ -2282,12 +2283,14 @@ export async function seedJaipur<
         });
     }
 
+    const extra = await seedJaipurExtra(tx, now);
+
     return {
       departments: jaipurDepartments.length,
       diseases: jaipurDiseases.length,
-      hospitals: hospitalRecords.length,
-      doctors: doctorRecords.length,
-      bloodBanks: bankRecords.length,
+      hospitals: hospitalRecords.length + extra.extraHospitals,
+      doctors: doctorRecords.length + extra.extraDoctors,
+      bloodBanks: bankRecords.length + extra.extraBloodBanks,
     };
   });
 

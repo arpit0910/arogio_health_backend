@@ -46,6 +46,7 @@ const pg_1 = require("pg");
 const sharp_1 = __importDefault(require("sharp"));
 const schema = __importStar(require("../schema"));
 const seed_wellness_1 = require("./seed-wellness");
+const seed_jaipur_extra_1 = require("./seed-jaipur-extra");
 const seed_details_1 = require("./seed-details");
 const { bloodBankDirectoryEntries, careDirectoryEntries, careProviderAffiliations, doctorDepartments, doctorHospitalAffiliations, doctors, hospitals, medicalDepartments, medicalDiseases, } = schema;
 const departmentSvgPaths = {
@@ -2173,12 +2174,13 @@ async function seedJaipur(db, options = {}) {
                 },
             });
         }
+        const extra = await (0, seed_jaipur_extra_1.seedJaipurExtra)(tx, now);
         return {
             departments: exports.jaipurDepartments.length,
             diseases: exports.jaipurDiseases.length,
-            hospitals: hospitalRecords.length,
-            doctors: doctorRecords.length,
-            bloodBanks: bankRecords.length,
+            hospitals: hospitalRecords.length + extra.extraHospitals,
+            doctors: doctorRecords.length + extra.extraDoctors,
+            bloodBanks: bankRecords.length + extra.extraBloodBanks,
         };
     });
     const wellness = await (0, seed_wellness_1.seedWellness)(db, {
