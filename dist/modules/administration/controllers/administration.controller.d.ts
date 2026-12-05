@@ -55,7 +55,7 @@ export declare class AdministrationController {
             profileCompletedAt: Date | null;
             id: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             email: string | null;
             mobileNumber: string | null;
             heightValue: number | null;
@@ -166,7 +166,7 @@ export declare class AdministrationController {
         profileCompletedAt: Date | null;
         id: string;
         fullName: string | null;
-        username: string | null;
+        username: string;
         email: string | null;
         mobileNumber: string | null;
         heightValue: number | null;

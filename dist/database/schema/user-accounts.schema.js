@@ -14,7 +14,9 @@ exports.userAccounts = (0, pg_core_1.pgTable)('user_accounts', {
     referredByUserId: (0, pg_core_1.uuid)('referred_by_user_id').references(() => exports.userAccounts.id),
     referredAt: (0, pg_core_1.timestamp)('referred_at', { withTimezone: true }),
     fullName: (0, pg_core_1.text)('full_name'),
-    username: (0, pg_core_1.text)('username'),
+    username: (0, pg_core_1.text)('username')
+        .notNull()
+        .default((0, drizzle_orm_1.sql) `'arogio_' || substr(replace(gen_random_uuid()::text, '-', ''), 1, 10)`),
     email: (0, pg_core_1.text)('email'),
     emailVerifiedAt: (0, pg_core_1.timestamp)('email_verified_at', { withTimezone: true }),
     mobileNumber: (0, pg_core_1.text)('mobile_number'),

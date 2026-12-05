@@ -60,13 +60,15 @@ let AuthenticationRepository = class AuthenticationRepository {
             .limit(1);
         return user;
     }
-    async retryReferralCollision(action) {
+    async retryGeneratedIdentifierCollision(action) {
         for (let attempt = 0;; attempt++) {
             try {
                 return await action();
             }
             catch (error) {
-                if (attempt >= 4 || !(0, database_error_1.isUniqueViolation)(error, 'user_accounts_referral_code_unique'))
+                const collision = (0, database_error_1.isUniqueViolation)(error, 'user_accounts_referral_code_unique')
+                    || (0, database_error_1.isUniqueViolation)(error, 'user_accounts_username_unique');
+                if (attempt >= 4 || !collision)
                     throw error;
             }
         }
@@ -76,7 +78,7 @@ let AuthenticationRepository = class AuthenticationRepository {
         return user;
     }
     async createPasswordUser(input) {
-        const [user] = await this.retryReferralCollision(() => this.database.db
+        const [user] = await this.retryGeneratedIdentifierCollision(() => this.database.db
             .insert(schema_1.userAccounts)
             .values({
             referredByUserId: input.referredByUserId,
@@ -107,7 +109,7 @@ let AuthenticationRepository = class AuthenticationRepository {
     }
     async createGoogleUser(input) {
         try {
-            return await this.retryReferralCollision(() => this.database.db.transaction(async (tx) => {
+            return await this.retryGeneratedIdentifierCollision(() => this.database.db.transaction(async (tx) => {
                 const [user] = await tx
                     .insert(schema_1.userAccounts)
                     .values({

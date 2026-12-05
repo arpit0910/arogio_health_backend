@@ -385,6 +385,7 @@ describe('signup, setup and Google HTTP journeys', () => {
       })
       .expect(200);
     expect(googleFriend.body.user.hasReferrer).toBe(true);
+    expect(googleFriend.body.user.username).toMatch(/^arogio_[a-f0-9]{10}$/);
     const googleAgain = await request(app.getHttpServer())
       .post('/api/v1/auth/google/login')
       .send({
@@ -393,6 +394,7 @@ describe('signup, setup and Google HTTP journeys', () => {
       })
       .expect(200);
     expect(googleAgain.body.user.id).toBe(googleFriend.body.user.id);
+    expect(googleAgain.body.user.username).toBe(googleFriend.body.user.username);
     expect(googleAgain.body.user.hasReferrer).toBe(true);
     const pending = await register('setup-friend@example.test').expect(201);
     const apply = (referralCode: string, token = pending.body.accessToken as string) =>
@@ -635,7 +637,7 @@ describe('signup, setup and Google HTTP journeys', () => {
       .trim()
       .split('\n')
       .map((line) => JSON.parse(line) as { pass: boolean });
-    expect(checks).toHaveLength(6);
+    expect(checks).toHaveLength(15);
     expect(checks.every((check) => check.pass)).toBe(true);
   });
 });

@@ -62,8 +62,8 @@ __decorate([
     __metadata("design:type", Object)
 ], SafeUserDto.prototype, "fullName", void 0);
 __decorate([
-    (0, swagger_1.ApiPropertyOptional)({ nullable: true }),
-    __metadata("design:type", Object)
+    (0, swagger_1.ApiProperty)({ description: 'Unique username assigned at registration and editable in the profile' }),
+    __metadata("design:type", String)
 ], SafeUserDto.prototype, "username", void 0);
 __decorate([
     (0, swagger_1.ApiPropertyOptional)({ nullable: true }),

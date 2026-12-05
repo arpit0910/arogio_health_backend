@@ -22,8 +22,8 @@ export class SafeUserDto {
   @ApiPropertyOptional({ nullable: true })
   fullName: string | null;
 
-  @ApiPropertyOptional({ nullable: true })
-  username: string | null;
+  @ApiProperty({ description: 'Unique username assigned at registration and editable in the profile' })
+  username: string;
 
   @ApiPropertyOptional({ nullable: true })
   email: string | null;

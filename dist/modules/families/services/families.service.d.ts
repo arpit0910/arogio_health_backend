@@ -17,7 +17,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -31,7 +31,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -48,7 +48,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -62,7 +62,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -79,7 +79,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -93,7 +93,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -110,7 +110,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -124,7 +124,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -141,7 +141,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -155,7 +155,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -172,7 +172,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -186,7 +186,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -203,7 +203,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             status: "pending" | "accepted";
             relationLabel: string | null;
@@ -217,7 +217,7 @@ export declare class FamiliesService {
             familyName: string;
             relationLabel: string | null;
             invitedByName: string | null;
-            invitedByUsername: string | null;
+            invitedByUsername: string;
             createdAt: Date;
         }[];
     }>;
@@ -227,7 +227,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             role: "admin" | "member";
             relationLabel: string | null;
             isSelf: boolean;
@@ -260,7 +260,7 @@ export declare class FamiliesService {
             memberId: string;
             userId: string;
             fullName: string | null;
-            username: string | null;
+            username: string;
             relationLabel: string | null;
             isSelf: boolean;
             medicines: {
@@ -295,7 +295,7 @@ export declare class FamiliesService {
             id: string;
             triggeredByUserId: string;
             triggeredByName: string | null;
-            triggeredByUsername: string | null;
+            triggeredByUsername: string;
             latitude: number | null;
             longitude: number | null;
             bloodGroup: string | null;

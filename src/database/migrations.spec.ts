@@ -40,6 +40,21 @@ describe('database migrations', () => {
     ).rejects.toThrow();
   });
 
+  it('retries a generated username collision without changing the existing account', async () => {
+    await database.exec(`
+      insert into user_accounts (username) values ('already_chosen');
+      create sequence username_test_attempt;
+      alter table user_accounts alter column username set default
+        (case when nextval('username_test_attempt') = 1 then 'already_chosen' else 'available_name' end);
+    `);
+    const serviceDb = { db: drizzle(database, { schema }) } as unknown as DatabaseService;
+    const auth = new AuthenticationRepository(serviceDb);
+    const user = await auth.createPasswordUser({ email: 'retry@example.test', passwordHash: 'fixture' });
+    expect(user.username).toBe('available_name');
+    const result = await database.query('select username from user_accounts order by username');
+    expect(result.rows).toEqual([{ username: 'already_chosen' }, { username: 'available_name' }]);
+  });
+
   it('assigns unique permanent referral codes and records immutable setup attribution', async () => {
     const serviceDb = { db: drizzle(database, { schema }) } as unknown as DatabaseService;
     const auth = new AuthenticationRepository(serviceDb),
@@ -88,7 +103,7 @@ describe('database migrations', () => {
     ).rejects.toThrow();
   });
 
-  it('backfills existing accounts with distinct codes before making the field required', async () => {
+  it('backfills missing referral codes and usernames while preserving chosen usernames', async () => {
     await database.close();
     database = new PGlite();
     const directory = join(process.cwd(), 'database', 'migrations');
@@ -98,17 +113,26 @@ describe('database migrations', () => {
         await database.exec(
           "insert into users (email) values ('old-one@example.test'), ('old-two@example.test')",
         );
+      if (file.startsWith('0039_'))
+        await database.exec(
+          `update user_accounts set username = 'chosen_name' where email = 'old-one@example.test';
+           insert into user_accounts (email, username) values ('old-three@example.test', '');`,
+        );
       for (const statement of (await readFile(join(directory, file), 'utf8')).split(
         '--> statement-breakpoint',
       ))
         if (statement.trim()) await database.exec(statement);
     }
-    const result = await database.query<{ referral_code: string }>(
-      'select referral_code from user_accounts',
+    const result = await database.query<{ referral_code: string; username: string }>(
+      'select referral_code, username from user_accounts order by email',
     );
-    expect(result.rows).toHaveLength(2);
+    expect(result.rows).toHaveLength(3);
     expect(result.rows.every((row) => /^[A-F0-9]{12}$/.test(row.referral_code))).toBe(true);
-    expect(new Set(result.rows.map((row) => row.referral_code)).size).toBe(2);
+    expect(new Set(result.rows.map((row) => row.referral_code)).size).toBe(3);
+    expect(result.rows[0]?.username).toBe('chosen_name');
+    expect(result.rows[1]?.username).toMatch(/^arogio_[a-f0-9]{10}$/);
+    expect(result.rows[2]?.username).toMatch(/^arogio_[a-f0-9]{10}$/);
+    expect(new Set(result.rows.map((row) => row.username)).size).toBe(3);
   });
 
   it('enforces valid height and weight ranges', async () => {

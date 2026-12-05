@@ -274,6 +274,13 @@
       "when": 1795488000038,
       "tag": "0038_family_sos_and_push",
       "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1795488000039,
+      "tag": "0039_assign_account_usernames",
+      "breakpoints": true
     }
   ]
 }

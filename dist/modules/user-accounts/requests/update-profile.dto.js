@@ -15,7 +15,7 @@ const class_validator_1 = require("class-validator");
 const swagger_1 = require("@nestjs/swagger");
 const profile_setup_dto_1 = require("./profile-setup.dto");
 const trim = ({ value }) => typeof value === 'string' ? value.trim() : value;
-const normalizeUsername = ({ value }) => typeof value === 'string' ? value.trim().toLowerCase() : value;
+const normalizeUsername = ({ value }) => typeof value === 'string' ? value.trim().toLowerCase().replace(/^@+/, '') : value;
 const number = ({ value }) => typeof value === 'string' && value.trim() !== '' ? Number(value) : value;
 class UpdateProfileDto extends (0, swagger_1.PickType)(profile_setup_dto_1.ProfileSetupDto, [
     'flowVersion',
@@ -65,7 +65,7 @@ __decorate([
 __decorate([
     (0, swagger_1.ApiPropertyOptional)({ minLength: 3, maxLength: 30, pattern: '^[a-z0-9_]+$' }),
     (0, class_transformer_1.Transform)(normalizeUsername),
-    (0, class_validator_1.IsOptional)(),
+    (0, class_validator_1.ValidateIf)((_input, value) => value !== undefined),
     (0, class_validator_1.IsString)(),
     (0, class_validator_1.MinLength)(3),
     (0, class_validator_1.MaxLength)(30),

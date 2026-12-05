@@ -73,12 +73,14 @@ export class AuthenticationRepository {
     return user;
   }
 
-  private async retryReferralCollision<T>(action: () => Promise<T>): Promise<T> {
+  private async retryGeneratedIdentifierCollision<T>(action: () => Promise<T>): Promise<T> {
     for (let attempt = 0; ; attempt++) {
       try {
         return await action();
       } catch (error) {
-        if (attempt >= 4 || !isUniqueViolation(error, 'user_accounts_referral_code_unique')) throw error;
+        const collision = isUniqueViolation(error, 'user_accounts_referral_code_unique')
+          || isUniqueViolation(error, 'user_accounts_username_unique');
+        if (attempt >= 4 || !collision) throw error;
       }
     }
   }
@@ -100,7 +102,7 @@ export class AuthenticationRepository {
     heightCm?: number;
     weightKg?: number;
   }): Promise<User> {
-    const [user] = await this.retryReferralCollision(() =>
+    const [user] = await this.retryGeneratedIdentifierCollision(() =>
       this.database.db
         .insert(userAccounts)
         .values({
@@ -142,7 +144,7 @@ export class AuthenticationRepository {
     emailVerified: boolean;
   }): Promise<User> {
     try {
-      return await this.retryReferralCollision(() =>
+      return await this.retryGeneratedIdentifierCollision(() =>
         this.database.db.transaction(async (tx) => {
           const [user] = await tx
             .insert(userAccounts)

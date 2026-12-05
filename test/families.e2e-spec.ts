@@ -45,6 +45,9 @@ describe('Usernames and Family Tracking', () => {
       .send({ email: 'family-member@example.test', password: 'Health1!' })
       .expect(201);
     memberToken = member.body.accessToken as string;
+    expect(parent.body.user.username).toMatch(/^arogio_[a-f0-9]{10}$/);
+    expect(member.body.user.username).toMatch(/^arogio_[a-f0-9]{10}$/);
+    expect(member.body.user.username).not.toBe(parent.body.user.username);
   });
 
   afterAll(async () => {
@@ -52,7 +55,25 @@ describe('Usernames and Family Tracking', () => {
     await database?.close();
   });
 
-  it('checks username availability, assigns unique usernames, and rejects duplicates', async () => {
+  it('lets only one account claim a name both saw as available', async () => {
+    const server = app.getHttpServer();
+    const tokens = [parentToken, memberToken];
+    const username = 'family_handle';
+    for (const token of tokens) {
+      await request(server)
+        .get('/api/v1/profile/username-available')
+        .query({ username })
+        .auth(token, { type: 'bearer' })
+        .expect(200, { username, valid: true, available: true });
+    }
+    const attempts = await Promise.all(tokens.map((token) =>
+      request(server).patch('/api/v1/profile/update').auth(token, { type: 'bearer' }).send({ username }),
+    ));
+    expect(attempts.map((response) => response.status).sort()).toEqual([200, 409]);
+    expect(attempts.find((response) => response.status === 409)?.body.error.code).toBe('USERNAME_TAKEN');
+  });
+
+  it('renames a username and rejects an unavailable replacement', async () => {
     const server = app.getHttpServer();
     const check1 = await request(server)
       .get('/api/v1/profile/username-available?username=sharma_ji')
@@ -63,7 +84,7 @@ describe('Usernames and Family Tracking', () => {
     await request(server)
       .patch('/api/v1/profile/update')
       .set('Authorization', `Bearer ${parentToken}`)
-      .send({ fullName: 'Ramesh Sharma', username: 'sharma_ji' })
+      .send({ username: '@Sharma_Ji' })
       .expect(200);
 
     const checkTaken = await request(server)
@@ -71,6 +92,19 @@ describe('Usernames and Family Tracking', () => {
       .set('Authorization', `Bearer ${memberToken}`)
       .expect(200);
     expect(checkTaken.body).toEqual({ username: 'sharma_ji', valid: true, available: false });
+
+    await request(server)
+      .patch('/api/v1/profile/update')
+      .set('Authorization', `Bearer ${memberToken}`)
+      .send({ username: 'SHARMA_JI' })
+      .expect(409)
+      .expect(({ body }) => expect(body.error.code).toBe('USERNAME_TAKEN'));
+
+    await request(server)
+      .patch('/api/v1/profile/update')
+      .set('Authorization', `Bearer ${parentToken}`)
+      .send({ username: null })
+      .expect(400);
 
     await request(server)
       .patch('/api/v1/profile/update')

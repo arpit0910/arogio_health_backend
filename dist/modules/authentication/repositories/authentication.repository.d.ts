@@ -21,7 +21,7 @@ export declare class AuthenticationRepository {
     restoreDeletedAccount(id: string): Promise<User | undefined>;
     findUserByEmail(email: string): Promise<User | undefined>;
     findUserByReferralCode(code: string): Promise<User | undefined>;
-    private retryReferralCollision;
+    private retryGeneratedIdentifierCollision;
     findUserById(id: string): Promise<User | undefined>;
     createPasswordUser(input: {
         email: string;

@@ -99,8 +99,8 @@ export declare const userAccounts: import("drizzle-orm/pg-core").PgTableWithColu
             columnType: "PgText";
             data: string;
             driverParam: string;
-            notNull: false;
-            hasDefault: false;
+            notNull: true;
+            hasDefault: true;
             isPrimaryKey: false;
             isAutoincrement: false;
             hasRuntimeDefault: false;

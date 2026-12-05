@@ -27,7 +27,9 @@ export const userAccounts = pgTable(
     referredByUserId: uuid('referred_by_user_id').references((): AnyPgColumn => userAccounts.id),
     referredAt: timestamp('referred_at', { withTimezone: true }),
     fullName: text('full_name'),
-    username: text('username'),
+    username: text('username')
+      .notNull()
+      .default(sql`'arogio_' || substr(replace(gen_random_uuid()::text, '-', ''), 1, 10)`),
     email: text('email'),
     emailVerifiedAt: timestamp('email_verified_at', { withTimezone: true }),
     mobileNumber: text('mobile_number'),

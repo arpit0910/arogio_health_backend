@@ -9,6 +9,7 @@ import {
   MaxLength,
   Min,
   MinLength,
+  ValidateIf,
 } from 'class-validator';
 import { ApiPropertyOptional, PickType } from '@nestjs/swagger';
 import { ProfileSetupDto } from './profile-setup.dto';
@@ -17,7 +18,7 @@ const trim = ({ value }: { value: unknown }): unknown =>
   typeof value === 'string' ? value.trim() : value;
 
 const normalizeUsername = ({ value }: { value: unknown }): unknown =>
-  typeof value === 'string' ? value.trim().toLowerCase() : value;
+  typeof value === 'string' ? value.trim().toLowerCase().replace(/^@+/, '') : value;
 
 const number = ({ value }: { value: unknown }): unknown =>
   typeof value === 'string' && value.trim() !== '' ? Number(value) : value;
@@ -57,7 +58,7 @@ export class UpdateProfileDto extends PickType(ProfileSetupDto, [
 
   @ApiPropertyOptional({ minLength: 3, maxLength: 30, pattern: '^[a-z0-9_]+$' })
   @Transform(normalizeUsername)
-  @IsOptional()
+  @ValidateIf((_input, value) => value !== undefined)
   @IsString()
   @MinLength(3)
   @MaxLength(30)

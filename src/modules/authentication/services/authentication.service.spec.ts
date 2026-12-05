@@ -20,7 +20,7 @@ const user: User = {
   recoverableUntil: null,
   id: '11111111-1111-4111-8111-111111111111',
   fullName: 'Arogio User',
-  username: null,
+  username: 'arogio_1234567890',
   email: 'user@example.com',
   emailVerifiedAt: null,
   mobileNumber: null,
