@@ -260,6 +260,20 @@
       "when": 1795488000036,
       "tag": "0036_department_image_data",
       "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1795488000037,
+      "tag": "0037_families",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1795488000038,
+      "tag": "0038_family_sos_and_push",
+      "breakpoints": true
     }
   ]
 }

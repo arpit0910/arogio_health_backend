@@ -34,6 +34,15 @@ export class UserAccountsRepository {
     return user;
   }
 
+  async findByUsername(username: string): Promise<User | undefined> {
+    const [user] = await this.database.db
+      .select()
+      .from(userAccounts)
+      .where(eq(userAccounts.username, username))
+      .limit(1);
+    return user;
+  }
+
   async applyReferral(
     userId: string,
     code: string,

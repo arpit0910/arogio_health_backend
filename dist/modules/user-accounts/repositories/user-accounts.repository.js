@@ -43,6 +43,14 @@ let UserAccountsRepository = class UserAccountsRepository {
         const [user] = await this.database.db.select().from(schema_1.userAccounts).where((0, drizzle_orm_1.eq)(schema_1.userAccounts.id, id)).limit(1);
         return user;
     }
+    async findByUsername(username) {
+        const [user] = await this.database.db
+            .select()
+            .from(schema_1.userAccounts)
+            .where((0, drizzle_orm_1.eq)(schema_1.userAccounts.username, username))
+            .limit(1);
+        return user;
+    }
     async applyReferral(userId, code) {
         return this.database.db.transaction(async (tx) => {
             const [user] = await tx

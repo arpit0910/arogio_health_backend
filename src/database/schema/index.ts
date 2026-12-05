@@ -28,3 +28,4 @@ export * from './doctor-departments.schema';
 export * from './doctor-hospital-affiliations.schema';
 
 export * from './support-feedback.schema';
+export * from './families.schema';

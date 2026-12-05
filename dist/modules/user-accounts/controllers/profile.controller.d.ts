@@ -12,6 +12,11 @@ export declare class ProfileController {
         deletionRequestedAt: string;
         recoverableUntil: string;
     }>;
+    usernameAvailable(user: RequestUser, username?: string): Promise<{
+        username: string;
+        valid: boolean;
+        available: boolean;
+    }>;
     view(user: RequestUser): Promise<SafeUserDto>;
     create(user: RequestUser, input: UpdateProfileDto): Promise<SafeUserDto>;
     update(user: RequestUser, input: UpdateProfileDto): Promise<SafeUserDto>;

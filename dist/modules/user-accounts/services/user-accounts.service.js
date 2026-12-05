@@ -114,6 +114,18 @@ let UserAccountsService = class UserAccountsService {
     saveSetup(userId, input) {
         return this.updateMe(userId, input);
     }
+    async checkUsernameAvailability(userId, rawUsername) {
+        const username = rawUsername.trim().toLowerCase().replace(/^@+/, '');
+        const valid = /^[a-z0-9_]{3,30}$/.test(username);
+        if (!valid)
+            return { username, valid: false, available: false };
+        const existing = await this.repository.findByUsername(username);
+        return {
+            username,
+            valid: true,
+            available: !existing || existing.id === userId,
+        };
+    }
 };
 exports.UserAccountsService = UserAccountsService;
 exports.UserAccountsService = UserAccountsService = __decorate([

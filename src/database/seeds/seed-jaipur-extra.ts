@@ -16,7 +16,6 @@ const {
   medicalDepartments,
 } = schema;
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 type SeedDatabase = PgDatabase<PgQueryResultHKT, any>;
 
 type ExtraHospital = {

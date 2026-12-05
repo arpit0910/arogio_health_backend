@@ -72,7 +72,7 @@ describe('Administrator database reset', () => {
     await post('preview', { password }, ordinary).expect(403);
     await post('preview', { password: 'wrong' }).expect(401);
     const data = await preview();
-    expect(data.tables).toHaveLength(29);
+    expect(data.tables).toHaveLength(33);
     expect(data.tables.find((t) => t.name === 'user_accounts')?.records).toBe('2');
     expect(JSON.stringify(data)).not.toContain('password_hash');
     const again = await preview();

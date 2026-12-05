@@ -30,6 +30,7 @@ const authentication_module_1 = require("./modules/authentication/authentication
 const user_accounts_module_1 = require("./modules/user-accounts/user-accounts.module");
 const system_status_module_1 = require("./modules/system-status/system-status.module");
 const personal_wellness_module_1 = require("./modules/personal-wellness/personal-wellness.module");
+const families_module_1 = require("./modules/families/families.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -66,6 +67,7 @@ exports.AppModule = AppModule = __decorate([
             authentication_module_1.AuthenticationModule,
             user_accounts_module_1.UserAccountsModule,
             personal_wellness_module_1.PersonalWellnessModule,
+            families_module_1.FamiliesModule,
         ],
         providers: [{ provide: core_1.APP_GUARD, useClass: throttler_1.ThrottlerGuard }],
     })

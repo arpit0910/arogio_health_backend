@@ -90,7 +90,15 @@ describe('Directory status indexes and selected-record approvals', () => {
         let text = '';
         response.setEncoding('utf8');
         response.on('data', (chunk: string) => { text += chunk; });
-        response.on('end', () => done(null, text.trim().split('\n').map((line) => JSON.parse(line))));
+        response.on('end', () =>
+          done(
+            null,
+            text
+              .trim()
+              .split('\n')
+              .map((line) => JSON.parse(line) as Record<string, unknown>),
+          ),
+        );
         response.on('error', done);
       })
       .expect(201).expect('Content-Type', /application\/x-ndjson/);

@@ -6,20 +6,70 @@ type Session = {
   steps: readonly TimedPrompt[];
 };
 
-// Original prompts for familiar mindfulness techniques. The timings are optional
-// windows for noticing, and the scripts do not ask readers to hold their breath.
+// Structured, practical breathing and meditation sessions with bilingual details in
+// src/database/seeders/wellness/meditation.json.
 export const meditationSessions: readonly Session[] = [
   {
-    title: 'A minute to arrive',
-    description: 'A short introduction to noticing where you are right now.',
+    title: 'Box breathing (4-4-4-4)',
+    description: 'Four-second inhale, hold, exhale and hold to calm stress and steady focus.',
     steps: [
-      ['Find your place', 'Sit or stand comfortably. Let your gaze rest on something still.', 15],
-      [
-        'Notice support',
-        'Feel the chair or floor holding your weight. Let your breathing take care of itself.',
-        30,
-      ],
-      ['Look around', 'Notice one thing in the room before you return to your day.', 15],
+      ['Settle in', 'Sit upright with your shoulders relaxed and feet flat on the floor.', 20],
+      ['Inhale for 4 seconds', 'Breathe in slowly through your nose for 4 counts.', 4],
+      ['Hold for 4 seconds', 'Hold the breath gently without tensing your throat or chest.', 4],
+      ['Exhale for 4 seconds', 'Breathe out smoothly through your nose or mouth for 4 counts.', 4],
+      ['Hold empty for 4 seconds', 'Rest at the bottom of the breath for 4 counts, then repeat.', 4],
+      ['Return to natural breath', 'Let your breathing settle naturally and notice the calm.', 24],
+    ],
+  },
+  {
+    title: '4-7-8 relaxing breath',
+    description: 'Slow 4-7-8 breathing pattern to ease tension and prepare for sleep.',
+    steps: [
+      ['Find a comfortable seat', 'Sit or lie down comfortably and relax your jaw and shoulders.', 20],
+      ['Inhale for 4 seconds', 'Breathe in quietly through your nose for 4 seconds.', 4],
+      ['Hold for 7 seconds', 'Hold your breath gently for 7 seconds without straining.', 7],
+      ['Exhale for 8 seconds', 'Exhale slowly and completely for 8 seconds.', 8],
+      ['Repeat and rest', 'Complete 3–4 comfortable cycles, then breathe naturally.', 41],
+    ],
+  },
+  {
+    title: 'Anulom Vilom (Alternate nostril breathing)',
+    description: 'Traditional balanced pranayama alternating gently between left and right nostrils.',
+    steps: [
+      ['Sit with a straight spine', 'Sit comfortably and bring your right thumb near your right nostril.', 30],
+      ['Left inhale, right exhale', 'Close right nostril, inhale left; close left, exhale right.', 60],
+      ['Right inhale, left exhale', 'Inhale right nostril; close right, exhale slowly through left.', 60],
+      ['Rest quietly', 'Lower your hand and sit with both nostrils open for a few calm breaths.', 30],
+    ],
+  },
+  {
+    title: 'Bhramari Pranayama (Humming bee breath)',
+    description: 'Gentle humming exhalation to quiet a busy mind and release facial tension.',
+    steps: [
+      ['Sit comfortably', 'Sit upright, relax your face, and close your eyes gently.', 20],
+      ['Inhale deeply', 'Take a slow, comfortable breath in through both nostrils.', 15],
+      ['Hum on the exhale', 'Keep lips closed and make a soft, steady humming sound as you exhale.', 75],
+      ['Sit in stillness', 'Lower your hands and notice the quiet vibration for a few breaths.', 30],
+    ],
+  },
+  {
+    title: 'Deep belly breathing',
+    description: 'Simple abdominal breathing suitable for seniors, beginners and children.',
+    steps: [
+      ['Hand on belly', 'Place one hand on your belly and one on your chest.', 20],
+      ['Slow belly inhale', 'Breathe in slowly so your belly rises gently like a soft balloon.', 60],
+      ['Soft belly exhale', 'Breathe out slowly and feel your belly fall back down.', 60],
+      ['Finish calmly', 'Drop your hands and take two easy, natural breaths.', 20],
+    ],
+  },
+  {
+    title: 'Guided Yoga Nidra relaxation',
+    description: 'A deeply restful body-and-breath relaxation done lying down or reclined.',
+    steps: [
+      ['Lie down comfortably', 'Lie on your back or recline with a pillow under your knees.', 30],
+      ['Set a calm intention', 'Take three slow breaths and let your body feel heavy on the mat.', 45],
+      ['Rotate awareness', 'Softly relax your feet, legs, belly, chest, arms, neck and face.', 120],
+      ['Gentle return', 'Wiggle fingers and toes slowly before opening your eyes.', 45],
     ],
   },
   {
@@ -75,40 +125,6 @@ export const meditationSessions: readonly Session[] = [
     ],
   },
   {
-    title: 'Listening to nearby sounds',
-    description: 'An eyes-open meditation using the sounds already around you.',
-    steps: [
-      [
-        'Listen from where you are',
-        'Keep your body comfortable and notice whichever sound is easiest to hear.',
-        30,
-      ],
-      [
-        'Near and far',
-        'Let sounds come and go. Notice whether one sounds closer and another farther away.',
-        90,
-      ],
-      ['Return to your seat', 'Feel the support beneath you and look around once more.', 30],
-    ],
-  },
-  {
-    title: 'Gentle walking awareness',
-    description: 'Bring attention to a few ordinary steps in a clear, familiar place.',
-    steps: [
-      [
-        'Choose your route',
-        'Find a clear, level path. Keep your eyes open and use your usual walking aid if you have one. You can also sit and notice your feet.',
-        30,
-      ],
-      [
-        'Feel each step',
-        'Walk at your normal pace and notice how each foot meets the ground. Keep watching where you are going.',
-        120,
-      ],
-      ['Pause in a safe place', 'When it is safe to stop, notice the ground under both feet.', 30],
-    ],
-  },
-  {
     title: 'Kind wishes for yourself',
     description: 'Try a short kindness phrase that feels natural to you.',
     steps: [
@@ -123,23 +139,6 @@ export const meditationSessions: readonly Session[] = [
         120,
       ],
       ['Rest the words', 'Set the phrase aside and notice what you can hear around you.', 30],
-    ],
-  },
-  {
-    title: 'Kind wishes for someone you know',
-    description: 'Bring someone to mind and offer them a quiet wish for a good day.',
-    steps: [
-      [
-        'Think of someone',
-        'Choose a person you feel comfortable thinking about. You can also picture a pet.',
-        40,
-      ],
-      [
-        'Offer a small wish',
-        'Silently wish them an ordinary good thing, such as a moment of rest. Repeat when it feels natural.',
-        120,
-      ],
-      ['Return to the room', 'Let the image fade and pay attention to one nearby sound.', 20],
     ],
   },
   {
@@ -174,40 +173,6 @@ export const meditationSessions: readonly Session[] = [
         'Allow your attention to rest wherever it lands. Move on when you feel ready.',
         45,
       ],
-    ],
-  },
-  {
-    title: 'One small thing you appreciated',
-    description: 'Pause to remember an ordinary moment that mattered to you.',
-    steps: [
-      [
-        'Remember a small detail',
-        'Think of a neutral or pleasant moment from today, such as a comfortable seat or a friendly greeting.',
-        45,
-      ],
-      [
-        'Notice what stood out',
-        'Recall a sound, color or feeling from that moment if you wish. You can return to your surroundings at any time.',
-        90,
-      ],
-      [
-        'Let the memory rest',
-        'Notice the support beneath you and bring your attention back to the room.',
-        45,
-      ],
-    ],
-  },
-  {
-    title: 'Mindful hands',
-    description: 'Use the feeling in one hand as a quiet point of attention.',
-    steps: [
-      ['Rest your hands', 'Let your hands rest on your knees or on a table.', 20],
-      [
-        'Notice one hand',
-        'Pay attention to any contact, warmth or texture. When attention moves away, come back to one detail.',
-        80,
-      ],
-      ['Widen your attention', 'Notice both hands and one sound around you.', 20],
     ],
   },
 ];

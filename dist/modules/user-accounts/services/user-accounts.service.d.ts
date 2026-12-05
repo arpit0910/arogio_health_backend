@@ -15,4 +15,9 @@ export declare class UserAccountsService {
     createProfile(userId: string, input: UpdateProfileDto): Promise<SafeUserDto>;
     updateMe(userId: string, input: UpdateProfileDto): Promise<SafeUserDto>;
     saveSetup(userId: string, input: ProfileSetupDto): Promise<SafeUserDto>;
+    checkUsernameAvailability(userId: string, rawUsername: string): Promise<{
+        username: string;
+        valid: boolean;
+        available: boolean;
+    }>;
 }

@@ -1,6 +1,6 @@
 import { DeleteAccountDto } from '../requests/delete-account.dto';
 import { ApplyReferralDto } from '../requests/referral.dto';
-import { Body, Controller, Delete, Get, Patch, Post, UseGuards } from '@nestjs/common';
+import { Body, Controller, Delete, Get, Patch, Post, Query, UseGuards } from '@nestjs/common';
 import {
   ApiBearerAuth,
   ApiCreatedResponse,
@@ -38,6 +38,15 @@ export class ProfileController {
   })
   deleteAccount(@CurrentUser() user: RequestUser, @Body() input: DeleteAccountDto) {
     return this.profiles.deleteAccount(user.userId, input.confirm);
+  }
+
+  @Get('username-available')
+  @ApiOperation({ summary: 'Check whether a unique username is valid and available' })
+  usernameAvailable(
+    @CurrentUser() user: RequestUser,
+    @Query('username') username = '',
+  ): Promise<{ username: string; valid: boolean; available: boolean }> {
+    return this.profiles.checkUsernameAvailability(user.userId, username);
   }
 
   @Get('view')

@@ -147,6 +147,21 @@ export class UserAccountsService {
   saveSetup(userId: string, input: ProfileSetupDto): Promise<SafeUserDto> {
     return this.updateMe(userId, input);
   }
+
+  async checkUsernameAvailability(
+    userId: string,
+    rawUsername: string,
+  ): Promise<{ username: string; valid: boolean; available: boolean }> {
+    const username = rawUsername.trim().toLowerCase().replace(/^@+/, '');
+    const valid = /^[a-z0-9_]{3,30}$/.test(username);
+    if (!valid) return { username, valid: false, available: false };
+    const existing = await this.repository.findByUsername(username);
+    return {
+      username,
+      valid: true,
+      available: !existing || existing.id === userId,
+    };
+  }
 }
 
 function validateBirthDate(value?: string): void {

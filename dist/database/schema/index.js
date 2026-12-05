@@ -40,4 +40,5 @@ __exportStar(require("./doctors.schema"), exports);
 __exportStar(require("./doctor-departments.schema"), exports);
 __exportStar(require("./doctor-hospital-affiliations.schema"), exports);
 __exportStar(require("./support-feedback.schema"), exports);
+__exportStar(require("./families.schema"), exports);
 //# sourceMappingURL=index.js.map

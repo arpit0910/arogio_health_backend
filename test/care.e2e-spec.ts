@@ -79,7 +79,8 @@ describe('Public care and audited publication', () => {
       name: 'Synthetic medicine entry',
       details: { summary: 'Example educational content.', precautions: 'Example precautions.' },
     };
-    const { body: created } = await server.post('/api/v1/admin/care').set(auth()).send(medicine).expect(201);
+    const createdRes = await server.post('/api/v1/admin/care').set(auth()).send(medicine).expect(201);
+    const created = createdRes.body as { id: string; updatedAt: string; recordKey?: string };
     expect(created).not.toHaveProperty('sourceUrl');
     expect(created.recordKey).toEqual(expect.any(String));
     await server.post(`/api/v1/admin/care/${created.id}/review`).set(auth()).send(review(created)).expect(201);

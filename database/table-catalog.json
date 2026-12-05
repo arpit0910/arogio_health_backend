@@ -169,5 +169,29 @@
     "previousTable": "support_feedback",
     "schemaFile": "src/database/schema/support-feedback.schema.ts",
     "export": "supportFeedback"
+  },
+  {
+    "table": "families",
+    "previousTable": "families",
+    "schemaFile": "src/database/schema/families.schema.ts",
+    "export": "families"
+  },
+  {
+    "table": "family_members",
+    "previousTable": "family_members",
+    "schemaFile": "src/database/schema/families.schema.ts",
+    "export": "familyMembers"
+  },
+  {
+    "table": "user_push_tokens",
+    "previousTable": "user_push_tokens",
+    "schemaFile": "src/database/schema/families.schema.ts",
+    "export": "userPushTokens"
+  },
+  {
+    "table": "family_sos_events",
+    "previousTable": "family_sos_events",
+    "schemaFile": "src/database/schema/families.schema.ts",
+    "export": "familySosEvents"
   }
 ]

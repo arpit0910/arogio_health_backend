@@ -21,6 +21,7 @@ import { AuthenticationModule } from './modules/authentication/authentication.mo
 import { UserAccountsModule } from './modules/user-accounts/user-accounts.module';
 import { SystemStatusModule } from './modules/system-status/system-status.module';
 import { PersonalWellnessModule } from './modules/personal-wellness/personal-wellness.module';
+import { FamiliesModule } from './modules/families/families.module';
 
 @Module({
   imports: [
@@ -55,6 +56,7 @@ import { PersonalWellnessModule } from './modules/personal-wellness/personal-wel
     AuthenticationModule,
     UserAccountsModule,
     PersonalWellnessModule,
+    FamiliesModule,
   ],
   providers: [{ provide: APP_GUARD, useClass: ThrottlerGuard }],
 })

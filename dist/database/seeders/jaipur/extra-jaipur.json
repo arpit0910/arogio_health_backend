@@ -1,24 +1,6 @@
 {
   "hospitals": [
     {
-      "record_key": "osm-hosp-node-10904677049",
-      "name_en": "Panwar Medical & Provision Store",
-      "hospital_type": "Private Clinic",
-      "address_line1": "C-27,Kusum Vihar, Ram Nagariya Rd, Railway Colony, Jagatpura, Jaipur, Rajasthan 302017, Jaipur",
-      "landmark": "",
-      "pincode": "",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8266309,
-      "longitude": 75.8496289,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-11697042113",
       "name_en": "JK Hospital",
       "hospital_type": "Private Clinic",
@@ -183,25 +165,6 @@
       "website": null,
       "latitude": 26.9578577,
       "longitude": 75.7375592,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-13131397298",
-      "name_en": "Apollo Pharmacy Sector 9 Pratap Nagar",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Jaipur",
-      "landmark": "",
-      "pincode": "",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.803982,
-      "longitude": 75.8289992,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -415,25 +378,6 @@
       "summary_en": "Government Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-4226415489",
-      "name_en": "Apex Hospitals Pvt Ltd",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Sp-6, Malviya Industrial Area, Malviya Nagar, Apex Circle",
-      "landmark": "",
-      "pincode": "302017",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": "https://www.apexhospitals.com/",
-      "latitude": 26.8547506,
-      "longitude": 75.8252712,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-4226415589",
       "name_en": "Krishna Ram Charitable Hospital",
       "hospital_type": "Private Hospital",
@@ -445,25 +389,6 @@
       "website": null,
       "latitude": 26.8228017,
       "longitude": 75.8482272,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-4466634118",
-      "name_en": "soni hospital",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Jaipur",
-      "landmark": "",
-      "pincode": "",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8951673,
-      "longitude": 75.8149318,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -569,27 +494,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-5582501185",
-      "name_en": "Dr. Ramani's Dental Practice",
-      "hospital_type": "Private Hospital",
-      "address_line1": "B-134, Pearl Pleasure Apartments, Rajendra Marg, Jaipur, 302015",
-      "landmark": "",
-      "pincode": "302015",
-      "country_code_1": "+91",
-      "phone_1": "09783811114",
-      "website": "http://dentalpracticejaipur.com",
-      "latitude": 26.8918721,
-      "longitude": 75.8101422,
-      "is_24_7": false,
-      "specialties": [
-        "orthodontist",
-        "dentist",
-        "orthodontics",
-        "dentistry"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-5756676422",
       "name_en": "Sanjavani hospital",
       "hospital_type": "Private Hospital",
@@ -609,43 +513,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-6341259416",
-      "name_en": "Eternal Heart Care Center",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Jaipur",
-      "landmark": "",
-      "pincode": "",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8401687,
-      "longitude": 75.8058755,
-      "is_24_7": true,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-6966458470",
-      "name_en": "JNU Hospital and Medical College",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Kho Nagariya, Jaipur, 302017",
-      "landmark": "",
-      "pincode": "302017",
-      "country_code_1": "+91",
-      "phone_1": "01412981400",
-      "website": "https://jnuhealthcare.com/",
-      "latitude": 26.8553877,
-      "longitude": 75.8769124,
-      "is_24_7": true,
-      "specialties": [
-        "emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-6968230705",
       "name_en": "Asopa Hospital",
       "hospital_type": "Private Hospital",
@@ -657,25 +524,6 @@
       "website": null,
       "latitude": 26.8915644,
       "longitude": 75.7414192,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-6978725493",
-      "name_en": "Shalby Multi-Specialty Hospital, Jaipur",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Jaipur",
-      "landmark": "",
-      "pincode": "",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": "https://www.shalby.org/",
-      "latitude": 26.9034734,
-      "longitude": 75.7292121,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -1438,25 +1286,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7030351333",
-      "name_en": "Bhandari Hospital and Research Centre",
-      "hospital_type": "Private Hospital",
-      "address_line1": "138-A, Vasundhra Colony, Gopalpura ByPass, Tonk Road",
-      "landmark": "",
-      "pincode": "302018",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": "https://bhandarihospital.net/",
-      "latitude": 26.8636395,
-      "longitude": 75.7937336,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7030410093",
       "name_en": "Bhiwani Eye Care Centre",
       "hospital_type": "Private Hospital",
@@ -1543,25 +1372,6 @@
       "website": null,
       "latitude": 26.9354644,
       "longitude": 75.7881075,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7030621054",
-      "name_en": "Zanana Hospital",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Chand-Pole Gate,Near Police Lines",
-      "landmark": "",
-      "pincode": "302001",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": "health.rajasthan.gov.in",
-      "latitude": 26.9263698,
-      "longitude": 75.806627,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -1806,25 +1616,6 @@
       "website": null,
       "latitude": 27.0096815,
       "longitude": 75.7692732,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7034765483",
-      "name_en": "K.K Diagnostic Centre , Jaipur",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Khawasaji Ka Rasta, Near Hawa Mahal Road",
-      "landmark": "",
-      "pincode": "302002",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9260733,
-      "longitude": 75.8314803,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -2677,25 +2468,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7038169412",
-      "name_en": "Kcj Diagnostic and Research Center",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Jaipur",
-      "landmark": "",
-      "pincode": "302004",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9059822,
-      "longitude": 75.8130455,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7038265808",
       "name_en": "Dr Agarwals Eye Hospital",
       "hospital_type": "Private Hospital",
@@ -3278,25 +3050,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7040094579",
-      "name_en": "Narayana Multispeciality Hospital",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Sector-28, Khumba Marg,Pratap Nagar, Sanganager",
-      "landmark": "",
-      "pincode": "302033",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.7949954,
-      "longitude": 75.8241633,
-      "is_24_7": true,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7040100239",
       "name_en": "Tagore Hospital and Research Institute",
       "hospital_type": "Private Hospital",
@@ -3752,25 +3505,6 @@
       "summary_en": "Private Hospital in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7040217320",
-      "name_en": "Dr. Goyal's Path Lab and Imaging Centre",
-      "hospital_type": "Private Hospital",
-      "address_line1": "D-135, Jawpath, New Sanganer Road",
-      "landmark": "",
-      "pincode": "302019",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8941293,
-      "longitude": 75.7708476,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7040281162",
       "name_en": "Pawan Hospital Pvt. Ltd. , Jaipur",
       "hospital_type": "Private Hospital",
@@ -4027,25 +3761,6 @@
       "website": null,
       "latitude": 26.8924184,
       "longitude": 75.7791491,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7040459777",
-      "name_en": "Metro Mas Heart Care and Miltispeciality Hospital",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Manas Arogya Sadan,Shipra Path,Near Technology Park,Mansarovar",
-      "landmark": "",
-      "pincode": "302020",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8679919,
-      "longitude": 75.7683358,
       "is_24_7": false,
       "specialties": [
         "General Medicine",
@@ -6064,24 +5779,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7695123044",
-      "name_en": "Saubhagya Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Jaipur, 302029",
-      "landmark": "",
-      "pincode": "302029",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.811642,
-      "longitude": 75.799845,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7695123045",
       "name_en": "Shahari Swasthya Kendra",
       "hospital_type": "Private Clinic",
@@ -6804,24 +6501,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698135326",
-      "name_en": "Vardhman Clinic & Diagnostic Centre",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Shreeji Nagar, Green Nagar, Suresh Nagar, Mata colony",
-      "landmark": "",
-      "pincode": "302018",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8481433,
-      "longitude": 75.7926357,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7698135328",
       "name_en": "Upasna Homoeo Clinic",
       "hospital_type": "Private Clinic",
@@ -7007,24 +6686,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698135357",
-      "name_en": "Gupata Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Triveni Nagar Road",
-      "landmark": "",
-      "pincode": "302018",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8680402,
-      "longitude": 75.7832594,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7698135358",
       "name_en": "Thyroid Diabetes Allergy Clinic",
       "hospital_type": "Private Clinic",
@@ -7170,24 +6831,6 @@
         "Emergency"
       ],
       "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7698135376",
-      "name_en": "Jain Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Chetak Marg, Nirman Nagar",
-      "landmark": "",
-      "pincode": "302019",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8891022,
-      "longitude": 75.7492382,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
     },
     {
       "record_key": "osm-hosp-node-7698135379",
@@ -7687,25 +7330,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698409986",
-      "name_en": "SMS Hospital",
-      "hospital_type": "Government Hospital",
-      "address_line1": "Veer Vihar, Hanuman Nagar",
-      "landmark": "",
-      "pincode": "302021",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9184598,
-      "longitude": 75.7502987,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
-      ],
-      "summary_en": "Government Hospital in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7698409987",
       "name_en": "Vinayak Homoeopathic Clinic",
       "hospital_type": "Private Clinic",
@@ -7865,24 +7489,6 @@
       "is_24_7": false,
       "specialties": [
         "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7698409996",
-      "name_en": "Homeopathy Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Jaipur, Indrapura",
-      "landmark": "",
-      "pincode": "302012",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.941255,
-      "longitude": 75.754322,
-      "is_24_7": false,
-      "specialties": [
-        "homeopathy"
       ],
       "summary_en": "Private Clinic in Jaipur."
     },
@@ -8337,24 +7943,6 @@
       "website": null,
       "latitude": 26.8943022,
       "longitude": 75.7834832,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7698410045",
-      "name_en": "Krishna Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Shilp Colony, Jhotwara",
-      "landmark": "",
-      "pincode": "302012",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9396784,
-      "longitude": 75.7592799,
       "is_24_7": false,
       "specialties": [
         "General Medicine"
@@ -9173,24 +8761,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698486585",
-      "name_en": "Hiteshi Homeo Clinic & Skin Allergy Centre",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Murlipura",
-      "landmark": "",
-      "pincode": "302013",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9746453,
-      "longitude": 75.7701,
-      "is_24_7": false,
-      "specialties": [
-        "homeopathy"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7698486586",
       "name_en": "R K Clinic",
       "hospital_type": "Private Clinic",
@@ -9632,24 +9202,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698578048",
-      "name_en": "Arihant Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Dhruv Marg, Raja Park, Jaipur",
-      "landmark": "",
-      "pincode": "302004",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.892574,
-      "longitude": 75.8294717,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-7698578049",
       "name_en": "Khan Clinic , JAIPUR",
       "hospital_type": "Private Clinic",
@@ -9862,24 +9414,6 @@
       "website": null,
       "latitude": 26.9260291,
       "longitude": 75.8171084,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-node-7698578070",
-      "name_en": "Goyalsa Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Janata Colony, Jaipur",
-      "landmark": "",
-      "pincode": "302004",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.9090859,
-      "longitude": 75.8332479,
       "is_24_7": false,
       "specialties": [
         "General Medicine"
@@ -10177,24 +9711,6 @@
       "summary_en": "Private Clinic in Jaipur."
     },
     {
-      "record_key": "osm-hosp-node-7698578109",
-      "name_en": "Ganda Homeo Clinic",
-      "hospital_type": "Private Clinic",
-      "address_line1": "Gurunanakpura, Raja Park, Jaipur",
-      "landmark": "",
-      "pincode": "302004",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8963636,
-      "longitude": 75.8252004,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine"
-      ],
-      "summary_en": "Private Clinic in Jaipur."
-    },
-    {
       "record_key": "osm-hosp-node-8043763874",
       "name_en": "Pratap Nagar Sector 6 Dispensary",
       "hospital_type": "Government Hospital",
@@ -10284,25 +9800,6 @@
       "is_24_7": false,
       "specialties": [
         "ophthalmology"
-      ],
-      "summary_en": "Private Hospital in Jaipur."
-    },
-    {
-      "record_key": "osm-hosp-way-361547880",
-      "name_en": "Rungta Hospital",
-      "hospital_type": "Private Hospital",
-      "address_line1": "Galgay Road, Near Saint Anslem School, Malviya Nagar",
-      "landmark": "",
-      "pincode": "302017",
-      "country_code_1": "",
-      "phone_1": null,
-      "website": null,
-      "latitude": 26.8577712,
-      "longitude": 75.815186,
-      "is_24_7": false,
-      "specialties": [
-        "General Medicine",
-        "Emergency"
       ],
       "summary_en": "Private Hospital in Jaipur."
     },
@@ -10402,25 +9899,11 @@
   ],
   "bloodBanks": [
     {
-      "record_key": "osm-bb-node-6885045796",
-      "name_en": "Mahatama Gandhi National Institute of Medical Sciences (MGNIMS) Blood Bank",
-      "pincode": "302022",
-      "landmark": null,
-      "address_en": "Riico Institutional Area, Sitapura, Tonk Road",
-      "country_code": "+91",
-      "phone": "01412771777",
-      "website": "https://www.mgmch.org/",
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.7698118,
-      "longitude": 75.8545232
-    },
-    {
       "record_key": "osm-bb-node-6895218082",
       "name_en": "Pushpa Devi Memorial Blood Bank",
       "pincode": "302012",
       "landmark": null,
-      "address_en": "52-53, Ashok Vihar, Ambabari Bridge, Behind petol pump, Jhotwara Road",
+      "address_en": "52-53, Ashok Vihar, Ambabari Bridge, Behind Petrol Pump, Jhotwara Road",
       "country_code": "+91",
       "phone": "01412336135",
       "website": null,
@@ -10431,10 +9914,10 @@
     },
     {
       "record_key": "osm-bb-node-6895218157",
-      "name_en": "Monilek Hospital and Research Center Blood Bank",
+      "name_en": "Monilek Hospital & Research Centre Blood Bank",
       "pincode": "302004",
       "landmark": null,
-      "address_en": "Sector 4, Jawahar Nagar, Monilek meag Jawahar nagar, Near UDB Building jawahar nagar",
+      "address_en": "Sector 4, Jawahar Nagar, Near UDB Building, Jaipur",
       "country_code": "+91",
       "phone": "01412651393",
       "website": "https://www.monilekhospital.com/",
@@ -10444,53 +9927,11 @@
       "longitude": 75.834133
     },
     {
-      "record_key": "osm-bb-node-6897677425",
-      "name_en": "Jaipuria Hospital Blood Bank",
-      "pincode": "302018",
-      "landmark": null,
-      "address_en": "Milap Nagar, Tonk Road, Jaipur",
-      "country_code": "+91",
-      "phone": "01412552034",
-      "website": "http://www.jaipuria.co/hospital/index.html",
-      "is_24_7": true,
-      "is_government": true,
-      "latitude": 26.85721,
-      "longitude": 75.8005732
-    },
-    {
-      "record_key": "osm-bb-node-6903003016",
-      "name_en": "Narayana Multispeciality Hospital Blood bank",
-      "pincode": "302033",
-      "landmark": null,
-      "address_en": "Sec-28, Kumbha Marg, Prathap Nagar-Sanganer",
-      "country_code": "+91",
-      "phone": "01417122222",
-      "website": "https://www.narayanahealth.org/patients/locations/Jaipur",
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.7950268,
-      "longitude": 75.8244731
-    },
-    {
-      "record_key": "osm-bb-node-6903003064",
-      "name_en": "Bhagwan Mahaveer Cancer Hospital & Research Centre Blood Bank",
-      "pincode": "302017",
-      "landmark": null,
-      "address_en": "Jawahar Lal Nehru Marg, Bajaj Nagar, Near Saras Sankul",
-      "country_code": "+91",
-      "phone": "01412700107275",
-      "website": "https://www.bmchrc.org/",
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.8631466,
-      "longitude": 75.8054548
-    },
-    {
       "record_key": "osm-bb-node-6903003070",
-      "name_en": "Metro Blood Bank",
+      "name_en": "Metro MAS Hospital Blood Bank",
       "pincode": "302020",
       "landmark": null,
-      "address_en": "Metro Manas Arogya Sadan (MAS) Heart Care and Multispeciality HospitalShipra Path, Mansarovar, Near Technology Park",
+      "address_en": "Metro Manas Arogya Sadan (MAS) Heart Care and Multispeciality Hospital, Shipra Path, Mansarovar, Near Technology Park",
       "country_code": "+91",
       "phone": "01416661234",
       "website": null,
@@ -10501,12 +9942,12 @@
     },
     {
       "record_key": "osm-bb-node-6903003075",
-      "name_en": "Sevaytan Swasthay Kalyan Blood Bank",
+      "name_en": "Sevayatan Swasthya Kalyan Blood Bank",
       "pincode": "302006",
       "landmark": null,
       "address_en": "Sevayatan Hospital, Ajmer Road, Mittal Colony, Sodala",
       "country_code": "+91",
-      "phone": "1412220290",
+      "phone": "01412220290",
       "website": null,
       "is_24_7": true,
       "is_government": false,
@@ -10515,12 +9956,12 @@
     },
     {
       "record_key": "osm-bb-node-6903003080",
-      "name_en": "Life care Blood Bank",
+      "name_en": "Life Care Blood Bank",
       "pincode": "302032",
       "landmark": null,
-      "address_en": "Life Care Blood Bank, Shri Balalji Hospital Campus, 46-D, Paramhans Colony, Murlipura, Jaipur",
+      "address_en": "Shri Balaji Hospital Campus, 46-D, Paramhans Colony, Murlipura, Jaipur",
       "country_code": "+91",
-      "phone": "1412236108",
+      "phone": "01412236108",
       "website": null,
       "is_24_7": true,
       "is_government": false,
@@ -10529,31 +9970,17 @@
     },
     {
       "record_key": "osm-bb-node-6903003085",
-      "name_en": "S.K. Soni Blood Bank",
+      "name_en": "S.K. Soni Hospital Blood Bank",
       "pincode": "302023",
       "landmark": null,
       "address_en": "Sector 5, Vidhyadhar Nagar, Main Sikar Road",
       "country_code": "+91",
-      "phone": "1415163940",
+      "phone": "01415163940",
       "website": null,
       "is_24_7": true,
       "is_government": false,
       "latitude": 26.9678762,
       "longitude": 75.7730149
-    },
-    {
-      "record_key": "osm-bb-node-6903003086",
-      "name_en": "Agrasen Blood Bank",
-      "pincode": "302023",
-      "landmark": null,
-      "address_en": "Puran mal Phoola Devi Memorial Trust, Maharaja Agrasen Hospital Campus, Sector No-7, Vidyadhar Nagar",
-      "country_code": "+91",
-      "phone": "01412335569",
-      "website": null,
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.9664036,
-      "longitude": 75.7841246
     },
     {
       "record_key": "osm-bb-node-6903003087",
@@ -10568,34 +9995,6 @@
       "is_government": true,
       "latitude": 26.9264535,
       "longitude": 75.8066833
-    },
-    {
-      "record_key": "osm-bb-node-6903003088",
-      "name_en": "Swasthya Kalyan Blood Bank and Thalesemia Research Center",
-      "pincode": "302018",
-      "landmark": null,
-      "address_en": "125, Tonk Road, Near Government Jaipuria Hospital, Gopalpura Mode, Kailash Puri Colony, Milap Nagar",
-      "country_code": "+91",
-      "phone": "01412545293",
-      "website": "https://www.monilekhospital.com/",
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.8567171,
-      "longitude": 75.7990618
-    },
-    {
-      "record_key": "osm-bb-node-6903003099",
-      "name_en": "Santokba Durlabhji Medical Hopsital Blood bank",
-      "pincode": "302015",
-      "landmark": null,
-      "address_en": "Santokba Durlabhji Memorial Hospital cum Medical Research Institute 5th Floor, SDMH OPD Block, Bhawani Singh Road, Bapu Nagar",
-      "country_code": "+91",
-      "phone": "01412566251",
-      "website": "https://sdmh.in/",
-      "is_24_7": true,
-      "is_government": false,
-      "latitude": 26.8946562,
-      "longitude": 75.8131836
     }
   ],
   "doctors": [

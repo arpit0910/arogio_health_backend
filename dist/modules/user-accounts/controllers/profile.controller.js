@@ -33,6 +33,9 @@ let ProfileController = class ProfileController {
     deleteAccount(user, input) {
         return this.profiles.deleteAccount(user.userId, input.confirm);
     }
+    usernameAvailable(user, username = '') {
+        return this.profiles.checkUsernameAvailability(user.userId, username);
+    }
     view(user) {
         return this.profiles.getMe(user.userId);
     }
@@ -65,6 +68,15 @@ __decorate([
     __metadata("design:paramtypes", [Object, delete_account_dto_1.DeleteAccountDto]),
     __metadata("design:returntype", void 0)
 ], ProfileController.prototype, "deleteAccount", null);
+__decorate([
+    (0, common_1.Get)('username-available'),
+    (0, swagger_1.ApiOperation)({ summary: 'Check whether a unique username is valid and available' }),
+    __param(0, (0, current_user_decorator_1.CurrentUser)()),
+    __param(1, (0, common_1.Query)('username')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Object, Object]),
+    __metadata("design:returntype", Promise)
+], ProfileController.prototype, "usernameAvailable", null);
 __decorate([
     (0, common_1.Get)('view'),
     (0, swagger_1.ApiOperation)({ summary: 'View your profile' }),
